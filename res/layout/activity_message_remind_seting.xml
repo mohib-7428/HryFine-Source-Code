@@ -1,0 +1,633 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        android:id="@id/message_remind_title"
+        layout="@layout/layout_title" />
+    <ScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/message_remind_title">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <RelativeLayout
+                android:id="@id/rl_all_remind"
+                android:background="?theme_bg_tab"
+                android:layout_height="68.0dip"
+                android:layout_marginTop="16.0dip"
+                android:layout_marginBottom="16.0dip"
+                style="@style/item_rl_twenty_top_style">
+                <ImageView
+                    android:id="@id/iv_all_remind"
+                    android:background="@mipmap/icon_message_remind_all"
+                    style="@style/item_iv_left_style" />
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toStartOf="@id/cb_all"
+                    android:layout_toEndOf="@id/iv_all_remind">
+                    <TextView
+                        android:textColor="?theme_title_text_color"
+                        android:text="@string/open_all"
+                        style="@style/item_tv_left_style" />
+                    <com.ys.module.view.MarqueeTextView
+                        android:textSize="12.0sp"
+                        android:textColor="?theme_secondary_text_color"
+                        android:text="@string/open_all_hint"
+                        android:lines="1"
+                        style="@style/item_tv_left_style" />
+                </LinearLayout>
+                <CheckBox
+                    android:id="@id/cb_all"
+                    style="@style/item_cb_right_style" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_contact_remind"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_contact_remind"
+                    android:background="@mipmap/icon_call"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_call_remind"
+                    android:layout_toEndOf="@id/iv_contact_remind"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_contact"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_sms_remind"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_sms_remind"
+                    android:background="@mipmap/icon_sms"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_sms_remind"
+                    android:layout_toEndOf="@id/iv_sms_remind"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_sms"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_wechat_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_wechat_remind_set"
+                    android:background="@mipmap/icon_wechat"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_wechat"
+                    android:layout_toEndOf="@id/iv_wechat_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_wechat"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_qq_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_qq_remind_set"
+                    android:background="@mipmap/icon_qq"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_qq"
+                    android:layout_toEndOf="@id/iv_qq_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_qq"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_dingding_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_dingding_remind_set"
+                    android:background="@mipmap/icon_dingding"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/dingding"
+                    android:layout_toEndOf="@id/iv_dingding_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_dingding"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_weibo_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_weibo_remind_set"
+                    android:background="@mipmap/icon_weibo"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/weibo"
+                    android:layout_toEndOf="@id/iv_weibo_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_weibo"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_zfb_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_zfb_remind_set"
+                    android:background="@mipmap/icon_zfb"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/zfb"
+                    android:layout_toEndOf="@id/iv_zfb_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_zfb"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_teams_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_teams_remind_set"
+                    android:background="@mipmap/icon_teams"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/teams"
+                    android:layout_toEndOf="@id/iv_teams_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_teams"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_facebook_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_facebook_remind_set"
+                    android:background="@mipmap/icon_facebook"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_facebook"
+                    android:layout_toEndOf="@id/iv_facebook_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_facebook"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_twitter_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_twitter_remind_set"
+                    android:background="@mipmap/icon_twitter"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_twitter"
+                    android:layout_toEndOf="@id/iv_twitter_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_twitter"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_whatsapp_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_whatsapp_remind_set"
+                    android:background="@mipmap/icon_whatsapp"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_whatsapp"
+                    android:layout_toEndOf="@id/iv_whatsapp_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_whatspp"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_snapchat_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_snapchat_remind_set"
+                    android:background="@mipmap/icon_snapchat"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/snapchat"
+                    android:layout_toEndOf="@id/iv_snapchat_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_snapchat"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_instagram_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_instagram_remind_set"
+                    android:background="@mipmap/icon_instagram"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_instagram"
+                    android:layout_toEndOf="@id/iv_instagram_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_instagram"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_messenger_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_messenger_remind_set"
+                    android:background="@mipmap/icon_messenger"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/messenger"
+                    android:layout_toEndOf="@id/iv_messenger_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_messenger"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_linkedin_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_linkedin_remind_set"
+                    android:background="@mipmap/icon_linkedin"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/linkedin"
+                    android:layout_toEndOf="@id/iv_linkedin_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_linkedin"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_skype_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_skype_remind_set"
+                    android:background="@mipmap/icon_skype"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_skype"
+                    android:layout_toEndOf="@id/iv_skype_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_skype"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_kakaotalk_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_kakaotalk_remind_set"
+                    android:background="@mipmap/icon_kakaotalk"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_kakaotalk"
+                    android:layout_toEndOf="@id/iv_kakaotalk_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_kakao_talk"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_telegram_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_telegram_remind_set"
+                    android:background="@mipmap/icon_telegram"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/telegram"
+                    android:layout_toEndOf="@id/iv_telegram_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_telegram"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_vk_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_vk_remind_set"
+                    android:background="@mipmap/icon_vk"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/vk"
+                    android:layout_toEndOf="@id/iv_vk_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_vk"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_zalo_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_zalo_remind_set"
+                    android:background="@mipmap/icon_zalo"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_zalo"
+                    android:layout_toEndOf="@id/iv_zalo_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_zalo"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_viber_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_viber_remind_set"
+                    android:background="@mipmap/icon_viber"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_viber"
+                    android:layout_toEndOf="@id/iv_viber_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_viber"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_line_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_line_remind_set"
+                    android:background="@mipmap/icon_line"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_line"
+                    android:layout_toEndOf="@id/iv_line_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_line"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_outlook_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_outlook_remind_set"
+                    android:background="@mipmap/icon_message_remind_outlook"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="Outlook"
+                    android:layout_toEndOf="@id/iv_outlook_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_outlook"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_max_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_max_remind_set"
+                    android:background="@mipmap/icon_message_remind_max"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="MAX"
+                    android:layout_toEndOf="@id/iv_max_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_max"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_other_remind_set"
+                android:background="?theme_bg_tab"
+                android:layout_height="60.0dip"
+                style="@style/item_rl_style">
+                <ImageView
+                    android:id="@id/iv_other_remind_set"
+                    android:background="@mipmap/icon_message_remind_other"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/text_other"
+                    android:layout_toEndOf="@id/iv_other_remind_set"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_other"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="@color/color_gray_13"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </ScrollView>
+    <com.qmuiteam.qmui.widget.QMUIEmptyView
+        android:id="@id/message_remind_empty_view"
+        android:background="@color/qmui_config_color_white"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+</RelativeLayout>

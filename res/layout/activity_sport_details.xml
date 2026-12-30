@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        layout="@layout/layout_title" />
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:textSize="16.0sp"
+                android:textStyle="bold"
+                android:textColor="?theme_title_text_color"
+                android:layout_gravity="center_horizontal"
+                android:id="@id/sport_record_time_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15.0dip"
+                android:text="2023年09月21日 18:34" />
+            <TextView
+                android:textSize="32.0sp"
+                android:textStyle="bold"
+                android:textColor="?theme_title_text_color"
+                android:layout_gravity="center_horizontal"
+                android:id="@id/sport_duration_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32.0dip"
+                android:text="00:00:00" />
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32.0dip">
+                <RelativeLayout
+                    android:gravity="center"
+                    android:id="@id/sport_distance_rl"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.0">
+                    <ImageView
+                        android:id="@id/sport_distance_img"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_sport_details_distance"
+                        android:layout_marginEnd="4.0dip" />
+                    <com.ys.module.view.MarqueeTextView
+                        android:textColor="?theme_title_text_color"
+                        android:id="@id/sport_distance_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:maxWidth="60.0dip"
+                        android:text="@string/distance_text"
+                        android:layout_toEndOf="@id/sport_distance_img" />
+                    <com.ys.module.view.MarqueeTextView
+                        android:textSize="20.0sp"
+                        android:textStyle="bold"
+                        android:textColor="?theme_title_text_color"
+                        android:id="@id/sport_distance_value_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:maxWidth="50.0dip"
+                        android:text="0"
+                        android:layout_below="@id/sport_distance_tv"
+                        android:layout_toEndOf="@id/sport_distance_img" />
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="?theme_title_text_color"
+                        android:id="@id/sport_distance_unit_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/text_km"
+                        android:layout_alignBaseline="@id/sport_distance_value_tv"
+                        android:layout_toEndOf="@id/sport_distance_value_tv" />
+                </RelativeLayout>
+                <RelativeLayout
+                    android:gravity="center"
+                    android:id="@id/sport_calorie_rl"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.0">
+                    <ImageView
+                        android:id="@id/sport_calorie_img"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_sport_details_calorie"
+                        android:layout_marginEnd="4.0dip" />
+                    <com.ys.module.view.MarqueeTextView
+                        android:id="@id/sport_calorie_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:maxWidth="60.0dip"
+                        android:text="@string/kcal_text"
+                        android:layout_toEndOf="@id/sport_calorie_img" />
+                    <com.ys.module.view.MarqueeTextView
+                        android:textSize="20.0sp"
+                        android:textStyle="bold"
+                        android:textColor="?theme_title_text_color"
+                        android:id="@id/sport_calorie_value_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:maxWidth="50.0dip"
+                        android:text="0"
+                        android:layout_below="@id/sport_calorie_tv"
+                        android:layout_toEndOf="@id/sport_calorie_img" />
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="?theme_title_text_color"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="kcal"
+                        android:layout_alignBaseline="@id/sport_calorie_value_tv"
+                        android:layout_toEndOf="@id/sport_calorie_value_tv" />
+                </RelativeLayout>
+                <RelativeLayout
+                    android:gravity="center"
+                    android:id="@id/sport_heart_rate_rl"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.0">
+                    <ImageView
+                        android:id="@id/sport_heart_rate_img"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_sport_details_hr"
+                        android:layout_marginEnd="4.0dip" />
+                    <com.ys.module.view.MarqueeTextView
+                        android:id="@id/sport_heart_rate_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:maxWidth="60.0dip"
+                        android:text="@string/avg_hr"
+                        android:layout_toEndOf="@id/sport_heart_rate_img" />
+                    <TextView
+                        android:textSize="20.0sp"
+                        android:textStyle="bold"
+                        android:textColor="?theme_title_text_color"
+                        android:id="@id/sport_heart_rate_value_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:maxWidth="50.0dip"
+                        android:text="0"
+                        android:layout_below="@id/sport_heart_rate_tv"
+                        android:layout_toEndOf="@id/sport_heart_rate_img" />
+                    <TextView
+                        android:textSize="11.0sp"
+                        android:textColor="?theme_title_text_color"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="bpm"
+                        android:layout_alignBaseline="@id/sport_heart_rate_value_tv"
+                        android:layout_toEndOf="@id/sport_heart_rate_value_tv" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:orientation="vertical"
+                android:background="@color/white"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40.0dip">
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15.0dip"
+                    android:text="@string/text_hr"
+                    android:drawablePadding="4.0dip"
+                    android:drawableStart="@drawable/shape_red_block" />
+                <com.github.mikephil.charting.charts.LineChart
+                    android:id="@id/history_workout_line_chart"
+                    android:background="?theme_workout_history_chart_bg"
+                    android:layout_width="fill_parent"
+                    android:layout_height="300.0dip"
+                    android:layout_marginTop="15.0dip"
+                    android:layout_marginStart="10.0dip"
+                    android:layout_marginEnd="10.0dip" />
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15.0dip"
+                    android:layout_marginBottom="15.0dip">
+                    <LinearLayout
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1.0">
+                        <TextView
+                            android:textSize="12.0sp"
+                            android:textColor="?theme_title_text_color"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/workout_max_text" />
+                        <TextView
+                            android:textSize="12.0sp"
+                            android:textColor="?theme_title_text_color"
+                            android:id="@id/max_hr_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1.0">
+                        <TextView
+                            android:textSize="12.0sp"
+                            android:textColor="?theme_title_text_color"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/workout_avg_text" />
+                        <TextView
+                            android:textSize="12.0sp"
+                            android:textColor="?theme_title_text_color"
+                            android:id="@id/avg_hr_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1.0">
+                        <TextView
+                            android:textSize="12.0sp"
+                            android:textColor="?theme_title_text_color"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/workout_min_text" />
+                        <TextView
+                            android:textSize="12.0sp"
+                            android:textColor="?theme_title_text_color"
+                            android:id="@id/min_hr_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

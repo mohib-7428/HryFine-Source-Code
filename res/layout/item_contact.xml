@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        android:id="@id/item_contact_info_rl"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:id="@id/contact_info_ll"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toStartOf="@id/contacts_delete_or_sos_iv"
+            android:layout_alignParentStart="true">
+            <TextView
+                android:id="@id/item_contact_name_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15.0dip"
+                android:layout_marginStart="25.0dip" />
+            <TextView
+                android:id="@id/item_contact_num_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5.0dip"
+                android:layout_marginBottom="15.0dip"
+                android:layout_marginStart="25.0dip" />
+        </LinearLayout>
+        <LinearLayout
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:id="@id/contacts_delete_or_sos_iv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true">
+            <TextView
+                android:textSize="12.0sp"
+                android:id="@id/item_contact_sos_tv"
+                android:background="@drawable/shape_gray16_corner16"
+                android:paddingTop="2.0dip"
+                android:paddingBottom="2.0dip"
+                android:visibility="visible"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SOS"
+                android:paddingStart="10.0dip"
+                android:paddingEnd="10.0dip"
+                android:layout_marginEnd="20.0dip" />
+            <ImageView
+                android:id="@id/contacts_delete_iv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@mipmap/icon_contacts_delete"
+                android:layout_marginEnd="30.0dip" />
+        </LinearLayout>
+        <View
+            android:id="@id/item_contact_divider_view"
+            android:background="@color/color_gray_12"
+            android:layout_width="fill_parent"
+            android:layout_height="1.0dip"
+            android:layout_below="@id/contact_info_ll"
+            android:layout_marginStart="25.0dip" />
+    </RelativeLayout>
+</RelativeLayout>

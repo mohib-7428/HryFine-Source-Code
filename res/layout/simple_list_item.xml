@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView
+    android:textAppearance="?android:textAppearanceListItemSmall"
+    android:gravity="center_vertical"
+    android:id="@id/text"
+    android:background="?qmui_skin_support_s_list_item_bg_1"
+    android:paddingLeft="?qmui_content_padding_horizontal"
+    android:paddingRight="?qmui_content_padding_horizontal"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:minHeight="?android:listPreferredItemHeightSmall"
+    app:qmui_skin_background="?qmui_skin_support_s_list_item_bg_1"
+    app:qmui_skin_text_color="?app_skin_common_title_text_color"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" />

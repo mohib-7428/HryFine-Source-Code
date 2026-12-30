@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20.0dip"
+        android:layout_marginStart="30.0dip"
+        android:layout_marginEnd="30.0dip">
+        <RadioButton
+            android:id="@id/item_watch_face_select_rb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:buttonTint="@color/color_green_4" />
+        <RelativeLayout
+            android:id="@id/item_watch_face_preview_rl"
+            android:layout_width="100.0dip"
+            android:layout_height="100.0dip"
+            android:layout_marginStart="25.0dip">
+            <com.qmuiteam.qmui.widget.QMUIRadiusImageView2
+                android:id="@id/item_watch_face_img"
+                android:background="@color/qmui_config_color_pure_black"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:src="@mipmap/default_dial_loading"
+                android:scaleType="centerCrop"
+                android:adjustViewBounds="true"
+                app:qmui_corner_radius="10.0dip" />
+            <LinearLayout
+                android:orientation="vertical"
+                android:id="@id/item_watch_face_time_area_ll"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5.0dip"
+                android:layout_marginStart="5.0dip">
+                <ImageView
+                    android:id="@id/item_watch_face_time_above_img"
+                    android:layout_width="wrap_content"
+                    android:layout_height="0.0dip"
+                    android:src="@mipmap/watch_face_date"
+                    android:layout_weight="1.0" />
+                <ImageView
+                    android:id="@id/item_watch_face_time_img"
+                    android:layout_width="wrap_content"
+                    android:layout_height="0.0dip"
+                    android:layout_marginTop="3.0dip"
+                    android:layout_marginBottom="3.0dip"
+                    android:src="@mipmap/watch_face_time"
+                    android:layout_weight="2.0" />
+                <ImageView
+                    android:id="@id/item_watch_face_time_below_img"
+                    android:layout_width="wrap_content"
+                    android:layout_height="0.0dip"
+                    android:src="@mipmap/watch_face_step"
+                    android:layout_weight="1.0" />
+            </LinearLayout>
+        </RelativeLayout>
+        <TextView
+            android:textSize="18.0sp"
+            android:id="@id/item_watch_face_name_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxWidth="60.0dip"
+            android:text="@string/text_watch_face"
+            android:layout_marginStart="25.0dip" />
+        <com.ys.module.view.MarqueeTextView
+            android:textSize="12.0sp"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:id="@id/item_watch_face_customize_edit_tv"
+            android:background="@drawable/shape_local_dial_btn_bg"
+            android:layout_width="wrap_content"
+            android:layout_height="30.0dip"
+            android:maxWidth="60.0dip"
+            android:minWidth="50.0dip"
+            android:text="@string/text_edit"
+            android:lines="1"
+            android:paddingStart="5.0dip"
+            android:paddingEnd="5.0dip"
+            android:layout_marginStart="25.0dip" />
+    </LinearLayout>
+    <View
+        android:background="@color/actionsheet_gray"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0dip"
+        android:layout_marginTop="20.0dip"
+        android:layout_marginBottom="20.0dip"
+        android:layout_marginStart="25.0dip"
+        android:layout_marginEnd="25.0dip" />
+</LinearLayout>

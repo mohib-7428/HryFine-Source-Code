@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        layout="@layout/layout_title" />
+    <ScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:textSize="18.0sp"
+                android:textColor="?theme_title_text_color"
+                android:layout_gravity="center_horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15.0dip"
+                android:text="@string/user_privacy" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content1" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content2" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content3" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content4" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content5" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content6" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content7" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content8" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content9" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content10" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content11" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content12" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content13" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content14" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content15" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content16" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content17" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content18" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content19" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content20" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content21" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content22" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content23" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content24" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content25" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content26" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content27" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content28" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content29" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content30" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content31" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content32" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content33" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content34" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content35" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content39" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content40" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content41" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content42" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content43" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content49" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content44" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content45" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content46" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content47" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content48" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content69" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content50" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content51" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content52" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content53" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content54" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content55" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content56" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content57" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content58" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content59" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content60" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content61" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content62" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content63" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content64" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content65" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content66" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content67" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content68" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content36" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content37" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="5.0dip"
+                android:text="@string/user_privacy_content38" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

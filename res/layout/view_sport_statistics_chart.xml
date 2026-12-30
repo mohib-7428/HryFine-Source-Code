@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/DIMEN_6PX">
+        <ImageView
+            android:id="@id/sport_statistics_chart_left_date_iv"
+            android:padding="12.0dip"
+            android:layout_width="40.0dip"
+            android:layout_height="40.0dip"
+            android:src="@mipmap/fgm_setting_arrow"
+            android:tint="?theme_title_text_color"
+            android:rotation="180.0"
+            android:layout_marginEnd="5.0dip" />
+        <TextView
+            android:textSize="@dimen/text_size30"
+            android:textColor="?theme_title_text_color"
+            android:id="@id/sport_statistics_chart_date_iv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="10.0dip" />
+        <ImageView
+            android:id="@id/sport_statistics_chart_right_date_iv"
+            android:padding="12.0dip"
+            android:layout_width="40.0dip"
+            android:layout_height="40.0dip"
+            android:src="@mipmap/fgm_setting_arrow"
+            android:tint="?theme_title_text_color"
+            android:layout_marginEnd="5.0dip" />
+    </LinearLayout>
+    <com.github.mikephil.charting.charts.BarChart
+        android:id="@id/sport_statistics_chart_bar_chart"
+        android:layout_width="fill_parent"
+        android:layout_height="160.0dip"
+        android:layout_margin="15.0dip" />
+</LinearLayout>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:id="@id/lLayout_bg"
+    android:background="@drawable/ll_bg_border"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:gravity="center"
+        android:id="@id/ll_take_photo"
+        style="@style/item_rl_style">
+        <TextView
+            android:text="@string/take_photos_text"
+            style="@style/tv_gene_two_style" />
+    </LinearLayout>
+    <View
+        style="@style/ll_cut_style" />
+    <LinearLayout
+        android:gravity="center"
+        android:id="@id/ll_local_photo"
+        style="@style/item_rl_style">
+        <TextView
+            android:text="@string/local_select_photo_text"
+            style="@style/tv_gene_two_style" />
+    </LinearLayout>
+    <View
+        style="@style/ll_cut_style" />
+    <LinearLayout
+        android:gravity="center"
+        android:id="@id/ll_cancel"
+        style="@style/item_rl_style">
+        <TextView
+            android:text="@string/text_cancel"
+            style="@style/tv_gene_two_style" />
+    </LinearLayout>
+</LinearLayout>

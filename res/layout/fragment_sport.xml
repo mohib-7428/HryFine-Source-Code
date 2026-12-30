@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:tag="skin:background:color_bg_page"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <View
+        android:id="@id/view_status_bar"
+        android:tag="skin:background:color_bg_page"
+        android:background="?theme_bg_page"
+        android:layout_width="fill_parent"
+        android:layout_height="0.0dip" />
+    <TextView
+        android:textSize="28.0sp"
+        android:textColor="?theme_title_text_color"
+        android:tag="skin:textColor:color_text_title"
+        android:paddingTop="15.0dip"
+        android:paddingBottom="5.0dip"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/home_tab_two_text"
+        android:paddingStart="@dimen/margin_border"
+        android:paddingEnd="@dimen/margin_border" />
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="fill_parent"
+        android:layout_height="30.0dip"
+        android:layout_marginTop="10.0dip"
+        android:paddingStart="25.0dip"
+        android:paddingEnd="25.0dip">
+        <com.ys.module.view.MarqueeTextView
+            android:textSize="18.0sp"
+            android:textColor="@android:color/white"
+            android:gravity="center"
+            android:id="@id/fragment_sport_walking_title_tv"
+            android:background="@drawable/shape_sport_navigator_checked_bg"
+            android:layout_width="0.0dip"
+            android:layout_height="fill_parent"
+            android:text="@string/text_walking"
+            android:layout_weight="1.0"
+            android:paddingStart="5.0dip"
+            android:paddingEnd="5.0dip" />
+        <com.ys.module.view.MarqueeTextView
+            android:textSize="18.0sp"
+            android:textColor="@color/color_sport_navigator_text_normal"
+            android:gravity="center"
+            android:id="@id/fragment_sport_run_title_tv"
+            android:layout_width="0.0dip"
+            android:layout_height="fill_parent"
+            android:text="@string/text_run"
+            android:layout_weight="1.0"
+            android:paddingStart="5.0dip"
+            android:paddingEnd="5.0dip" />
+        <com.ys.module.view.MarqueeTextView
+            android:textSize="18.0sp"
+            android:textColor="@color/color_sport_navigator_text_normal"
+            android:gravity="center"
+            android:id="@id/fragment_sport_cycling_title_tv"
+            android:layout_width="0.0dip"
+            android:layout_height="fill_parent"
+            android:text="@string/sport_bike"
+            android:layout_weight="1.0"
+            android:paddingStart="5.0dip"
+            android:paddingEnd="5.0dip" />
+        <com.ys.module.view.MarqueeTextView
+            android:textSize="18.0sp"
+            android:textColor="@color/color_sport_navigator_text_normal"
+            android:gravity="center"
+            android:id="@id/fragment_sport_indoor_title_tv"
+            android:layout_width="0.0dip"
+            android:layout_height="fill_parent"
+            android:text="@string/text_indoor_running"
+            android:layout_weight="1.0"
+            android:paddingStart="5.0dip"
+            android:paddingEnd="5.0dip" />
+    </LinearLayout>
+    <com.lianhezhuli.hyfit.view.NestedViewPager
+        android:id="@id/fragment_sport_view_pager"
+        android:tag="skin:background:bg_fragment_sport"
+        android:background="?theme_sport_page_bg"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_marginTop="15.0dip" />
+</LinearLayout>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        layout="@layout/layout_title" />
+    <RelativeLayout
+        android:layout_width="fill_parent"
+        android:layout_height="45.0dip">
+        <ImageView
+            android:id="@id/sport_setting_screen_on_img"
+            android:src="?theme_sport_setting_always_on_icon"
+            style="@style/item_iv_left_style" />
+        <TextView
+            android:textColor="?theme_title_text_color"
+            android:text="@string/text_keep_screen_on"
+            android:layout_toEndOf="@id/sport_setting_screen_on_img"
+            style="@style/item_tv_left_style" />
+        <CheckBox
+            android:id="@id/sport_setting_screen_on_cb"
+            android:checked="false"
+            style="@style/item_cb_right_style" />
+    </RelativeLayout>
+</LinearLayout>

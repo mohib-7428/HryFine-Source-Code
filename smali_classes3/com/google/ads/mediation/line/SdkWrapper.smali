@@ -1,0 +1,44 @@
+.class public interface abstract Lcom/google/ads/mediation/line/SdkWrapper;
+.super Ljava/lang/Object;
+.source "LineSdkWrapper.kt"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\u0008f\u0018\u00002\u00020\u0001J\u0008\u0010\u0002\u001a\u00020\u0003H&J\u0018\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0006\u0010\u0008\u001a\u00020\tH&J\u0008\u0010\n\u001a\u00020\u000bH&\u00a8\u0006\u000c"
+    }
+    d2 = {
+        "Lcom/google/ads/mediation/line/SdkWrapper;",
+        "",
+        "getSdkVersion",
+        "",
+        "initialize",
+        "",
+        "context",
+        "Landroid/content/Context;",
+        "configuration",
+        "Lcom/five_corp/ad/FiveAdConfig;",
+        "isInitialized",
+        "",
+        "line_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# virtual methods
+.method public abstract getSdkVersion()Ljava/lang/String;
+.end method
+
+.method public abstract initialize(Landroid/content/Context;Lcom/five_corp/ad/FiveAdConfig;)V
+.end method
+
+.method public abstract isInitialized()Z
+.end method

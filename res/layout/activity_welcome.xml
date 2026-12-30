@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:background="@color/home_title_bg_color"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@id/welcome_logo_img"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/DIMEN_100PX"
+        android:layout_marginTop="20.0dip"
+        android:layout_marginBottom="30.0dip"
+        android:src="@mipmap/logo_splash"
+        android:layout_alignParentBottom="true" />
+    <ImageView
+        android:id="@id/iv_progress"
+        android:layout_width="@dimen/DIMEN_60PX"
+        android:layout_height="@dimen/DIMEN_60PX"
+        android:src="@mipmap/load"
+        android:layout_centerInParent="true" />
+    <FrameLayout
+        android:id="@id/welcome_ad_container"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+</RelativeLayout>

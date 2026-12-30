@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@id/item_home_tab_rl"
+    android:background="@drawable/shape_bg_home_tab_hr"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="15.0dip"
+    android:minHeight="95.0dip"
+    android:layout_marginStart="18.0dip"
+    android:layout_marginEnd="18.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@id/item_home_tab_bg_img"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/icon_home_tab_device_sport_bg"
+        android:scaleType="fitXY" />
+    <ImageView
+        android:id="@id/item_home_tab_icon_img"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/icon_home_tab_hr"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="15.0dip" />
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="15.0dip"
+        android:layout_marginEnd="@dimen/dp_10"
+        android:layout_toStartOf="@id/item_home_tab_last_date_tv"
+        android:layout_toEndOf="@id/item_home_tab_icon_img">
+        <TextView
+            android:textSize="22.0sp"
+            android:textColor="@color/color_home_tab_hr_value_text"
+            android:id="@id/item_home_tab_value_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <TextView
+            android:textColor="@color/color_text_main"
+            android:id="@id/item_home_tab_description_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+    <TextView
+        android:textSize="10.0sp"
+        android:textColor="@color/color_text_secondary"
+        android:id="@id/item_home_tab_last_date_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawablePadding="7.0dip"
+        android:layout_centerVertical="true"
+        android:drawableEnd="@mipmap/icon_next"
+        android:layout_marginEnd="15.0dip"
+        android:layout_alignParentEnd="true" />
+</RelativeLayout>

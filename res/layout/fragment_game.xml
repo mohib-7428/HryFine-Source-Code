@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:orientation="vertical"
+    android:background="@color/color_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View
+        android:id="@id/view_status_bar"
+        android:tag="skin:background:color_bg_page"
+        android:background="?theme_bg_page"
+        android:layout_width="fill_parent"
+        android:layout_height="0.0dip" />
+    <RelativeLayout
+        android:id="@id/rl_game1"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_16"
+        android:layout_marginTop="@dimen/dp_16"
+        android:layout_marginRight="@dimen/dp_16"
+        android:layout_below="@id/view_status_bar"
+        android:layout_marginHorizontal="@dimen/dp_16">
+        <ImageView
+            android:id="@id/iv_game1"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/bg_game1_banner_1"
+            android:scaleType="fitXY" />
+        <TextView
+            android:textSize="16.0sp"
+            android:textColor="@color/white"
+            android:id="@id/tvGame1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_24"
+            android:layout_marginRight="@dimen/dp_16"
+            android:layout_marginHorizontal="@dimen/dp_16" />
+    </RelativeLayout>
+    <com.google.android.ads.nativetemplates.TemplateView
+        android:id="@id/my_template"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_22"
+        android:layout_below="@id/rl_game1"
+        app:gnt_template_type="@layout/gnt_medium_template_view" />
+    <RelativeLayout
+        android:id="@id/rl_game2"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="200.0dip"
+        android:layout_marginLeft="@dimen/dp_16"
+        android:layout_marginTop="@dimen/dp_22"
+        android:layout_marginRight="@dimen/dp_16"
+        android:layout_alignParentBottom="true"
+        android:layout_marginHorizontal="@dimen/dp_16">
+        <ImageView
+            android:id="@id/iv_game2"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/bg_game2_banner_1"
+            android:scaleType="fitXY" />
+        <TextView
+            android:textSize="16.0sp"
+            android:textColor="@color/white"
+            android:id="@id/tvGame2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_16"
+            android:layout_marginTop="@dimen/dp_24"
+            android:layout_marginRight="@dimen/dp_16"
+            android:layout_marginHorizontal="@dimen/dp_16" />
+    </RelativeLayout>
+    <com.youth.banner.Banner
+        android:id="@id/banner"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_16"
+        android:layout_marginTop="@dimen/dp_16"
+        android:layout_marginRight="@dimen/dp_16"
+        android:layout_marginBottom="@dimen/dp_16"
+        android:layout_below="@id/my_template"
+        android:layout_marginHorizontal="@dimen/dp_16"
+        android:layout_marginVertical="@dimen/dp_16" />
+</RelativeLayout>

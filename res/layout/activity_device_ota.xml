@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@color/bg_page_main_light"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        layout="@layout/layout_title" />
+    <ScrollView
+        android:scrollbars="none"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:textSize="24.0sp"
+                android:textStyle="bold"
+                android:textColor="@color/title_textColor_light"
+                android:layout_gravity="center_horizontal"
+                android:id="@id/device_ota_des_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="90.0dip" />
+            <TextView
+                android:textColor="@color/title_textColor_light"
+                android:layout_gravity="center_horizontal"
+                android:id="@id/device_ota_tips_tv"
+                android:visibility="invisible"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp_10"
+                android:layout_marginTop="2.0dip"
+                android:layout_marginRight="@dimen/dp_10"
+                android:text="@string/update_hint_text"
+                android:layout_marginHorizontal="@dimen/dp_10" />
+            <RelativeLayout
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40.0dip">
+                <com.lianhezhuli.hyfit.view.OtaProgressView
+                    android:id="@id/device_ota_progress"
+                    android:layout_width="fill_parent"
+                    android:layout_height="300.0dip" />
+                <ImageView
+                    android:id="@id/device_ota_states_img"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/img_ota_newest"
+                    android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <TextView
+                android:textSize="20.0sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_gravity="center_horizontal"
+                android:id="@id/device_ota_file_progress_tv"
+                android:visibility="invisible"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/ota_part_num" />
+            <Button
+                android:enabled="false"
+                android:textSize="20.0sp"
+                android:textColor="@color/white"
+                android:id="@id/device_ota_update_btn"
+                android:background="@drawable/selector_ota_start_btn_bg"
+                android:layout_width="fill_parent"
+                android:layout_height="50.0dip"
+                android:layout_marginTop="90.0dip"
+                android:text="@string/update_text"
+                android:layout_marginStart="16.0dip"
+                android:layout_marginEnd="16.0dip" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

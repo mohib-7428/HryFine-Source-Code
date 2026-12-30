@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:orientation="vertical"
+    android:id="@id/rl_titile"
+    android:background="@color/title_bg_color"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/DIMEN_85PX"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:id="@id/title_bar_left_ll"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/DIMEN_55PX"
+        android:minWidth="@dimen/DIMEN_100PX"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/DIMEN_20PX">
+        <ImageView
+            android:id="@id/title_bar_left_img"
+            android:layout_width="@dimen/DIMEN_44PX"
+            android:layout_height="@dimen/DIMEN_44PX"
+            android:scaleType="fitXY"
+            android:contentDescription="@null" />
+        <TextView
+            android:textSize="@dimen/text_size28"
+            android:textColor="@color/title_text_color"
+            android:gravity="center"
+            android:id="@id/title_bar_left_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/DIMEN_85PX" />
+    </LinearLayout>
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:id="@id/ll_title_left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="@dimen/DIMEN_100PX"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/DIMEN_20PX">
+        <ImageView
+            android:id="@id/iv_title_left"
+            android:layout_width="@dimen/DIMEN_44PX"
+            android:layout_height="@dimen/DIMEN_44PX"
+            android:src="@mipmap/ico_title_back"
+            android:scaleType="fitXY"
+            android:contentDescription="@null" />
+        <com.ys.module.view.MarqueeTextView
+            android:textSize="18.0sp"
+            android:textColor="@color/title_text_color"
+            android:gravity="center"
+            android:id="@id/back_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxWidth="110.0dip"
+            android:lines="1"
+            android:layout_marginStart="20.0dip" />
+    </LinearLayout>
+    <com.ys.module.view.MarqueeTextView
+        android:textSize="@dimen/text_size32"
+        android:textColor="@color/title_text_color"
+        android:id="@id/title_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxWidth="100.0dip"
+        android:text=""
+        android:lines="1"
+        android:layout_centerInParent="true" />
+    <ImageView
+        android:id="@id/title_img"
+        android:visibility="gone"
+        android:layout_width="@dimen/DIMEN_30PX"
+        android:layout_height="@dimen/DIMEN_30PX"
+        android:scaleType="centerInside"
+        android:layout_centerInParent="true" />
+    <RelativeLayout
+        android:id="@id/rl_title_right"
+        android:layout_width="170.0dip"
+        android:layout_height="fill_parent"
+        android:layout_alignParentEnd="true">
+        <com.ys.module.view.MarqueeTextView
+            android:textSize="@dimen/text_size28"
+            android:textColor="@color/title_text_color"
+            android:gravity="center"
+            android:id="@id/right_btn"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:maxWidth="65.0dip"
+            android:lines="1"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="@dimen/DIMEN_22PX"
+            android:layout_alignParentEnd="true" />
+        <com.ys.module.view.MarqueeTextView
+            android:textSize="@dimen/text_size28"
+            android:textColor="@color/title_text_color"
+            android:gravity="center"
+            android:id="@id/right_btn2"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:maxWidth="65.0dip"
+            android:lines="1"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="15.0dip"
+            android:layout_toStartOf="@id/right_btn" />
+        <ImageView
+            android:id="@id/right_image"
+            android:visibility="gone"
+            android:layout_width="@dimen/DIMEN_44PX"
+            android:layout_height="@dimen/DIMEN_44PX"
+            android:layout_centerVertical="true"
+            android:contentDescription="@null"
+            android:layout_marginEnd="@dimen/DIMEN_22PX"
+            android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</RelativeLayout>

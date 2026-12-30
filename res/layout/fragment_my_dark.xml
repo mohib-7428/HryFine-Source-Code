@@ -1,0 +1,754 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@color/color_bg_page_dark"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View
+        android:id="@id/view_status_bar"
+        android:background="@color/color_bg_page_dark"
+        android:layout_width="fill_parent"
+        android:layout_height="0.0dip" />
+    <ScrollView
+        android:scrollbars="none"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <RelativeLayout
+                android:id="@id/fragment_my_user_rl"
+                android:background="@color/color_bg_page_dark"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+                <View
+                    android:id="@id/fragment_my_top_decoration_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:id="@id/fragment_my_user_info_ll"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="55.0dip"
+                    android:layout_marginStart="@dimen/margin_border">
+                    <me.panpf.sketch.SketchImageView
+                        android:id="@id/fragment_my_head_img"
+                        android:layout_width="60.0dip"
+                        android:layout_height="60.0dip"
+                        android:src="@mipmap/ico_head_def" />
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/margin_border">
+                        <TextView
+                            android:textSize="18.0sp"
+                            android:textColor="@android:color/white"
+                            android:id="@id/fragment_my_nickname_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="" />
+                        <TextView
+                            android:textSize="12.0sp"
+                            android:textColor="@android:color/white"
+                            android:id="@id/fragment_my_connect_status_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2.0dip"
+                            android:text="@string/disconnect_text" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:id="@id/fragment_my_points_ll"
+                    android:background="@drawable/shape_bg_my_points"
+                    android:padding="5.0dip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="45.0dip"
+                    android:layout_marginTop="62.0dip"
+                    android:minWidth="100.0dip"
+                    android:layout_marginStart="15.0dip"
+                    android:layout_alignParentEnd="true">
+                    <ImageView
+                        android:layout_width="26.0dip"
+                        android:layout_height="26.0dip"
+                        android:src="@mipmap/icon_points"
+                        android:layout_marginStart="@dimen/DIMEN_10PX" />
+                    <com.ys.module.view.MarqueeTextView
+                        android:textSize="18.0sp"
+                        android:textColor="#ffffe40e"
+                        android:id="@id/fragment_my_points_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:lines="1"
+                        android:layout_marginStart="5.0dip" />
+                </LinearLayout>
+                <RelativeLayout
+                    android:orientation="horizontal"
+                    android:id="@id/fragment_my_scan_device_rl"
+                    android:background="@drawable/shape_bg_my_search_device"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20.0dip"
+                    android:minHeight="45.0dip"
+                    android:layout_below="@id/fragment_my_user_info_ll"
+                    android:layout_marginStart="@dimen/margin_border"
+                    android:layout_marginEnd="@dimen/margin_border">
+                    <TextView
+                        android:textColor="@android:color/white"
+                        android:id="@id/fragment_my_device_search_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/scan_device_text"
+                        android:layout_centerInParent="true" />
+                    <LinearLayout
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:id="@id/fragment_my_device_info_ll"
+                        android:visibility="gone"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="15.0dip">
+                        <ImageView
+                            android:id="@id/fragment_my_device_icon_img"
+                            android:layout_width="30.0dip"
+                            android:layout_height="30.0dip"
+                            android:src="@mipmap/icon_fragment_my_device_disconnect" />
+                        <LinearLayout
+                            android:layout_gravity="center_vertical"
+                            android:orientation="vertical"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="16.0dip">
+                            <TextView
+                                android:textColor="@android:color/white"
+                                android:id="@id/fragment_my_device_info_tv"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content" />
+                            <LinearLayout
+                                android:orientation="horizontal"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content">
+                                <ImageView
+                                    android:id="@id/fragment_my_device_connect_states_img"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:src="@mipmap/icon_fragment_my_states_disconnect_dark" />
+                                <TextView
+                                    android:textSize="12.0sp"
+                                    android:textColor="@color/hour_minute_color"
+                                    android:layout_gravity="center_vertical"
+                                    android:id="@id/fragment_my_device_connect_states_tv"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/disconnect_text" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                    <ImageView
+                        android:id="@id/fragment_my_device_battery_img"
+                        android:visibility="gone"
+                        android:layout_width="25.0dip"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="15.0dip"
+                        android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+                <RelativeLayout
+                    android:id="@id/rlManual"
+                    android:background="@mipmap/bg_trans_round"
+                    android:layout_width="fill_parent"
+                    android:layout_height="40.0dip"
+                    android:layout_marginLeft="@dimen/margin_border"
+                    android:layout_marginTop="@dimen/dp_10"
+                    android:layout_marginRight="@dimen/margin_border"
+                    android:layout_marginHorizontal="@dimen/margin_border">
+                    <ImageView
+                        android:id="@id/ivShangxin"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/dp_12"
+                        android:layout_marginRight="@dimen/dp_12"
+                        android:src="@mipmap/icon_shangxin"
+                        android:layout_centerVertical="true"
+                        android:layout_marginHorizontal="@dimen/dp_12" />
+                    <com.ys.module.view.MarqueeTextView
+                        android:textColor="@color/white"
+                        android:visibility="gone"
+                        android:layout_width="180.0dip"
+                        android:layout_height="wrap_content"
+                        android:text="@string/manual_newly_launched"
+                        android:layout_centerVertical="true"
+                        android:layout_toEndOf="@id/ivShangxin" />
+                    <EditText
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/white"
+                        android:gravity="center_vertical"
+                        android:id="@id/teInput"
+                        android:background="@null"
+                        android:layout_width="fill_parent"
+                        android:layout_height="fill_parent"
+                        android:hint="@string/manual_newly_launched"
+                        android:layout_centerVertical="true"
+                        android:layout_toStartOf="@id/tvGoSee"
+                        android:layout_toEndOf="@id/ivShangxin" />
+                    <TextView
+                        android:textSize="@dimen/sp_12"
+                        android:textColor="@color/white"
+                        android:gravity="center"
+                        android:id="@id/tvGoSee"
+                        android:background="@mipmap/icon_go_see"
+                        android:paddingLeft="@dimen/dp_5"
+                        android:paddingTop="@dimen/dp_3"
+                        android:paddingRight="@dimen/dp_5"
+                        android:paddingBottom="@dimen/dp_3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/text_go_see"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="@dimen/dp_10"
+                        android:layout_toStartOf="@id/ivClose"
+                        android:paddingHorizontal="@dimen/dp_5"
+                        android:paddingVertical="@dimen/dp_3" />
+                    <ImageView
+                        android:id="@id/ivClose"
+                        android:layout_width="@dimen/dp_25"
+                        android:layout_height="@dimen/dp_25"
+                        android:src="@mipmap/icon_close"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="@dimen/dp_10"
+                        android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/fragment_my_earn_points_rl"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+                <RelativeLayout
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content">
+                    <ImageView
+                        android:id="@id/fragment_my_earn_points_img"
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15.0dip"
+                        android:src="@mipmap/img_my_earn_points"
+                        android:scaleType="fitCenter"
+                        android:adjustViewBounds="true"
+                        android:layout_marginStart="@dimen/margin_border"
+                        android:layout_marginEnd="@dimen/margin_border" />
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true">
+                        <com.ys.module.view.MarqueeTextView
+                            android:textSize="20.0sp"
+                            android:textColor="@color/color_blue_2"
+                            android:id="@id/tvGoldBean"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/my_earn_points"
+                            android:lines="1"
+                            android:layout_marginStart="100.0dip"
+                            android:layout_marginEnd="100.0dip" />
+                        <com.ys.module.view.MarqueeTextView
+                            android:textSize="20.0sp"
+                            android:textColor="@color/color_red_4"
+                            android:id="@id/tvWatchFace"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5.0dip"
+                            android:text="@string/my_exchange_dial"
+                            android:lines="1"
+                            android:layout_marginStart="100.0dip"
+                            android:layout_marginEnd="100.0dip" />
+                    </LinearLayout>
+                </RelativeLayout>
+            </RelativeLayout>
+            <LinearLayout
+                android:orientation="vertical"
+                android:background="@drawable/shape_bg_my_other_item"
+                android:paddingBottom="15.0dip"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15.0dip"
+                android:layout_marginStart="@dimen/margin_border"
+                android:layout_marginEnd="@dimen/margin_border">
+                <RelativeLayout
+                    android:id="@id/fragment_my_add_device_rl"
+                    android:visibility="gone"
+                    android:layout_width="fill_parent"
+                    android:layout_height="50.0dip">
+                    <ImageView
+                        android:id="@id/my_add_device_img"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_add_device_dark"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="@dimen/margin_border" />
+                    <TextView
+                        android:textColor="@android:color/white"
+                        android:id="@id/fragment_my_add_device_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/text_add_device"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="15.0dip"
+                        android:layout_toEndOf="@id/my_add_device_img" />
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_next"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignParentEnd="true"
+                        app:tint="@android:color/white" />
+                    <View
+                        android:background="@color/color_text_secondary"
+                        android:layout_width="fill_parent"
+                        android:layout_height="1.0dip"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignStart="@id/fragment_my_add_device_tv" />
+                </RelativeLayout>
+                <RelativeLayout
+                    android:id="@id/fragment_my_call_reminder_rl"
+                    android:visibility="gone"
+                    android:layout_width="fill_parent"
+                    android:layout_height="50.0dip">
+                    <ImageView
+                        android:id="@id/fragment_my_call_reminder_img"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_my_call_reminder_dark"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="@dimen/margin_border" />
+                    <TextView
+                        android:textColor="@android:color/white"
+                        android:id="@id/fragment_my_call_reminder_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/tv_call_remind"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="15.0dip"
+                        android:layout_toEndOf="@id/fragment_my_call_reminder_img" />
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_next"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignParentEnd="true"
+                        app:tint="@android:color/white" />
+                    <View
+                        android:background="@color/color_text_secondary"
+                        android:layout_width="fill_parent"
+                        android:layout_height="1.0dip"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignStart="@id/fragment_my_call_reminder_tv" />
+                </RelativeLayout>
+                <RelativeLayout
+                    android:id="@id/rl_device_state"
+                    android:layout_width="fill_parent"
+                    android:layout_height="50.0dip">
+                    <ImageView
+                        android:id="@id/iv_device_state"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_fragment_my_device_setting_dark"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="@dimen/margin_border" />
+                    <TextView
+                        android:textColor="@android:color/white"
+                        android:id="@id/tv_device_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/text_bracelet_setting"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="15.0dip"
+                        android:layout_toEndOf="@id/iv_device_state" />
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_next"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignParentEnd="true"
+                        app:tint="@android:color/white" />
+                    <View
+                        android:background="@color/color_text_secondary"
+                        android:layout_width="fill_parent"
+                        android:layout_height="1.0dip"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignStart="@id/tv_device_name" />
+                </RelativeLayout>
+                <RelativeLayout
+                    android:id="@id/my_watch_face_rl"
+                    android:visibility="gone"
+                    android:layout_width="fill_parent"
+                    android:layout_height="50.0dip">
+                    <ImageView
+                        android:id="@id/my_watch_face_img"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_fragment_my_dial_dark"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="@dimen/margin_border" />
+                    <TextView
+                        android:textColor="@android:color/white"
+                        android:id="@id/fragment_my_dial_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/text_watch_face"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="15.0dip"
+                        android:layout_toEndOf="@id/my_watch_face_img" />
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_next"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignParentEnd="true"
+                        app:tint="@android:color/white" />
+                    <View
+                        android:background="@color/color_text_secondary"
+                        android:layout_width="fill_parent"
+                        android:layout_height="1.0dip"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignStart="@id/fragment_my_dial_tv" />
+                </RelativeLayout>
+                <RelativeLayout
+                    android:id="@id/fragment_my_set_step_target"
+                    android:layout_width="fill_parent"
+                    android:layout_height="50.0dip">
+                    <ImageView
+                        android:id="@id/iv_step_target"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_fragment_my_set_target_dark"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="@dimen/margin_border" />
+                    <com.ys.module.view.MarqueeTextView
+                        android:textColor="@android:color/white"
+                        android:id="@id/fragment_my_set_step_target_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/step_target_text"
+                        android:lines="1"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="15.0dip"
+                        android:layout_marginEnd="20.0dip"
+                        android:layout_toStartOf="@id/fragment_my_step_target_tv"
+                        android:layout_toEndOf="@id/iv_step_target" />
+                    <TextView
+                        android:textColor="@color/color_text_secondary_dark"
+                        android:id="@id/fragment_my_step_target_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignParentEnd="true" />
+                    <View
+                        android:background="@color/color_text_secondary"
+                        android:layout_width="fill_parent"
+                        android:layout_height="1.0dip"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignStart="@id/fragment_my_set_step_target_tv" />
+                </RelativeLayout>
+                <RelativeLayout
+                    android:id="@id/fragment_my_unit_setting_rl"
+                    android:layout_width="fill_parent"
+                    android:layout_height="50.0dip">
+                    <ImageView
+                        android:id="@id/fragment_my_unit_setting_img"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_fragment_my_unit_setting_drak"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="@dimen/margin_border" />
+                    <TextView
+                        android:textColor="@android:color/white"
+                        android:id="@id/fragment_my_unit_setting_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/setting_switch_unit"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="15.0dip"
+                        android:layout_toEndOf="@id/fragment_my_unit_setting_img" />
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_next"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignParentEnd="true"
+                        app:tint="@android:color/white" />
+                    <View
+                        android:background="@color/color_text_secondary"
+                        android:layout_width="fill_parent"
+                        android:layout_height="1.0dip"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignStart="@id/fragment_my_unit_setting_tv" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:orientation="vertical"
+                android:background="@drawable/shape_bg_my_other_item"
+                android:paddingBottom="15.0dip"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15.0dip"
+                android:layout_marginStart="@dimen/margin_border"
+                android:layout_marginEnd="@dimen/margin_border">
+                <RelativeLayout
+                    android:id="@id/fragment_my_skin_setting_rl"
+                    android:layout_width="fill_parent"
+                    android:layout_height="50.0dip">
+                    <ImageView
+                        android:id="@id/fragment_my_skin_setting_img"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_fragment_my_skin_setting_dark"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="@dimen/margin_border" />
+                    <TextView
+                        android:textColor="@android:color/white"
+                        android:id="@id/fragment_my_skin_setting_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/setting_switch_theme"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="15.0dip"
+                        android:layout_toEndOf="@id/fragment_my_skin_setting_img" />
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_next"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignParentEnd="true"
+                        app:tint="@android:color/white" />
+                    <View
+                        android:background="@color/color_text_secondary"
+                        android:layout_width="fill_parent"
+                        android:layout_height="1.0dip"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignStart="@id/fragment_my_skin_setting_tv" />
+                </RelativeLayout>
+                <RelativeLayout
+                    android:id="@id/my_notification_rl"
+                    android:layout_width="fill_parent"
+                    android:layout_height="50.0dip">
+                    <ImageView
+                        android:id="@id/my_notification_img"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_setting_keep_alive_dark"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="@dimen/margin_border" />
+                    <com.ys.module.view.MarqueeTextView
+                        android:textColor="@android:color/white"
+                        android:id="@id/fragment_my_background_permission_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:maxWidth="200.0dip"
+                        android:text="@string/text_background_protection"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="15.0dip"
+                        android:layout_toEndOf="@id/my_notification_img" />
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_next"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignParentEnd="true"
+                        app:tint="@android:color/white" />
+                    <View
+                        android:background="@color/color_text_secondary"
+                        android:layout_width="fill_parent"
+                        android:layout_height="1.0dip"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignStart="@id/fragment_my_background_permission_tv" />
+                </RelativeLayout>
+                <RelativeLayout
+                    android:id="@id/my_permission_rl"
+                    android:layout_width="fill_parent"
+                    android:layout_height="50.0dip">
+                    <ImageView
+                        android:id="@id/my_permission_img"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_setting_permission_dark"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="@dimen/margin_border" />
+                    <com.ys.module.view.MarqueeTextView
+                        android:textColor="@android:color/white"
+                        android:id="@id/fragment_my_permission_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/text_permission_management"
+                        android:lines="1"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="15.0dip"
+                        android:layout_marginEnd="20.0dip"
+                        android:layout_toStartOf="@id/fragment_my_permission_arrow_img"
+                        android:layout_toEndOf="@id/my_permission_img" />
+                    <ImageView
+                        android:id="@id/fragment_my_permission_arrow_img"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_next"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignParentEnd="true"
+                        app:tint="@android:color/white" />
+                    <View
+                        android:background="@color/color_text_secondary"
+                        android:layout_width="fill_parent"
+                        android:layout_height="1.0dip"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignStart="@id/fragment_my_permission_tv" />
+                </RelativeLayout>
+                <RelativeLayout
+                    android:id="@id/rlUserManual"
+                    android:layout_width="fill_parent"
+                    android:layout_height="50.0dip">
+                    <ImageView
+                        android:id="@id/ivUserManual"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_user_manual"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="@dimen/margin_border" />
+                    <TextView
+                        android:textColor="@android:color/white"
+                        android:id="@id/tvUserManual"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/user_manual_text"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="15.0dip"
+                        android:layout_toEndOf="@id/ivUserManual" />
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_next"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignParentEnd="true"
+                        app:tint="@android:color/white" />
+                    <View
+                        android:background="@color/color_text_secondary"
+                        android:layout_width="fill_parent"
+                        android:layout_height="1.0dip"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignStart="@id/tvUserManual" />
+                </RelativeLayout>
+                <RelativeLayout
+                    android:id="@id/fragment_my_about_rl"
+                    android:layout_width="fill_parent"
+                    android:layout_height="50.0dip">
+                    <ImageView
+                        android:id="@id/iv_about_setting"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_fragment_my_about_dark"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="@dimen/margin_border" />
+                    <TextView
+                        android:textColor="@android:color/white"
+                        android:id="@id/fragment_my_about_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/text_about"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="15.0dip"
+                        android:layout_toEndOf="@id/iv_about_setting" />
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_next"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignParentEnd="true"
+                        app:tint="@android:color/white" />
+                    <View
+                        android:background="@color/color_text_secondary"
+                        android:layout_width="fill_parent"
+                        android:layout_height="1.0dip"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignStart="@id/fragment_my_about_tv" />
+                </RelativeLayout>
+                <RelativeLayout
+                    android:id="@id/fragment_my_feedback_rl"
+                    android:layout_width="fill_parent"
+                    android:layout_height="50.0dip">
+                    <ImageView
+                        android:id="@id/iv_feedback_setting"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_fragment_my_feedback"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="@dimen/margin_border" />
+                    <TextView
+                        android:textColor="@android:color/white"
+                        android:id="@id/fragment_my_feedback_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/fb_question_suggest"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="15.0dip"
+                        android:layout_toEndOf="@id/iv_feedback_setting" />
+                    <ImageView
+                        android:id="@id/feedback_net_iv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_next"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignParentEnd="true"
+                        app:tint="@android:color/white" />
+                    <View
+                        android:background="@color/color_text_secondary"
+                        android:layout_width="fill_parent"
+                        android:layout_height="1.0dip"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginEnd="@dimen/margin_border"
+                        android:layout_alignStart="@id/fragment_my_feedback_tv" />
+                    <View
+                        android:id="@id/un_read_view"
+                        android:background="@drawable/red_circle_shape"
+                        android:layout_width="8.0dip"
+                        android:layout_height="8.0dip"
+                        android:layout_toLeftOf="@id/feedback_net_iv"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="20.0dip" />
+                </RelativeLayout>
+            </LinearLayout>
+            <View
+                android:layout_width="wrap_content"
+                android:layout_height="30.0dip" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

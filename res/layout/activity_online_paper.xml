@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:orientation="vertical"
+    android:background="@color/page_bg_color"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        android:id="@id/online_paper_title"
+        layout="@layout/layout_title" />
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@id/online_paper_refresh_view"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10.0dip"
+        android:layout_below="@id/online_paper_title">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/online_paper_recycler"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" />
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <com.qmuiteam.qmui.widget.QMUIEmptyView
+        android:id="@id/online_paper_empty_view"
+        android:background="@color/qmui_config_color_white"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_below="@id/online_paper_title" />
+</RelativeLayout>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        android:id="@id/item_options_title_ll"
+        android:background="@color/page_bg_color"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:textColor="@color/actionsheet_blue"
+            android:gravity="center"
+            android:id="@id/tv_cancel"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/DIMEN_60PX"
+            android:layout_marginTop="@dimen/DIMEN_10PX"
+            android:layout_marginBottom="@dimen/DIMEN_10PX"
+            android:minWidth="@dimen/DIMEN_120PX"
+            android:text="@string/text_cancel"
+            android:layout_marginStart="@dimen/DIMEN_30PX"
+            style="@style/item_tv_left_style" />
+        <TextView
+            android:textColor="@color/input_hint_color"
+            android:gravity="center"
+            android:id="@id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/DIMEN_60PX"
+            android:maxLines="1"
+            android:layout_centerHorizontal="true" />
+        <TextView
+            android:textColor="@color/actionsheet_blue"
+            android:gravity="center"
+            android:id="@id/tv_finish"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/DIMEN_60PX"
+            android:minWidth="@dimen/DIMEN_120PX"
+            android:text="@string/text_confirm"
+            android:layout_marginEnd="@dimen/DIMEN_30PX"
+            android:layout_alignParentEnd="true"
+            style="@style/item_tv_left_style" />
+    </RelativeLayout>
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@id/optionspicker"
+        android:background="@android:color/white"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <com.bigkoo.pickerview.lib.WheelView
+            android:id="@id/options1"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.0" />
+        <com.bigkoo.pickerview.lib.WheelView
+            android:id="@id/options2"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.0" />
+        <com.bigkoo.pickerview.lib.WheelView
+            android:id="@id/options3"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

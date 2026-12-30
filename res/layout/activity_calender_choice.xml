@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        layout="@layout/layout_title" />
+    <LinearLayout
+        android:orientation="horizontal"
+        android:background="?theme_bg_page"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="16.0dip">
+        <TextView
+            android:textSize="20.0sp"
+            android:textStyle="bold"
+            android:textColor="?theme_title_text_color"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/history_data" />
+        <TextView
+            android:textSize="14.0sp"
+            android:textColor="?theme_title_text_color"
+            android:id="@id/check_date_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16.0dip" />
+    </LinearLayout>
+    <LinearLayout
+        android:orientation="horizontal"
+        android:background="?theme_bg_page"
+        android:layout_width="fill_parent"
+        android:layout_height="60.0dip"
+        android:paddingStart="5.0dip"
+        android:paddingEnd="5.0dip">
+        <RelativeLayout
+            android:id="@id/fragment_history_now_rl"
+            android:visibility="gone"
+            android:layout_width="0.0dip"
+            android:layout_height="fill_parent"
+            android:layout_weight="1.0">
+            <ImageView
+                android:id="@id/fragment_history_now_img"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:button="@null"
+                android:src="@mipmap/icon_history_now_un"
+                android:layout_centerInParent="true" />
+            <com.ys.module.view.MarqueeTextView
+                android:textColor="?theme_title_text_color"
+                android:gravity="center"
+                android:id="@id/fragment_history_now_tv"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/calender_today_view"
+                android:layout_alignParentBottom="true"
+                android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout
+            android:orientation="vertical"
+            android:id="@id/fragment_history_day_rl"
+            android:layout_width="0.0dip"
+            android:layout_height="fill_parent"
+            android:layout_weight="1.0">
+            <ImageView
+                android:id="@id/fragment_history_day_img"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:button="@null"
+                android:src="@mipmap/icon_calender_day"
+                android:layout_centerInParent="true" />
+            <com.ys.module.view.MarqueeTextView
+                android:textColor="@color/sport_title_checked"
+                android:gravity="center"
+                android:id="@id/fragment_history_day_tv"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/calender_day_view"
+                android:layout_alignParentBottom="true"
+                android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout
+            android:orientation="vertical"
+            android:id="@id/fragment_history_week_rl"
+            android:layout_width="0.0dip"
+            android:layout_height="fill_parent"
+            android:layout_weight="1.0">
+            <com.ys.module.view.MarqueeTextView
+                android:textColor="?theme_title_text_color"
+                android:gravity="center"
+                android:id="@id/fragment_history_week_tv"
+                android:tag="skin:textColor:title_textColor"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/calender_week_view"
+                android:layout_alignParentBottom="true"
+                android:layout_centerHorizontal="true" />
+            <ImageView
+                android:id="@id/fragment_history_week_img"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:button="@null"
+                android:src="@mipmap/icon_calender_week_un"
+                android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <RelativeLayout
+            android:orientation="vertical"
+            android:id="@id/fragment_history_month_rl"
+            android:layout_width="0.0dip"
+            android:layout_height="fill_parent"
+            android:layout_weight="1.0">
+            <com.ys.module.view.MarqueeTextView
+                android:textColor="?theme_title_text_color"
+                android:gravity="center"
+                android:id="@id/fragment_history_month_tv"
+                android:tag="skin:textColor:title_textColor"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/calender_month_view"
+                android:layout_alignParentBottom="true"
+                android:layout_centerHorizontal="true" />
+            <ImageView
+                android:id="@id/fragment_history_month_img"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:button="@null"
+                android:src="@mipmap/icon_calender_month_un"
+                android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <RelativeLayout
+            android:orientation="vertical"
+            android:id="@id/fragment_history_year_rl"
+            android:layout_width="0.0dip"
+            android:layout_height="fill_parent"
+            android:layout_weight="1.0">
+            <com.ys.module.view.MarqueeTextView
+                android:textColor="?theme_title_text_color"
+                android:gravity="center"
+                android:id="@id/fragment_history_year_tv"
+                android:tag="skin:textColor:title_textColor"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/calender_year_view"
+                android:layout_alignParentBottom="true"
+                android:layout_centerHorizontal="true" />
+            <ImageView
+                android:id="@id/fragment_history_year_img"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:button="@null"
+                android:src="@mipmap/icon_calender_year_un"
+                android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <androidx.viewpager.widget.ViewPager
+        android:id="@id/calendar_statistics_vp"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+</LinearLayout>

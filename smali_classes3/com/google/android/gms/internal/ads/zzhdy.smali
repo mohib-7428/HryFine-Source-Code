@@ -1,0 +1,37 @@
+.class public Lcom/google/android/gms/internal/ads/zzhdy;
+.super Lcom/google/android/gms/internal/ads/zzhei;
+.source "com.google.android.gms:play-services-ads@@25.5.0"
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/google/android/gms/internal/ads/zzhei;-><init>()V
+
+    return-void
+.end method
+
+.method public static zzw(Lcom/google/common/util/concurrent/ListenableFuture;)Lcom/google/android/gms/internal/ads/zzhdy;
+    .locals 1
+
+    .line 1
+    instance-of v0, p0, Lcom/google/android/gms/internal/ads/zzhdy;
+
+    if-eqz v0, :cond_0
+
+    check-cast p0, Lcom/google/android/gms/internal/ads/zzhdy;
+
+    goto :goto_0
+
+    .line 2
+    :cond_0
+    new-instance v0, Lcom/google/android/gms/internal/ads/zzhdz;
+
+    invoke-direct {v0, p0}, Lcom/google/android/gms/internal/ads/zzhdz;-><init>(Lcom/google/common/util/concurrent/ListenableFuture;)V
+
+    move-object p0, v0
+
+    :goto_0
+    return-object p0
+.end method

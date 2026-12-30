@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="50.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:textSize="12.0sp"
+        android:textColor="?theme_main_text_color"
+        android:id="@id/left_time"
+        android:text="12:00"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="15.0dip"
+        style="@style/wrap" />
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent"
+        android:layout_marginEnd="15.0dip"
+        android:layout_alignParentEnd="true">
+        <TextView
+            android:textSize="12.0sp"
+            android:textStyle="bold"
+            android:textColor="?theme_main_text_color"
+            android:id="@id/right_high_value"
+            style="@style/wrap" />
+        <TextView
+            android:textSize="12.0sp"
+            android:textStyle="bold"
+            android:textColor="?theme_main_text_color"
+            android:text="/"
+            style="@style/wrap" />
+        <TextView
+            android:textSize="12.0sp"
+            android:textStyle="bold"
+            android:textColor="?theme_main_text_color"
+            android:id="@id/right_low_value"
+            style="@style/wrap" />
+        <TextView
+            android:textSize="12.0sp"
+            android:textStyle="bold"
+            android:textColor="?theme_main_text_color"
+            android:text="@string/unit_mmhg"
+            style="@style/wrap" />
+    </LinearLayout>
+    <View
+        android:background="?theme_history_item_divider_color"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0dip"
+        android:layout_alignParentBottom="true" />
+</RelativeLayout>

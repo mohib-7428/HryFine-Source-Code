@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        layout="@layout/layout_title" />
+    <RelativeLayout
+        android:id="@id/rl_no_allday_switch"
+        android:background="?theme_main_bottom_navigator_bg"
+        android:visibility="gone"
+        style="@style/item_rl_twenty_top_style">
+        <TextView
+            android:textColor="?theme_title_text_color"
+            android:text="@string/switch_state_allday_text"
+            android:layout_centerVertical="true"
+            style="@style/item_tv_left_no_iv_style" />
+        <CheckBox
+            android:id="@id/cb_switch_allday"
+            style="@style/item_cb_right_style" />
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@id/rl_no_disturbing_switch"
+        android:background="?theme_main_bottom_navigator_bg"
+        style="@style/item_rl_twenty_top_style">
+        <TextView
+            android:textColor="?theme_title_text_color"
+            android:text="@string/switch_state_text"
+            android:layout_centerVertical="true"
+            style="@style/item_tv_left_no_iv_style" />
+        <CheckBox
+            android:id="@id/cb_switch"
+            style="@style/item_cb_right_style" />
+    </RelativeLayout>
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@id/pw_time_layout"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <RelativeLayout
+            android:id="@id/rl_sedentary_start_time"
+            android:background="?theme_main_bottom_navigator_bg"
+            style="@style/item_rl_twenty_top_style">
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:text="@string/tv_sedentary_start_time"
+                style="@style/item_tv_left_no_iv_style" />
+            <TextView
+                android:textColor="?theme_secondary_text_color"
+                android:id="@id/item_tv_sedentary_start_time"
+                android:text="12:00 上午"
+                style="@style/item_tv_right_no_iv_style" />
+        </RelativeLayout>
+        <View
+            android:background="?theme_main_bottom_navigator_divider"
+            style="@style/ll_cut_style" />
+        <RelativeLayout
+            android:id="@id/rl_sedentary_end_time"
+            android:background="?theme_main_bottom_navigator_bg"
+            style="@style/item_rl_style">
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:text="@string/tv_sedentary_end_time"
+                style="@style/item_tv_left_no_iv_style" />
+            <TextView
+                android:textColor="?theme_secondary_text_color"
+                android:id="@id/item_tv_sedentary_end_time"
+                android:text="12:00 上午"
+                style="@style/item_tv_right_no_iv_style" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

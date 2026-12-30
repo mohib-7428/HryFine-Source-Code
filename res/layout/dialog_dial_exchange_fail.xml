@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <View
+            android:background="@drawable/shape_white_corner_15"
+            android:layout_width="fill_parent"
+            android:layout_height="330.0dip"
+            android:layout_marginTop="90.0dip"
+            android:layout_marginStart="30.0dip"
+            android:layout_marginEnd="30.0dip" />
+        <ImageView
+            android:id="@id/dialog_dial_exchange_fail_img"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/img_dial_exchange_fail"
+            android:adjustViewBounds="true"
+            android:layout_centerHorizontal="true" />
+        <LinearLayout
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15.0dip"
+            android:layout_below="@id/dialog_dial_exchange_fail_img"
+            android:layout_centerHorizontal="true">
+            <TextView
+                android:textSize="30.0sp"
+                android:textStyle="bold"
+                android:textColor="@color/color_yellow_2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/text_points_insufficient" />
+            <TextView
+                android:textSize="20.0sp"
+                android:textColor="@color/color_text_main"
+                android:id="@id/dialog_dial_exchange_fail_need_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15.0dip"
+                android:text="@string/text_exchange_fail_prompt1"
+                android:lines="1" />
+            <TextView
+                android:textSize="20.0sp"
+                android:textColor="@color/color_text_main"
+                android:id="@id/dialog_dial_exchange_fail_existing_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5.0dip"
+                android:text="@string/text_exchange_fail_prompt"
+                android:lines="1" />
+            <LinearLayout
+                android:orientation="horizontal"
+                android:id="@id/dialog_dial_exchange_fail_btn_ll"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20.0dip">
+                <TextView
+                    android:textSize="16.0sp"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/white"
+                    android:gravity="center"
+                    android:id="@id/dialog_dial_exchange_fail_video_tv"
+                    android:background="@drawable/shape_exchange_dial_fail_btn_bg"
+                    android:layout_width="wrap_content"
+                    android:layout_height="50.0dip"
+                    android:text="@string/text_watch_video"
+                    android:paddingStart="20.0dip"
+                    android:paddingEnd="20.0dip" />
+                <TextView
+                    android:textSize="16.0sp"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/white"
+                    android:gravity="center"
+                    android:id="@id/dialog_dial_exchange_fail_task_tv"
+                    android:background="@drawable/shape_exchange_dial_fail_btn_bg"
+                    android:layout_width="wrap_content"
+                    android:layout_height="50.0dip"
+                    android:text="@string/text_do_the_task"
+                    android:paddingStart="20.0dip"
+                    android:paddingEnd="20.0dip"
+                    android:layout_marginStart="30.0dip" />
+            </LinearLayout>
+            <TextView
+                android:textSize="16.0sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:gravity="center"
+                android:id="@id/dialog_dial_exchange_fail_countdown_tv"
+                android:background="@drawable/shape_exchange_dial_fail_btn_bg"
+                android:visibility="gone"
+                android:layout_width="180.0dip"
+                android:layout_height="50.0dip"
+                android:layout_marginTop="20.0dip"
+                android:text="@string/text_please_wait"
+                android:alpha="0.5"
+                android:paddingStart="20.0dip"
+                android:paddingEnd="20.0dip" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

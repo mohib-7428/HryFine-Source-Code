@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:background="@color/page_bg_color"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:gravity="center"
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <include
+                android:id="@id/forget_pwd_title"
+                layout="@layout/layout_title" />
+            <ImageView
+                android:background="@color/trans"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40.0dip"
+                android:src="@mipmap/icon_forget_logo" />
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40.0dip"
+                android:paddingStart="30.0dip"
+                android:paddingEnd="30.0dip">
+                <TextView
+                    android:textSize="20.0sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/black"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10.0dip"
+                    android:text="@string/email_text" />
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:layout_width="fill_parent"
+                    android:layout_height="45.0dip">
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_login_email" />
+                    <EditText
+                        android:textSize="14.0sp"
+                        android:textColorHint="@color/color_gray_3"
+                        android:ellipsize="end"
+                        android:id="@id/forget_pwd_account_et"
+                        android:background="@null"
+                        android:layout_width="0.0dip"
+                        android:layout_height="fill_parent"
+                        android:hint="@string/input_email_text"
+                        android:maxLines="1"
+                        android:singleLine="true"
+                        android:layout_weight="1.0"
+                        android:inputType="textEmailAddress"
+                        android:layout_marginStart="15.0dip"
+                        android:importantForAutofill="no" />
+                    <ImageView
+                        android:id="@id/forget_pwd_account_delete_img"
+                        android:layout_width="30.0dip"
+                        android:layout_height="30.0dip"
+                        android:src="@mipmap/icon_login_delete"
+                        android:scaleType="center" />
+                </LinearLayout>
+                <View
+                    android:background="@color/color_gray_4"
+                    style="@style/ll_cut_style" />
+                <EditText
+                    android:textSize="14.0sp"
+                    android:textColorHint="@color/color_gray_3"
+                    android:id="@id/forget_pwd_device_name_et"
+                    android:background="@null"
+                    android:visibility="gone"
+                    android:layout_width="fill_parent"
+                    android:layout_height="45.0dip"
+                    android:hint="@string/input_device_name"
+                    android:maxLines="1"
+                    android:maxLength="6"
+                    android:inputType="text" />
+                <com.ys.module.view.MarqueeTextView
+                    android:textSize="20.0sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/black"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10.0dip"
+                    android:text="@string/pswd_text" />
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:layout_width="fill_parent"
+                    android:layout_height="45.0dip">
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_login_pwd" />
+                    <com.ys.module.view.MarqueeTextView
+                        android:maxWidth="110.0dip"
+                        android:text="@string/new_pswd_text"
+                        android:layout_marginStart="5.0dip"
+                        style="@style/tv_tab_title_style" />
+                    <EditText
+                        android:textSize="14.0sp"
+                        android:textColorHint="@color/color_gray_3"
+                        android:ellipsize="end"
+                        android:id="@id/forget_pwd_new_pwd_et"
+                        android:background="@null"
+                        android:layout_width="0.0dip"
+                        android:layout_height="fill_parent"
+                        android:hint="@string/input_new_pswd_text"
+                        android:maxLines="1"
+                        android:singleLine="true"
+                        android:maxLength="16"
+                        android:digits="@string/valid_char_text"
+                        android:layout_weight="1.0"
+                        android:inputType="textPassword"
+                        android:layout_marginStart="15.0dip" />
+                    <CheckBox
+                        android:id="@id/forget_pwd_visible_cb"
+                        android:background="@android:color/transparent"
+                        android:layout_width="30.0dip"
+                        android:layout_height="40.0dip"
+                        android:button="@null"
+                        android:drawableEnd="@drawable/selector_pwd_visible"
+                        android:paddingStart="10.0dip"
+                        android:paddingEnd="10.0dip" />
+                </LinearLayout>
+                <View
+                    android:background="@color/color_gray_4"
+                    style="@style/ll_cut_style" />
+                <com.ys.module.view.MarqueeTextView
+                    android:textSize="20.0sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/black"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10.0dip"
+                    android:text="@string/config_pswd_text" />
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:layout_width="fill_parent"
+                    android:layout_height="45.0dip">
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_register_confirm_code" />
+                    <EditText
+                        android:textSize="14.0sp"
+                        android:textColorHint="@color/color_gray_3"
+                        android:ellipsize="end"
+                        android:id="@id/forget_pwd_confirm_pwd_et"
+                        android:background="@null"
+                        android:layout_width="0.0dip"
+                        android:layout_height="fill_parent"
+                        android:hint="@string/input_config_pswd_text"
+                        android:maxLines="1"
+                        android:singleLine="true"
+                        android:maxLength="16"
+                        android:digits="@string/valid_char_text"
+                        android:layout_weight="1.0"
+                        android:inputType="textPassword"
+                        android:layout_marginStart="15.0dip"
+                        android:importantForAutofill="no" />
+                    <CheckBox
+                        android:id="@id/forget_pwd_confirm_visible_cb"
+                        android:background="@android:color/transparent"
+                        android:layout_width="30.0dip"
+                        android:layout_height="40.0dip"
+                        android:button="@null"
+                        android:drawableEnd="@drawable/selector_pwd_visible"
+                        android:paddingStart="10.0dip"
+                        android:paddingEnd="10.0dip" />
+                </LinearLayout>
+                <View
+                    android:background="@color/color_gray_4"
+                    style="@style/ll_cut_style" />
+            </LinearLayout>
+            <Button
+                android:id="@id/btn_submit"
+                android:background="@drawable/btn_border_round_green"
+                android:layout_marginTop="40.0dip"
+                android:text="@string/text_confirm"
+                android:layout_marginStart="40.0dip"
+                android:layout_marginEnd="40.0dip"
+                style="@style/btn_radius_style" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

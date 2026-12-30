@@ -1,0 +1,44 @@
+.class public Lcom/tencent/cos/xml/model/ci/ai/PostSoundHound;
+.super Ljava/lang/Object;
+.source "PostSoundHound.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/tencent/cos/xml/model/ci/ai/PostSoundHound$PostSoundHoundOperation;,
+        Lcom/tencent/cos/xml/model/ci/ai/PostSoundHound$PostSoundHoundInput;
+    }
+.end annotation
+
+
+# instance fields
+.field public callBack:Ljava/lang/String;
+
+.field public callBackFormat:Ljava/lang/String;
+
+.field public callBackMqConfig:Lcom/tencent/cos/xml/model/ci/common/CallBackMqConfig;
+
+.field public callBackType:Ljava/lang/String;
+
+.field public input:Lcom/tencent/cos/xml/model/ci/ai/PostSoundHound$PostSoundHoundInput;
+
+.field public operation:Lcom/tencent/cos/xml/model/ci/ai/PostSoundHound$PostSoundHoundOperation;
+
+.field public tag:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 29
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 34
+    const-string v0, "SoundHound"
+
+    iput-object v0, p0, Lcom/tencent/cos/xml/model/ci/ai/PostSoundHound;->tag:Ljava/lang/String;
+
+    return-void
+.end method

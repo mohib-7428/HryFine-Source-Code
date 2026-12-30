@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@android:id/background"
+        android:drawable="@mipmap/dial_download_progress" />
+    <item
+        android:id="@android:id/progress">
+        <color
+            android:color="@color/trans" />
+        <scale
+            android:scaleGravity="top" />
+    </item>
+</layer-list>

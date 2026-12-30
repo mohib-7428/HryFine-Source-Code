@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@id/item_my_dial_rl"
+    android:background="@color/page_bg_color"
+    android:layout_width="190.0dip"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.qmuiteam.qmui.widget.QMUIRadiusImageView2
+        android:id="@id/item_my_dial_img"
+        android:layout_width="180.0dip"
+        android:layout_height="210.0dip"
+        android:layout_marginTop="10.0dip"
+        android:src="@mipmap/default_dial_loading_4"
+        android:layout_centerInParent="true" />
+    <ImageView
+        android:id="@id/item_my_dial_delete_img"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/icon_my_dial_delete"
+        android:layout_alignParentEnd="true" />
+</RelativeLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="horizontal"
+    android:background="@drawable/shape_white_corner_15"
+    android:layout_width="fill_parent"
+    android:layout_height="95.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:layout_gravity="center_vertical"
+        android:background="@drawable/shape_ble_search_device_bg"
+        android:layout_width="60.0dip"
+        android:layout_height="60.0dip"
+        android:layout_margin="15.0dip"
+        android:src="@mipmap/icon_ble_device"
+        android:scaleType="center" />
+    <LinearLayout
+        android:layout_gravity="center_vertical"
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <TextView
+            android:textColor="@color/color_black_2"
+            android:id="@id/item_ble_search_name_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <TextView
+            android:textColor="#ff939393"
+            android:id="@id/item_ble_search_mac_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5.0dip" />
+    </LinearLayout>
+</LinearLayout>

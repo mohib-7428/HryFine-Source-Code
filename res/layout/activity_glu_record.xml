@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        android:id="@id/bp_title_layout"
+        layout="@layout/layout_title" />
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16.0dip">
+        <ImageView
+            android:id="@id/left_data_iv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="?theme_new_left_arrow"
+            android:layout_marginStart="16.0dip"
+            android:layout_marginEnd="@dimen/DIMEN_6PX" />
+        <TextView
+            android:textSize="14.0sp"
+            android:textColor="?theme_title_text_color"
+            android:id="@id/hr_show_date_time_tv"
+            android:layout_marginStart="32.0dip"
+            android:layout_marginEnd="32.0dip"
+            style="@style/wrap" />
+        <ImageView
+            android:id="@id/right_data_iv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="?theme_new_right_arrow"
+            android:layout_marginStart="@dimen/DIMEN_6PX"
+            android:layout_marginEnd="16.0dip" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16.0dip">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/history_glu_recycler"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

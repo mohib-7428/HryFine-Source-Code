@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:orientation="vertical"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        android:id="@id/title_rl"
+        android:background="?theme_bg_tab"
+        android:layout_width="fill_parent"
+        android:layout_height="44.0dip">
+        <ImageView
+            android:id="@id/contact_back_iv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/icon_left_arrow_grey"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="22.0dip" />
+        <TextView
+            android:textSize="20.0sp"
+            android:textColor="?theme_title_text_color"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/contact_title"
+            android:layout_centerInParent="true" />
+        <TextView
+            android:textSize="12.0sp"
+            android:textColor="?theme_title_text_color"
+            android:orientation="horizontal"
+            android:id="@id/contact_cancel_tv"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/text_cancel"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="16.0dip"
+            android:layout_alignParentEnd="true" />
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@id/contact_add_ll"
+            android:visibility="visible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="16.0dip"
+            android:layout_alignParentEnd="true">
+            <ImageView
+                android:id="@id/contact_add_iv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="?theme_contact_add" />
+            <ImageView
+                android:id="@id/contact_sync_iv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="?theme_contact_sync"
+                android:layout_marginStart="16.0dip" />
+        </LinearLayout>
+    </RelativeLayout>
+    <TextView
+        android:textColor="?theme_title_text_color"
+        android:id="@id/contact_no_data_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/contact_no_data"
+        android:layout_centerInParent="true" />
+    <RelativeLayout
+        android:id="@id/contact_list_rl"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_below="@id/title_rl">
+        <SearchView
+            android:id="@id/contact_search_view"
+            android:background="?theme_contact_search_bg"
+            android:layout_width="fill_parent"
+            android:layout_height="36.0dip"
+            android:layout_margin="16.0dip"
+            android:inputType="textFilter"
+            android:iconifiedByDefault="false"
+            android:showDividers="none"
+            android:queryHint="@string/contact_search_hint"
+            android:searchIcon="?theme_contact_search_icon"
+            android:queryBackground="@null"
+            android:submitBackground="@null" />
+        <ListView
+            android:id="@id/contact_list"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:divider="@null"
+            android:layout_below="@id/contact_search_view" />
+    </RelativeLayout>
+</RelativeLayout>

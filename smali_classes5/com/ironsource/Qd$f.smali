@@ -1,0 +1,117 @@
+.class Lcom/ironsource/Qd$f;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/ironsource/Qd;->a(Lcom/ironsource/kd;Lcom/ironsource/mediationsdk/adunit/adapter/utility/AdInfo;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Lcom/ironsource/kd;
+
+.field final synthetic b:Lcom/ironsource/mediationsdk/adunit/adapter/utility/AdInfo;
+
+.field final synthetic c:Lcom/ironsource/Qd;
+
+
+# direct methods
+.method constructor <init>(Lcom/ironsource/Qd;Lcom/ironsource/kd;Lcom/ironsource/mediationsdk/adunit/adapter/utility/AdInfo;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lcom/ironsource/Qd$f;->c:Lcom/ironsource/Qd;
+
+    iput-object p2, p0, Lcom/ironsource/Qd$f;->a:Lcom/ironsource/kd;
+
+    iput-object p3, p0, Lcom/ironsource/Qd$f;->b:Lcom/ironsource/mediationsdk/adunit/adapter/utility/AdInfo;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lcom/ironsource/Qd$f;->c:Lcom/ironsource/Qd;
+
+    invoke-static {v0}, Lcom/ironsource/Qd;->-$$Nest$fgetc(Lcom/ironsource/Qd;)Lcom/ironsource/sb;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    .line 2
+    iget-object v2, p0, Lcom/ironsource/Qd$f;->a:Lcom/ironsource/kd;
+
+    iget-object v3, p0, Lcom/ironsource/Qd$f;->b:Lcom/ironsource/mediationsdk/adunit/adapter/utility/AdInfo;
+
+    invoke-static {v0, v3}, Lcom/ironsource/Qd;->r(Lcom/ironsource/Qd;Lcom/ironsource/mediationsdk/adunit/adapter/utility/AdInfo;)Lcom/ironsource/mediationsdk/adunit/adapter/utility/AdInfo;
+
+    move-result-object v0
+
+    invoke-interface {v1, v2, v0}, Lcom/ironsource/sb;->a(Lcom/ironsource/kd;Lcom/ironsource/mediationsdk/adunit/adapter/utility/AdInfo;)V
+
+    .line 3
+    sget-object v0, Lcom/ironsource/mediationsdk/logger/IronLog;->CALLBACK:Lcom/ironsource/mediationsdk/logger/IronLog;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "onAdClicked() placement = "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v2, p0, Lcom/ironsource/Qd$f;->a:Lcom/ironsource/kd;
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    const-string v2, ", adInfo = "
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lcom/ironsource/Qd$f;->c:Lcom/ironsource/Qd;
+
+    iget-object v3, p0, Lcom/ironsource/Qd$f;->b:Lcom/ironsource/mediationsdk/adunit/adapter/utility/AdInfo;
+
+    .line 4
+    invoke-static {v2, v3}, Lcom/ironsource/Qd;->s(Lcom/ironsource/Qd;Lcom/ironsource/mediationsdk/adunit/adapter/utility/AdInfo;)Lcom/ironsource/mediationsdk/adunit/adapter/utility/AdInfo;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 5
+    invoke-virtual {v0, v1}, Lcom/ironsource/mediationsdk/logger/IronLog;->info(Ljava/lang/String;)V
+
+    :cond_0
+    return-void
+.end method

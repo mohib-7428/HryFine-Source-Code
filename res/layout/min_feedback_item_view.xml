@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@color/fb_color_white"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingLeft="16.0dip"
+        android:paddingTop="10.0dip"
+        android:paddingRight="16.0dip"
+        android:paddingBottom="10.0dip"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16.0dip"
+        android:paddingVertical="10.0dip">
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.0">
+            <TextView
+                android:textSize="14.0sp"
+                android:textColor="@color/fb_color_black"
+                android:id="@id/fb_number_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TK2026070801071729" />
+            <View
+                android:id="@id/new_notice_view"
+                android:background="@drawable/red_circle_shape"
+                android:layout_width="6.0dip"
+                android:layout_height="6.0dip"
+                android:layout_marginStart="6.0dip" />
+        </LinearLayout>
+        <TextView
+            android:textSize="10.0sp"
+            android:textColor="@color/fb_color_white"
+            android:id="@id/fb_log_tv"
+            android:background="@drawable/fb_button_selector"
+            android:paddingLeft="16.0dip"
+            android:paddingTop="4.0dip"
+            android:paddingRight="16.0dip"
+            android:paddingBottom="4.0dip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="日志"
+            android:paddingHorizontal="16.0dip"
+            android:paddingVertical="4.0dip" />
+    </LinearLayout>
+    <View
+        android:background="#ffededed"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0dip" />
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16.0dip"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:textSize="14.0sp"
+                android:textColor="@color/fb_color_black"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/fb_issue_type_text" />
+            <TextView
+                android:textSize="14.0sp"
+                android:textColor="@color/fb_color_black"
+                android:id="@id/issue_type_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="无法连接设备" />
+        </LinearLayout>
+        <LinearLayout
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10.0dip">
+            <TextView
+                android:textSize="14.0sp"
+                android:textColor="@color/fb_color_66"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/fb_suggestions_text" />
+            <TextView
+                android:textSize="14.0sp"
+                android:textColor="@color/fb_color_black"
+                android:id="@id/fb_suggestions_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="设备连接不稳定" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

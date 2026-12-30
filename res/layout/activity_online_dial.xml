@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        android:id="@id/online_dial_title"
+        layout="@layout/layout_title" />
+    <com.google.android.material.tabs.TabLayout
+        android:id="@id/online_dial_tab"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        style="@style/MyTabLayoutStyle" />
+    <View
+        android:background="#fff3f3f3"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0px" />
+    <View
+        android:background="#fff5f5f5"
+        android:layout_width="fill_parent"
+        android:layout_height="10.0dip" />
+    <androidx.viewpager.widget.ViewPager
+        android:id="@id/online_dial_vp"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+</LinearLayout>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:background="@color/home_function_temp_view_color"
+    style="@style/match_v"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        layout="@layout/layout_title" />
+    <RelativeLayout
+        style="@style/match">
+        <RelativeLayout
+            android:layout_height="360.0dip"
+            android:layout_centerInParent="true"
+            style="@style/match">
+            <com.lianhezhuli.hyfit.view.ProgressView
+                style="@style/match" />
+            <ImageView
+                android:id="@id/temp_measure_anim_img"
+                android:src="@mipmap/icon_measure_temp"
+                android:layout_above="@id/home_temp_measure_result"
+                android:layout_centerHorizontal="true"
+                style="@style/home_base_item_icon_anim" />
+            <LinearLayout
+                android:gravity="center"
+                android:id="@id/home_temp_measure_result"
+                android:layout_centerInParent="true"
+                style="@style/wrap_v">
+                <TextView
+                    android:id="@id/temp_measure_result_tv"
+                    android:text="--"
+                    style="@style/home_base_item_progress_center" />
+                <TextView
+                    android:textSize="@dimen/text_size32"
+                    android:textColor="@color/white_bg_color"
+                    android:text="°C"
+                    style="@style/wrap" />
+            </LinearLayout>
+            <LinearLayout
+                android:gravity="center"
+                android:layout_marginTop="27.0dip"
+                android:layout_below="@id/home_temp_measure_result"
+                android:layout_centerHorizontal="true"
+                style="@style/wrap_v">
+                <Button
+                    android:textColor="@color/white"
+                    android:id="@id/temp_measure_start_btn"
+                    android:background="@drawable/checkbox_start"
+                    android:layout_width="@dimen/DIMEN_160PX"
+                    android:layout_height="@dimen/DIMEN_48PX"
+                    android:text="@string/text_start" />
+            </LinearLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</LinearLayout>

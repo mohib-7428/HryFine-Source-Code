@@ -1,0 +1,35 @@
+.class public Lcom/tencent/cos/xml/model/ci/asr/bean/SpeechJobsDetail$SentenceWords;
+.super Ljava/lang/Object;
+.source "SpeechJobsDetail.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/tencent/cos/xml/model/ci/asr/bean/SpeechJobsDetail;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "SentenceWords"
+.end annotation
+
+
+# instance fields
+.field public offsetEndMs:Ljava/lang/String;
+
+.field public offsetStartMs:Ljava/lang/String;
+
+.field public voiceType:Ljava/lang/String;
+
+.field public word:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 293
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

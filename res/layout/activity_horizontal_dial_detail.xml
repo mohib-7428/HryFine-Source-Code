@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:background="@color/white"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        android:id="@id/horizontal_dial_detail_title"
+        layout="@layout/layout_title" />
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20.0dip"
+        android:layout_below="@id/horizontal_dial_detail_title">
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="0.0dip"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20.0dip"
+                android:layout_weight="2.0"
+                android:layout_marginStart="10.0dip">
+                <RelativeLayout
+                    android:layout_gravity="center_horizontal"
+                    android:id="@id/horizontal_dial_detail_id_rl"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content">
+                    <ImageView
+                        android:id="@id/horizontal_dial_detail_id_img"
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/watch_id_no_border_7"
+                        android:adjustViewBounds="true" />
+                    <ImageView
+                        android:id="@id/horizontal_dial_detail_preview_img"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/default_dial_loading_7"
+                        android:layout_centerInParent="true" />
+                </RelativeLayout>
+                <ImageView
+                    android:layout_gravity="center_horizontal"
+                    android:layout_width="180.0dip"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/img_id_shadow"
+                    android:adjustViewBounds="true" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_gravity="center_vertical"
+                android:id="@id/horizontal_dial_detail_recycler"
+                android:layout_width="0.0dip"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.0"
+                android:layout_marginStart="20.0dip"
+                android:layout_marginEnd="15.0dip" />
+        </LinearLayout>
+        <TextView
+            android:textSize="16.0sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:id="@id/horizontal_dial_detail_title_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10.0dip"
+            android:text="" />
+        <LinearLayout
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5.0dip">
+            <ImageView
+                android:id="@id/horizontal_dial_detail_points_img"
+                android:layout_width="15.0dip"
+                android:layout_height="15.0dip"
+                android:src="@mipmap/icon_points" />
+            <TextView
+                android:textSize="12.0sp"
+                android:textColor="@color/color_gray_1"
+                android:id="@id/horizontal_dial_detail_market_price_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:layout_marginStart="5.0dip" />
+            <TextView
+                android:textSize="12.0sp"
+                android:textColor="@color/color_gray_1"
+                android:id="@id/horizontal_dial_detail_price_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:layout_marginStart="5.0dip" />
+            <TextView
+                android:textSize="12.0sp"
+                android:textColor="@color/color_gray_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/dial_size"
+                android:layout_marginStart="5.0dip" />
+            <TextView
+                android:textSize="12.0sp"
+                android:textColor="@color/color_gray_1"
+                android:id="@id/horizontal_dial_detail_size_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:layout_marginStart="2.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <Button
+        android:textColor="@color/white"
+        android:id="@id/horizontal_dial_detail_get_btn"
+        android:background="@drawable/shape_detail_get_btn"
+        android:layout_width="260.0dip"
+        android:layout_height="50.0dip"
+        android:layout_marginBottom="20.0dip"
+        android:text="@string/text_exchange_now"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true" />
+    <com.qmuiteam.qmui.widget.QMUIEmptyView
+        android:id="@id/horizontal_dial_detail_empty_view"
+        android:background="@color/qmui_config_color_white"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_below="@id/horizontal_dial_detail_title" />
+</RelativeLayout>

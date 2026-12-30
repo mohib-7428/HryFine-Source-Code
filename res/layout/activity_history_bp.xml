@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:background="?theme_data_page_bg"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        android:id="@id/bp_title_layout"
+        layout="@layout/layout_title" />
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/bp_title_layout">
+        <RelativeLayout
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent">
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:background="?theme_bp_history_chart_bg"
+                    android:layout_width="fill_parent"
+                    android:layout_height="290.0dip">
+                    <LinearLayout
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15.0dip">
+                        <ImageView
+                            android:id="@id/left_data_iv"
+                            android:layout_width="20.0dip"
+                            android:layout_height="20.0dip"
+                            android:src="@mipmap/fgm_setting_arrow"
+                            android:tint="@color/white"
+                            android:rotation="180.0"
+                            android:layout_marginEnd="5.0dip" />
+                        <TextView
+                            android:textColor="@color/white"
+                            android:id="@id/show_date_time_tv"
+                            android:text="2018-10-10"
+                            style="@style/wrap" />
+                        <ImageView
+                            android:id="@id/right_data_iv"
+                            android:layout_width="20.0dip"
+                            android:layout_height="20.0dip"
+                            android:src="@mipmap/fgm_setting_arrow"
+                            android:tint="@color/white"
+                            android:layout_marginStart="5.0dip" />
+                    </LinearLayout>
+                    <com.github.mikephil.charting.charts.LineChart
+                        android:id="@id/history_bp_line_chart"
+                        android:layout_width="fill_parent"
+                        android:layout_height="fill_parent"
+                        android:layout_marginTop="15.0dip"
+                        android:layout_marginBottom="5.0dip"
+                        android:layout_marginStart="@dimen/margin_border"
+                        android:layout_marginEnd="@dimen/margin_border" />
+                </LinearLayout>
+                <RelativeLayout
+                    android:background="?theme_sport_record_item_bg"
+                    android:layout_marginTop="15.0dip"
+                    android:layout_marginStart="@dimen/margin_border"
+                    android:layout_marginEnd="@dimen/margin_border"
+                    style="@style/match">
+                    <TextView
+                        android:textColor="?theme_main_text_color"
+                        android:id="@id/history_bp_recent_tv"
+                        android:layout_marginTop="15.0dip"
+                        android:text="@string/text_recent_measurement"
+                        android:layout_marginStart="15.0dip"
+                        style="@style/wrap" />
+                    <com.yanzhenjie.recyclerview.swipe.SwipeMenuRecyclerView
+                        android:id="@id/bp_history_recyclerView"
+                        android:background="?theme_sport_record_item_bg"
+                        android:layout_width="fill_parent"
+                        android:layout_height="fill_parent"
+                        android:layout_marginTop="5.0dip"
+                        android:layout_below="@id/history_bp_recent_tv" />
+                </RelativeLayout>
+            </LinearLayout>
+            <com.lianhezhuli.hyfit.view.calendar.MyCalendarView
+                android:id="@id/bp_calendar_view"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent" />
+        </RelativeLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

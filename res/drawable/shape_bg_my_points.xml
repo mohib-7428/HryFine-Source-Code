@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+    android:autoMirrored="true"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid
+        android:color="@color/color_bg_home_data_top_dark" />
+    <corners
+        android:topLeftRadius="45.0dip"
+        android:bottomLeftRadius="45.0dip" />
+</shape>

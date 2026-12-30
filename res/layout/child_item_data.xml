@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:gravity="center_vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="46.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        android:id="@id/item_child_step_rl"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <TextView
+            android:textSize="14.0sp"
+            android:textColor="?theme_title_text_color"
+            android:id="@id/date_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="112/117"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="16.0dip" />
+        <TextView
+            android:textSize="14.0sp"
+            android:textColor="?theme_title_text_color"
+            android:id="@id/unit_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/unit_mmhg"
+            android:layout_alignBottom="@id/date_tv"
+            android:layout_centerVertical="true"
+            android:layout_toEndOf="@id/date_tv" />
+        <TextView
+            android:textSize="14.0sp"
+            android:textColor="?theme_new_gray_color"
+            android:id="@id/time_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="16.0dip"
+            android:layout_alignParentEnd="true" />
+        <LinearLayout
+            android:gravity="end"
+            android:orientation="vertical"
+            android:id="@id/item_measure_ll"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="16.0dip"
+            android:layout_toStartOf="@id/item_delete_iv">
+            <TextView
+                android:textSize="14.0sp"
+                android:textStyle="bold"
+                android:textColor="?theme_title_text_color"
+                android:id="@id/measure_status_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="16.0dip" />
+            <TextView
+                android:textSize="11.0sp"
+                android:textColor="?theme_new_gray_color"
+                android:id="@id/measure_time_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="16.0dip" />
+        </LinearLayout>
+        <ImageView
+            android:id="@id/item_delete_iv"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/icon_item_delete"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="16.0dip"
+            android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</RelativeLayout>

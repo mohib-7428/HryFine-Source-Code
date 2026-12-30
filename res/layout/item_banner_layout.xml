@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView
+        android:id="@id/banner_image"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:scaleType="fitXY" />
+    <RelativeLayout
+        android:orientation="vertical"
+        android:id="@id/rlBigCard"
+        android:background="@drawable/shape_white_conner_15"
+        android:paddingBottom="@dimen/dp_10"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_marginStart="20.0dip"
+        android:layout_marginEnd="20.0dip">
+        <androidx.cardview.widget.CardView
+            android:id="@id/cardView"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_above="@id/rlGameInfo"
+            android:layout_centerInParent="true"
+            app:cardCornerRadius="16.0dip"
+            app:cardElevation="0.0dip"
+            app:cardPreventCornerOverlap="false">
+            <androidx.media3.ui.PlayerView
+                android:id="@id/playerView"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:layout_marginBottom="@dimen/dp_10"
+                app:resize_mode="fill"
+                app:surface_type="texture_view"
+                app:use_controller="false" />
+        </androidx.cardview.widget.CardView>
+        <ImageView
+            android:id="@id/ivBigBanner"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:scaleType="fitXY" />
+        <RelativeLayout
+            android:id="@id/rlGameInfo"
+            android:background="@color/white"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-10.0dip"
+            android:layout_alignParentBottom="true"
+            android:paddingStart="@dimen/dp_10"
+            android:paddingEnd="@dimen/dp_10"
+            android:elevation="@dimen/dp_10">
+            <ImageView
+                android:id="@id/ivGameIcon"
+                android:layout_width="50.0dip"
+                android:layout_height="50.0dip"
+                android:layout_marginTop="@dimen/dp_20"
+                android:layout_centerVertical="true" />
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="@dimen/dp_10"
+                android:layout_marginEnd="5.0dip"
+                android:layout_toStartOf="@id/tvStartGame"
+                android:layout_toEndOf="@id/ivGameIcon">
+                <TextView
+                    android:textSize="15.0sp"
+                    android:textStyle="bold"
+                    android:id="@id/tvGameName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:textSize="12.0sp"
+                    android:ellipsize="end"
+                    android:id="@id/tvGameInfo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:maxLines="1" />
+            </LinearLayout>
+            <TextView
+                android:textSize="15.0sp"
+                android:textColor="@color/white"
+                android:id="@id/tvStartGame"
+                android:background="@drawable/shape_blue5_corner10"
+                android:paddingTop="6.0dip"
+                android:paddingBottom="6.0dip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/text_start"
+                android:layout_centerVertical="true"
+                android:paddingStart="@dimen/dp_10"
+                android:paddingEnd="@dimen/dp_10"
+                android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

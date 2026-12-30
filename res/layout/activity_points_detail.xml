@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        android:id="@id/points_detail_title"
+        layout="@layout/layout_title" />
+    <ScrollView
+        android:scrollbars="none"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <RelativeLayout
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12.0dip"
+                android:layout_marginEnd="12.0dip">
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/bg_points_detail_title"
+                    android:adjustViewBounds="true" />
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="15.0dip">
+                    <TextView
+                        android:textSize="24.0sp"
+                        android:textColor="@android:color/white"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/text_available_points" />
+                    <TextView
+                        android:textSize="44.0sp"
+                        android:textColor="@android:color/white"
+                        android:id="@id/points_detail_available_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5.0dip"
+                        android:text="0" />
+                </LinearLayout>
+            </RelativeLayout>
+            <LinearLayout
+                android:orientation="horizontal"
+                android:paddingTop="15.0dip"
+                android:paddingBottom="15.0dip"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:id="@id/points_detail_mall_ll"
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.0">
+                    <TextView
+                        android:textSize="20.0sp"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/text_points_mall"
+                        android:drawablePadding="10.0dip"
+                        android:drawableStart="@mipmap/icon_points_detail_mall" />
+                </LinearLayout>
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:id="@id/points_detail_earn_ll"
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.0">
+                    <TextView
+                        android:textSize="20.0sp"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/text_earn_points"
+                        android:drawablePadding="10.0dip"
+                        android:drawableStart="@mipmap/icon_points_detail_earn" />
+                </LinearLayout>
+            </LinearLayout>
+            <View
+                android:background="@color/page_bg_color"
+                android:layout_width="fill_parent"
+                android:layout_height="8.0dip"
+                android:layout_marginStart="8.0dip"
+                android:layout_marginEnd="8.0dip" />
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10.0dip"
+                android:layout_marginStart="25.0dip">
+                <View
+                    android:background="@color/color_cyan_4"
+                    android:layout_width="5.0dip"
+                    android:layout_height="25.0dip" />
+                <TextView
+                    android:textSize="18.0sp"
+                    android:textStyle="bold"
+                    android:layout_gravity="center_vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/text_exchange_record"
+                    android:layout_marginStart="7.0dip" />
+            </LinearLayout>
+            <com.lhzl.sportmodule.view.NestedListView
+                android:id="@id/points_detail_record_list"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:divider="@color/hour_minute_color"
+                android:dividerHeight="1.0px"
+                android:paddingStart="8.0dip"
+                android:paddingEnd="8.0dip" />
+            <LinearLayout
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:id="@id/points_detail_load_ll"
+                android:padding="16.0dip"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:textSize="18.0sp"
+                    android:textColor="@color/gray"
+                    android:id="@id/points_detail_load_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/load_more_loading" />
+                <ImageView
+                    android:id="@id/points_detail_load_img"
+                    android:visibility="gone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/icon_left_arrow_grey"
+                    android:rotation="-90.0" />
+                <ProgressBar
+                    android:id="@id/points_detail_load_progress_bar"
+                    android:layout_width="18.0dip"
+                    android:layout_height="18.0dip"
+                    android:layout_marginStart="10.0dip"
+                    android:indeterminateTint="@color/gray"
+                    android:indeterminateTintMode="src_atop"
+                    style="?android:progressBarStyle" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

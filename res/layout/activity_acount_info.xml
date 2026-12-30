@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:orientation="vertical"
+                android:id="@id/login_skip_ll"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="60.0dip">
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/icon_account_info"
+                        android:layout_marginStart="20.0dip" />
+                    <TextView
+                        android:textSize="24.0sp"
+                        android:layout_gravity="center_vertical"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/app_name"
+                        android:layout_marginStart="10.0dip" />
+                </LinearLayout>
+                <TextView
+                    android:textSize="24.0sp"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="30.0dip"
+                    android:text="@string/account_create_prompt"
+                    android:layout_marginStart="20.0dip"
+                    android:layout_marginEnd="20.0dip" />
+            </LinearLayout>
+            <LinearLayout
+                android:gravity="center"
+                android:orientation="vertical"
+                android:id="@id/code_error_ll"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="60.0dip">
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/icon_get_code_error" />
+                <TextView
+                    android:textSize="24.0sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="32.0dip"
+                    android:text="@string/account_info_message_text" />
+                <TextView
+                    android:textSize="24.0sp"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="30.0dip"
+                    android:text="@string/account_create_prompt_two"
+                    android:layout_marginStart="20.0dip"
+                    android:layout_marginEnd="20.0dip" />
+            </LinearLayout>
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="60.0dip">
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:background="@color/color_gray_7"
+                    android:layout_width="fill_parent"
+                    android:layout_height="50.0dip"
+                    android:layout_marginStart="50.0dip"
+                    android:layout_marginEnd="50.0dip">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/account_number_text"
+                        android:layout_marginStart="10.0dip" />
+                    <TextView
+                        android:id="@id/account_info_account_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textIsSelectable="true"
+                        android:layout_marginStart="10.0dip" />
+                </LinearLayout>
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:background="@color/color_gray_7"
+                    android:layout_width="fill_parent"
+                    android:layout_height="50.0dip"
+                    android:layout_marginTop="15.0dip"
+                    android:layout_marginStart="50.0dip"
+                    android:layout_marginEnd="50.0dip">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/pswd_text"
+                        android:layout_marginStart="10.0dip" />
+                    <TextView
+                        android:id="@id/account_info_password_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textIsSelectable="true"
+                        android:layout_marginStart="10.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView
+                android:textSize="12.0sp"
+                android:textStyle="bold"
+                android:textColor="@color/sport_title_checked"
+                android:layout_gravity="center_horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10.0dip"
+                android:text="@string/save_account_prompt" />
+            <TextView
+                android:textSize="18.0sp"
+                android:textColor="@color/white"
+                android:gravity="center"
+                android:id="@id/account_info_confirm_btn"
+                android:background="@drawable/btn_border_round_disable"
+                android:layout_width="fill_parent"
+                android:layout_height="50.0dip"
+                android:layout_marginTop="60.0dip"
+                android:text="@string/text_confirm"
+                android:layout_marginStart="40.0dip"
+                android:layout_marginEnd="40.0dip" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

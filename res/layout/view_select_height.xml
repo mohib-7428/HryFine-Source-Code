@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="?theme_main_bottom_navigator_bg"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView
+        android:textSize="20.0sp"
+        android:textColor="@color/color_cyan_1"
+        android:layout_gravity="center_horizontal"
+        android:id="@id/select_height_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20.0dip"
+        android:text="" />
+    <com.lianhezhuli.hyfit.view.RulerWheel
+        android:id="@id/select_height_ruler_view"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15.0dip"
+        app:MaxBarSize="2.0dip"
+        app:MidBarSize="1.5dip"
+        app:MinBarSize="1.0dip"
+        app:lineColorMax="?theme_user_info_height_widget_line_color"
+        app:lineColorMid="?theme_user_info_height_widget_line_color"
+        app:lineColorMin="?theme_user_info_height_widget_line_color"
+        app:line_divider="10.0dip"
+        app:max_value="95"
+        app:min_value="20"
+        app:mode="SCALE"
+        app:scaleWidth="1.0dip"
+        app:showGradient="true"
+        app:showScaleValue="true"
+        app:text_Size="@dimen/sp_10"
+        app:text_color="?theme_title_text_color" />
+    <TextView
+        android:textSize="12.0sp"
+        android:textColor="?theme_title_text_color"
+        android:layout_gravity="center_horizontal"
+        android:id="@id/select_height_unit_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40.0dip"
+        android:text="@string/cm_text" />
+    <View
+        android:background="@color/color_gray_1"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0px"
+        android:layout_marginTop="10.0dip"
+        android:layout_marginStart="30.0dip"
+        android:layout_marginEnd="30.0dip" />
+    <ImageView
+        android:layout_gravity="center_horizontal"
+        android:id="@id/select_height_bottom_img"
+        android:layout_width="fill_parent"
+        android:layout_height="40.0dip"
+        android:src="@mipmap/icon_triangle_gray"
+        android:scaleType="center" />
+</LinearLayout>

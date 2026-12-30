@@ -1,0 +1,919 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:background="#fff6f7f8"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@id/watch_face_swatches_hide_img"
+        android:padding="15.0dip"
+        android:layout_width="40.0dip"
+        android:layout_height="40.0dip"
+        android:layout_marginTop="5.0dip"
+        android:layout_marginBottom="5.0dip"
+        android:src="@mipmap/ico_not_next"
+        android:rotation="90.0"
+        android:layout_marginEnd="5.0dip"
+        android:layout_alignParentEnd="true" />
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="fill_parent"
+        android:layout_height="255.0dip"
+        android:layout_marginBottom="10.0dip"
+        android:layout_below="@id/watch_face_swatches_hide_img"
+        android:layout_marginStart="10.0dip"
+        android:layout_marginEnd="10.0dip">
+        <RadioGroup
+            android:orientation="horizontal"
+            android:id="@id/watch_face_swatches_rg_1"
+            android:layout_width="fill_parent"
+            android:layout_height="0.0dip"
+            android:layout_weight="1.0">
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_1_1"
+                android:background="@drawable/selector_watch_face_text_swatches_1_1"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:checked="true"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_1_2"
+                android:background="@drawable/selector_watch_face_text_swatches_1_2"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_1_3"
+                android:background="@drawable/selector_watch_face_text_swatches_1_3"
+                android:visibility="gone"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_1_4"
+                android:background="@drawable/selector_watch_face_text_swatches_1_4"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_1_5"
+                android:background="@drawable/selector_watch_face_text_swatches_1_5"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_1_6"
+                android:background="@drawable/selector_watch_face_text_swatches_1_6"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_1_7"
+                android:background="@drawable/selector_watch_face_text_swatches_1_7"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_1_8"
+                android:background="@drawable/selector_watch_face_text_swatches_1_8"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_1_9"
+                android:background="@drawable/selector_watch_face_text_swatches_1_9"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_1_10"
+                android:background="@drawable/selector_watch_face_text_swatches_1_10"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_1_11"
+                android:background="@drawable/selector_watch_face_text_swatches_1_11"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_1_12"
+                android:background="@drawable/selector_watch_face_text_swatches_1_12"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_1_13"
+                android:background="@drawable/selector_watch_face_text_swatches_1_13"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+        </RadioGroup>
+        <RadioGroup
+            android:orientation="horizontal"
+            android:id="@id/watch_face_swatches_rg_2"
+            android:layout_width="fill_parent"
+            android:layout_height="0.0dip"
+            android:layout_weight="1.0">
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_2_1"
+                android:background="@drawable/selector_watch_face_text_swatches_2_1"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_2_2"
+                android:background="@drawable/selector_watch_face_text_swatches_2_2"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_2_3"
+                android:background="@drawable/selector_watch_face_text_swatches_2_3"
+                android:visibility="gone"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_2_4"
+                android:background="@drawable/selector_watch_face_text_swatches_2_4"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_2_5"
+                android:background="@drawable/selector_watch_face_text_swatches_2_5"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_2_6"
+                android:background="@drawable/selector_watch_face_text_swatches_2_6"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_2_7"
+                android:background="@drawable/selector_watch_face_text_swatches_2_7"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_2_8"
+                android:background="@drawable/selector_watch_face_text_swatches_2_8"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_2_9"
+                android:background="@drawable/selector_watch_face_text_swatches_2_9"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_2_10"
+                android:background="@drawable/selector_watch_face_text_swatches_2_10"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_2_11"
+                android:background="@drawable/selector_watch_face_text_swatches_2_11"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_2_12"
+                android:background="@drawable/selector_watch_face_text_swatches_2_12"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_2_13"
+                android:background="@drawable/selector_watch_face_text_swatches_2_13"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+        </RadioGroup>
+        <RadioGroup
+            android:orientation="horizontal"
+            android:id="@id/watch_face_swatches_rg_3"
+            android:layout_width="fill_parent"
+            android:layout_height="0.0dip"
+            android:layout_weight="1.0">
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_3_1"
+                android:background="@drawable/selector_watch_face_text_swatches_3_1"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_3_2"
+                android:background="@drawable/selector_watch_face_text_swatches_3_2"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_3_3"
+                android:background="@drawable/selector_watch_face_text_swatches_3_3"
+                android:visibility="gone"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_3_4"
+                android:background="@drawable/selector_watch_face_text_swatches_3_4"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_3_5"
+                android:background="@drawable/selector_watch_face_text_swatches_3_5"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_3_6"
+                android:background="@drawable/selector_watch_face_text_swatches_3_6"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_3_7"
+                android:background="@drawable/selector_watch_face_text_swatches_3_7"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_3_8"
+                android:background="@drawable/selector_watch_face_text_swatches_3_8"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_3_9"
+                android:background="@drawable/selector_watch_face_text_swatches_3_9"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_3_10"
+                android:background="@drawable/selector_watch_face_text_swatches_3_10"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_3_11"
+                android:background="@drawable/selector_watch_face_text_swatches_3_11"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_3_12"
+                android:background="@drawable/selector_watch_face_text_swatches_3_12"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_3_13"
+                android:background="@drawable/selector_watch_face_text_swatches_3_13"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+        </RadioGroup>
+        <RadioGroup
+            android:orientation="horizontal"
+            android:id="@id/watch_face_swatches_rg_4"
+            android:layout_width="fill_parent"
+            android:layout_height="0.0dip"
+            android:layout_weight="1.0">
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_4_1"
+                android:background="@drawable/selector_watch_face_text_swatches_4_1"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_4_2"
+                android:background="@drawable/selector_watch_face_text_swatches_4_2"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_4_3"
+                android:background="@drawable/selector_watch_face_text_swatches_4_3"
+                android:visibility="gone"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_4_4"
+                android:background="@drawable/selector_watch_face_text_swatches_4_4"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_4_5"
+                android:background="@drawable/selector_watch_face_text_swatches_4_5"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_4_6"
+                android:background="@drawable/selector_watch_face_text_swatches_4_6"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_4_7"
+                android:background="@drawable/selector_watch_face_text_swatches_4_7"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_4_8"
+                android:background="@drawable/selector_watch_face_text_swatches_4_8"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_4_9"
+                android:background="@drawable/selector_watch_face_text_swatches_4_9"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_4_10"
+                android:background="@drawable/selector_watch_face_text_swatches_4_10"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_4_11"
+                android:background="@drawable/selector_watch_face_text_swatches_4_11"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_4_12"
+                android:background="@drawable/selector_watch_face_text_swatches_4_12"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_4_13"
+                android:background="@drawable/selector_watch_face_text_swatches_4_13"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+        </RadioGroup>
+        <RadioGroup
+            android:orientation="horizontal"
+            android:id="@id/watch_face_swatches_rg_5"
+            android:layout_width="fill_parent"
+            android:layout_height="0.0dip"
+            android:layout_weight="1.0">
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_5_1"
+                android:background="@drawable/selector_watch_face_text_swatches_5_1"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_5_2"
+                android:background="@drawable/selector_watch_face_text_swatches_5_2"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_5_3"
+                android:background="@drawable/selector_watch_face_text_swatches_5_3"
+                android:visibility="gone"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_5_4"
+                android:background="@drawable/selector_watch_face_text_swatches_5_4"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_5_5"
+                android:background="@drawable/selector_watch_face_text_swatches_5_5"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_5_6"
+                android:background="@drawable/selector_watch_face_text_swatches_5_6"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_5_7"
+                android:background="@drawable/selector_watch_face_text_swatches_5_7"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_5_8"
+                android:background="@drawable/selector_watch_face_text_swatches_5_8"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_5_9"
+                android:background="@drawable/selector_watch_face_text_swatches_5_9"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_5_10"
+                android:background="@drawable/selector_watch_face_text_swatches_5_10"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_5_11"
+                android:background="@drawable/selector_watch_face_text_swatches_5_11"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_5_12"
+                android:background="@drawable/selector_watch_face_text_swatches_5_12"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_5_13"
+                android:background="@drawable/selector_watch_face_text_swatches_5_13"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+        </RadioGroup>
+        <RadioGroup
+            android:orientation="horizontal"
+            android:id="@id/watch_face_swatches_rg_6"
+            android:layout_width="fill_parent"
+            android:layout_height="0.0dip"
+            android:layout_weight="1.0">
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_6_1"
+                android:background="@drawable/selector_watch_face_text_swatches_6_1"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_6_2"
+                android:background="@drawable/selector_watch_face_text_swatches_6_2"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_6_3"
+                android:background="@drawable/selector_watch_face_text_swatches_6_3"
+                android:visibility="gone"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_6_4"
+                android:background="@drawable/selector_watch_face_text_swatches_6_4"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_6_5"
+                android:background="@drawable/selector_watch_face_text_swatches_6_5"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_6_6"
+                android:background="@drawable/selector_watch_face_text_swatches_6_6"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_6_7"
+                android:background="@drawable/selector_watch_face_text_swatches_6_7"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_6_8"
+                android:background="@drawable/selector_watch_face_text_swatches_6_8"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_6_9"
+                android:background="@drawable/selector_watch_face_text_swatches_6_9"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_6_10"
+                android:background="@drawable/selector_watch_face_text_swatches_6_10"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_6_11"
+                android:background="@drawable/selector_watch_face_text_swatches_6_11"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_6_12"
+                android:background="@drawable/selector_watch_face_text_swatches_6_12"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_6_13"
+                android:background="@drawable/selector_watch_face_text_swatches_6_13"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+        </RadioGroup>
+        <RadioGroup
+            android:orientation="horizontal"
+            android:id="@id/watch_face_swatches_rg_7"
+            android:layout_width="fill_parent"
+            android:layout_height="0.0dip"
+            android:layout_weight="1.0">
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_7_1"
+                android:background="@drawable/selector_watch_face_text_swatches_7_1"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_7_2"
+                android:background="@drawable/selector_watch_face_text_swatches_7_2"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_7_3"
+                android:background="@drawable/selector_watch_face_text_swatches_7_3"
+                android:visibility="gone"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_7_4"
+                android:background="@drawable/selector_watch_face_text_swatches_7_4"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_7_5"
+                android:background="@drawable/selector_watch_face_text_swatches_7_5"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_7_6"
+                android:background="@drawable/selector_watch_face_text_swatches_7_6"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_7_7"
+                android:background="@drawable/selector_watch_face_text_swatches_7_7"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_7_8"
+                android:background="@drawable/selector_watch_face_text_swatches_7_8"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_7_9"
+                android:background="@drawable/selector_watch_face_text_swatches_7_9"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_7_10"
+                android:background="@drawable/selector_watch_face_text_swatches_7_10"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_7_11"
+                android:background="@drawable/selector_watch_face_text_swatches_7_11"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_7_12"
+                android:background="@drawable/selector_watch_face_text_swatches_7_12"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_7_13"
+                android:background="@drawable/selector_watch_face_text_swatches_7_13"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+        </RadioGroup>
+        <RadioGroup
+            android:orientation="horizontal"
+            android:id="@id/watch_face_swatches_rg_8"
+            android:layout_width="fill_parent"
+            android:layout_height="0.0dip"
+            android:layout_weight="1.0">
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_8_1"
+                android:background="@drawable/selector_watch_face_text_swatches_8_1"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_8_2"
+                android:background="@drawable/selector_watch_face_text_swatches_8_2"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_8_3"
+                android:background="@drawable/selector_watch_face_text_swatches_8_3"
+                android:visibility="gone"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_8_4"
+                android:background="@drawable/selector_watch_face_text_swatches_8_4"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_8_5"
+                android:background="@drawable/selector_watch_face_text_swatches_8_5"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_8_6"
+                android:background="@drawable/selector_watch_face_text_swatches_8_6"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_8_7"
+                android:background="@drawable/selector_watch_face_text_swatches_8_7"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_8_8"
+                android:background="@drawable/selector_watch_face_text_swatches_8_8"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_8_9"
+                android:background="@drawable/selector_watch_face_text_swatches_8_9"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_8_10"
+                android:background="@drawable/selector_watch_face_text_swatches_8_10"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_8_11"
+                android:background="@drawable/selector_watch_face_text_swatches_8_11"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_8_12"
+                android:background="@drawable/selector_watch_face_text_swatches_8_12"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_8_13"
+                android:background="@drawable/selector_watch_face_text_swatches_8_13"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+        </RadioGroup>
+        <RadioGroup
+            android:orientation="horizontal"
+            android:id="@id/watch_face_swatches_rg_9"
+            android:layout_width="fill_parent"
+            android:layout_height="0.0dip"
+            android:layout_weight="1.0">
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_9_1"
+                android:background="@drawable/selector_watch_face_text_swatches_9_1"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_9_2"
+                android:background="@drawable/selector_watch_face_text_swatches_9_2"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_9_3"
+                android:background="@drawable/selector_watch_face_text_swatches_9_3"
+                android:visibility="gone"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_9_4"
+                android:background="@drawable/selector_watch_face_text_swatches_9_4"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_9_5"
+                android:background="@drawable/selector_watch_face_text_swatches_9_5"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_9_6"
+                android:background="@drawable/selector_watch_face_text_swatches_9_6"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_9_7"
+                android:background="@drawable/selector_watch_face_text_swatches_9_7"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_9_8"
+                android:background="@drawable/selector_watch_face_text_swatches_9_8"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_9_9"
+                android:background="@drawable/selector_watch_face_text_swatches_9_9"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_9_10"
+                android:background="@drawable/selector_watch_face_text_swatches_9_10"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_9_11"
+                android:background="@drawable/selector_watch_face_text_swatches_9_11"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_9_12"
+                android:background="@drawable/selector_watch_face_text_swatches_9_12"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+            <RadioButton
+                android:id="@id/watch_face_swatches_rb_9_13"
+                android:background="@drawable/selector_watch_face_text_swatches_9_13"
+                android:layout_width="0.0dip"
+                android:layout_height="fill_parent"
+                android:button="@null"
+                android:layout_weight="1.0" />
+        </RadioGroup>
+    </LinearLayout>
+</RelativeLayout>

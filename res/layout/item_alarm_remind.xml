@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <RelativeLayout
+            android:id="@id/rl_set_alarm_clock_time"
+            android:background="?theme_bg_page"
+            android:layout_height="@dimen/DIMEN_120PX"
+            style="@style/item_rl_twenty_top_style">
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="@dimen/DIMEN_30PX">
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:id="@id/tv_set_alarm_clock_time1"
+                    android:text="09:00 上午"
+                    style="@style/tv_gene_two_style" />
+                <com.ys.module.view.MarqueeTextView
+                    android:textSize="@dimen/text_size22"
+                    android:textColor="?theme_secondary_text_color"
+                    android:id="@id/tv_set_alarm_clock_time2"
+                    android:layout_marginTop="@dimen/DIMEN_10PX"
+                    android:maxWidth="@dimen/DIMEN_500PX"
+                    android:text="@string/tv_time_working"
+                    style="@style/tv_gene_three_style" />
+            </LinearLayout>
+            <TextView
+                android:textSize="@dimen/text_size28"
+                android:textColor="@color/white"
+                android:id="@id/tv_delete"
+                android:background="@color/actionsheet_red"
+                android:padding="@dimen/DIMEN_20PX"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/text_delete"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="@dimen/DIMEN_20PX"
+                android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

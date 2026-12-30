@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@color/color_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        android:id="@id/dial_preview_title_rl"
+        android:layout_width="fill_parent"
+        android:layout_height="45.0dip">
+        <ImageView
+            android:id="@id/dial_preview_back_img"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10.0dip"
+            android:layout_marginBottom="10.0dip"
+            android:src="@mipmap/icon_back_black"
+            android:layout_marginStart="16.0dip" />
+        <LinearLayout
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:id="@id/dial_preview_select_ll"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:layout_centerInParent="true">
+            <TextView
+                android:textSize="20.0sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:id="@id/dial_preview_title_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="" />
+        </LinearLayout>
+    </RelativeLayout>
+    <View
+        android:background="@color/color_gray_12"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0dip" />
+    <ScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <RelativeLayout
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20.0dip"
+                android:layout_marginStart="70.0dip"
+                android:layout_marginEnd="70.0dip">
+                <ImageView
+                    android:id="@id/dial_preview_id_img"
+                    android:layout_width="fill_parent"
+                    android:layout_height="420.0dip"
+                    android:src="@mipmap/watch_id_no_border"
+                    android:adjustViewBounds="true" />
+                <com.qmuiteam.qmui.widget.QMUIRadiusImageView2
+                    android:id="@id/dial_preview_img"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/watch_face_8190"
+                    android:scaleType="fitXY"
+                    android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <ImageView
+                android:layout_gravity="center_horizontal"
+                android:layout_width="180.0dip"
+                android:layout_height="wrap_content"
+                android:src="@mipmap/img_id_shadow"
+                android:adjustViewBounds="true" />
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@id/dial_preview_recycler"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5.0dip"
+                android:layout_marginBottom="10.0dip" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

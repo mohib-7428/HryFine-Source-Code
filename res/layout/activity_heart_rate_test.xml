@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        layout="@layout/layout_title" />
+    <RelativeLayout
+        android:id="@id/rl_heart_test"
+        android:background="?theme_bg_tab"
+        style="@style/item_rl_twenty_top_style">
+        <com.ys.module.view.MarqueeTextView
+            android:textColor="?theme_title_text_color"
+            android:maxWidth="@dimen/DIMEN_350PX"
+            android:text="@string/tv_title_heart_test"
+            android:lines="1"
+            android:layout_centerVertical="true"
+            style="@style/item_tv_left_no_iv_style" />
+        <CheckBox
+            android:id="@id/cb_heart_test"
+            style="@style/item_cb_right_style" />
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@id/rl_heart_sleep"
+        android:background="?theme_bg_tab"
+        style="@style/item_rl_twenty_top_style">
+        <com.ys.module.view.MarqueeTextView
+            android:textColor="?theme_title_text_color"
+            android:maxWidth="@dimen/DIMEN_350PX"
+            android:text="@string/tv_heart_sleep"
+            android:lines="1"
+            android:layout_centerVertical="true"
+            style="@style/item_tv_left_no_iv_style" />
+        <CheckBox
+            android:id="@id/cb_heart_sleep"
+            style="@style/item_cb_right_style" />
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@id/rl_hearttest_start_time"
+        android:background="?theme_bg_tab"
+        style="@style/item_rl_twenty_top_style">
+        <TextView
+            android:textColor="?theme_title_text_color"
+            android:text="@string/tv_sedentary_start_time"
+            style="@style/item_tv_left_no_iv_style" />
+        <TextView
+            android:textColor="?theme_secondary_text_color"
+            android:id="@id/tv_hearttest_start_time"
+            android:text="12:00 上午"
+            style="@style/item_tv_right_no_iv_style" />
+    </RelativeLayout>
+    <View
+        android:background="?theme_main_bottom_navigator_divider"
+        style="@style/ll_cut_style" />
+    <RelativeLayout
+        android:id="@id/rl_hearttest_end_time"
+        android:background="?theme_bg_tab"
+        style="@style/item_rl_style">
+        <TextView
+            android:textColor="?theme_title_text_color"
+            android:text="@string/tv_sedentary_end_time"
+            style="@style/item_tv_left_no_iv_style" />
+        <TextView
+            android:textColor="?theme_secondary_text_color"
+            android:id="@id/tv_hearttest_end_time"
+            android:text="12:00 上午"
+            style="@style/item_tv_right_no_iv_style" />
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@id/rl_hearttest_repeat_cyc"
+        android:background="?theme_bg_tab"
+        style="@style/item_rl_twenty_top_style">
+        <TextView
+            android:textColor="?theme_title_text_color"
+            android:text="@string/tv_repeat_cyc"
+            android:layout_centerVertical="true"
+            style="@style/item_tv_left_no_iv_style" />
+        <TextView
+            android:textColor="?theme_secondary_text_color"
+            android:id="@id/tv_hearttest_repeat_cyc"
+            android:text="60分钟"
+            style="@style/item_tv_right_no_iv_style" />
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        android:id="@id/login_safe_title"
+        layout="@layout/layout_title" />
+    <TextView
+        android:textSize="12.0sp"
+        android:textColor="?theme_secondary_text_color"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15.0dip"
+        android:text="@string/text_pwd_manage"
+        android:layout_marginStart="30.0dip" />
+    <RelativeLayout
+        android:id="@id/login_safe_change_pwd_rl"
+        android:layout_width="fill_parent"
+        android:layout_height="45.0dip"
+        android:layout_marginTop="5.0dip">
+        <TextView
+            android:textSize="16.0sp"
+            android:textColor="?theme_title_text_color"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/change_pwd_text"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="30.0dip" />
+        <ImageView
+            android:layout_marginEnd="40.0dip"
+            style="@style/item_next_style" />
+    </RelativeLayout>
+    <View
+        android:background="?theme_main_bottom_navigator_divider"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0px"
+        android:layout_marginStart="10.0dip"
+        android:layout_marginEnd="10.0dip" />
+    <RelativeLayout
+        android:id="@id/login_safe_bind_rl"
+        android:layout_width="fill_parent"
+        android:layout_height="45.0dip"
+        android:layout_marginTop="5.0dip">
+        <TextView
+            android:textSize="16.0sp"
+            android:textColor="?theme_title_text_color"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/text_account_bind"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="30.0dip" />
+        <ImageView
+            android:layout_marginEnd="40.0dip"
+            style="@style/item_next_style" />
+    </RelativeLayout>
+</LinearLayout>

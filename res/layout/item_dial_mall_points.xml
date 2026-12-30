@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:background="@color/white"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_margin="10.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qmuiteam.qmui.widget.QMUIRadiusImageView2
+        android:id="@id/item_face_list_img"
+        android:layout_width="160.0dip"
+        android:layout_height="160.0dip"
+        android:scaleType="centerInside"
+        android:adjustViewBounds="true"
+        android:layout_centerHorizontal="true"
+        app:qmui_corner_radius="10.0dip" />
+    <RelativeLayout
+        android:background="@drawable/bg_dial_mall_points"
+        android:layout_width="160.0dip"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/item_face_list_img">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toStartOf="@id/item_dial_mall_points_is_have_tv"
+            android:layout_alignParentStart="true">
+            <TextView
+                android:textSize="12.0sp"
+                android:textColor="@android:color/black"
+                android:ellipsize="end"
+                android:id="@id/item_face_list_name_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10.0dip"
+                android:lines="1"
+                android:layout_marginStart="10.0dip"
+                android:layout_marginEnd="10.0dip" />
+            <LinearLayout
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10.0dip"
+                android:layout_marginStart="10.0dip">
+                <ImageView
+                    android:id="@id/item_dial_mall_points_price_img"
+                    android:layout_width="15.0dip"
+                    android:layout_height="15.0dip"
+                    android:src="@mipmap/icon_points"
+                    android:layout_marginEnd="5.0dip" />
+                <com.ys.module.view.MarqueeTextView
+                    android:textSize="12.0sp"
+                    android:textColor="@color/color_gray_9"
+                    android:id="@id/item_dial_mall_points_price_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:lines="1" />
+                <com.ys.module.view.MarqueeTextView
+                    android:textSize="12.0sp"
+                    android:textColor="@color/color_gray_10"
+                    android:id="@id/item_dial_mall_points_market_price_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:lines="1"
+                    android:layout_marginStart="5.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView
+            android:textSize="12.0sp"
+            android:textColor="@android:color/white"
+            android:gravity="center"
+            android:id="@id/item_dial_mall_points_is_have_tv"
+            android:background="@drawable/shape_cyan4_corner45"
+            android:paddingTop="3.0dip"
+            android:paddingBottom="3.0dip"
+            android:layout_width="58.0dip"
+            android:layout_height="wrap_content"
+            android:lines="1"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="5.0dip"
+            android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@drawable/shape_white_corner_15"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10.0dip"
+                android:src="@mipmap/img_video_reward"
+                android:layout_marginStart="65.0dip"
+                android:layout_marginEnd="73.0dip" />
+            <TextView
+                android:textSize="30.0sp"
+                android:textStyle="bold"
+                android:id="@id/dialog_video_reward_get_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15.0dip"
+                android:lines="1" />
+            <TextView
+                android:textSize="16.0sp"
+                android:textColor="@color/black"
+                android:gravity="center"
+                android:id="@id/dialog_video_reward_points_num_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10.0dip"
+                android:text="@string/text_exchange_fail_prompt"
+                android:lines="2"
+                android:maxEms="13" />
+            <TextView
+                android:textSize="24.0sp"
+                android:textColor="@android:color/white"
+                android:id="@id/dialog_video_reward_btn_tv"
+                android:background="@drawable/shape_reward_dialog_btn_bg"
+                android:paddingTop="10.0dip"
+                android:paddingBottom="10.0dip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20.0dip"
+                android:layout_marginBottom="25.0dip"
+                android:text="@string/text_i_know"
+                android:paddingStart="45.0dip"
+                android:paddingEnd="45.0dip" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

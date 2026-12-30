@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:orientation="vertical"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        android:id="@id/sport_mode_title_layout"
+        layout="@layout/layout_title" />
+    <ScrollView
+        android:scrollbars="none"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/sport_mode_title_layout">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:orientation="vertical"
+                android:background="?theme_sport_mode_header_data_bg"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15.0dip"
+                android:layout_marginStart="@dimen/margin_border"
+                android:layout_marginEnd="@dimen/margin_border">
+                <TextView
+                    android:textSize="12.0sp"
+                    android:textColor="?theme_title_text_color"
+                    android:layout_gravity="center_horizontal"
+                    android:id="@id/sport_mode_header_date_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15.0dip"
+                    android:text="" />
+                <RelativeLayout
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        android:textSize="94.0sp"
+                        android:id="@id/sport_mode_value_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0.00"
+                        android:layout_centerHorizontal="true" />
+                    <TextView
+                        android:textSize="24.0sp"
+                        android:textColor="?theme_secondary_text_color"
+                        android:id="@id/sport_mode_unit_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15.0dip"
+                        android:layout_alignBaseline="@id/sport_mode_value_tv"
+                        android:layout_toEndOf="@id/sport_mode_value_tv" />
+                </RelativeLayout>
+                <TextView
+                    android:textSize="24.0sp"
+                    android:textColor="@android:color/white"
+                    android:layout_gravity="center_horizontal"
+                    android:id="@id/sport_mode_unit_dark_tv"
+                    android:visibility="gone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:textSize="36.0sp"
+                    android:textStyle="bold"
+                    android:textColor="?theme_title_text_color"
+                    android:layout_gravity="center_horizontal"
+                    android:id="@id/sport_mode_duration_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5.0dip"
+                    android:text="0'0''" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5.0dip"
+                    android:text="@string/text_sport_duration" />
+                <TextView
+                    android:textSize="12.0sp"
+                    android:textColor="?theme_secondary_text_color"
+                    android:layout_gravity="center_horizontal"
+                    android:id="@id/sport_mode_start_time_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5.0dip"
+                    android:layout_marginBottom="15.0dip"
+                    android:text="00:00" />
+            </LinearLayout>
+            <RelativeLayout
+                android:id="@id/sport_mode_step_container_rl"
+                android:background="?theme_sport_mode_step_data_bg"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15.0dip"
+                android:minHeight="50.0dip"
+                android:layout_marginStart="@dimen/margin_border"
+                android:layout_marginEnd="@dimen/margin_border">
+                <ImageView
+                    android:id="@id/sport_mode_step_icon_img"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/icon_sport_mode_step"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="15.0dip" />
+                <TextView
+                    android:textSize="12.0sp"
+                    android:textColor="?theme_secondary_text_color"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/day_step"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="15.0dip"
+                    android:layout_toEndOf="@id/sport_mode_step_icon_img" />
+                <TextView
+                    android:textSize="24.0sp"
+                    android:textStyle="bold"
+                    android:textColor="?theme_title_text_color"
+                    android:id="@id/sport_mode_step_value_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="15.0dip"
+                    android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:background="?theme_sport_mode_calorie_data_bg"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15.0dip"
+                android:minHeight="50.0dip"
+                android:layout_marginStart="@dimen/margin_border"
+                android:layout_marginEnd="@dimen/margin_border">
+                <ImageView
+                    android:id="@id/sport_mode_calorie_icon_img"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/icon_sport_mode_calorie"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="15.0dip" />
+                <TextView
+                    android:textSize="12.0sp"
+                    android:textColor="?theme_secondary_text_color"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/kcal_text"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="15.0dip"
+                    android:layout_toEndOf="@id/sport_mode_calorie_icon_img" />
+                <TextView
+                    android:textSize="24.0sp"
+                    android:textStyle="bold"
+                    android:textColor="?theme_title_text_color"
+                    android:id="@id/sport_mode_calorie_value_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="15.0dip"
+                    android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:background="?theme_sport_mode_hr_data_bg"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15.0dip"
+                android:minHeight="50.0dip"
+                android:layout_marginStart="@dimen/margin_border"
+                android:layout_marginEnd="@dimen/margin_border">
+                <ImageView
+                    android:id="@id/sport_mode_hr_icon_img"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/icon_sport_mode_hr"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="15.0dip" />
+                <TextView
+                    android:textSize="12.0sp"
+                    android:textColor="?theme_secondary_text_color"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/home_tab_hr"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="15.0dip"
+                    android:layout_toEndOf="@id/sport_mode_hr_icon_img" />
+                <TextView
+                    android:textSize="24.0sp"
+                    android:textStyle="bold"
+                    android:textColor="?theme_title_text_color"
+                    android:id="@id/sport_mode_hr_value_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="15.0dip"
+                    android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <TextView
+                android:textSize="12.0sp"
+                android:textColor="?theme_main_text_color"
+                android:id="@id/sport_mode_list_date_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin_border"
+                android:layout_marginStart="@dimen/margin_border" />
+            <com.ys.module.view.ListViewForScrollView
+                android:id="@id/sport_mode_list_view"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8.0dip"
+                android:divider="@null"
+                android:dividerHeight="10.0dip"
+                android:layout_marginStart="@dimen/margin_border"
+                android:layout_marginEnd="@dimen/margin_border" />
+            <View
+                android:layout_width="wrap_content"
+                android:layout_height="30.0dip" />
+        </LinearLayout>
+    </ScrollView>
+    <com.lianhezhuli.hyfit.view.calendar.MyCalendarView
+        android:id="@id/sport_mode_calendar_view"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_below="@id/sport_mode_title_layout" />
+</RelativeLayout>

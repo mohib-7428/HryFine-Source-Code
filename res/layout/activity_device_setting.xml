@@ -1,0 +1,744 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        layout="@layout/layout_title" />
+    <ScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <RelativeLayout
+                android:id="@id/device_info_layout"
+                android:layout_width="fill_parent"
+                android:layout_height="100.0dip">
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:id="@id/device_setting_connect_ll"
+                    android:layout_width="wrap_content"
+                    android:layout_height="fill_parent"
+                    android:layout_centerHorizontal="true">
+                    <ImageView
+                        android:id="@id/iv_band"
+                        android:layout_width="60.0dip"
+                        android:layout_height="60.0dip"
+                        android:src="@mipmap/icon_device_unbind_large" />
+                    <TextView
+                        android:textSize="@dimen/text_size28"
+                        android:textColor="?theme_title_text_color"
+                        android:id="@id/tv_device_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/DIMEN_10PX"
+                        android:text="" />
+                </LinearLayout>
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/rl_set_find_device"
+                android:layout_width="fill_parent"
+                android:layout_height="50.0dip"
+                android:layout_marginTop="@dimen/DIMEN_5PX">
+                <ImageView
+                    android:id="@id/iv_set_find_device"
+                    android:src="@mipmap/connect_success_finddeivce_green"
+                    style="@style/item_iv_left_style" />
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/DIMEN_30PX"
+                    android:layout_toEndOf="@id/iv_set_find_device">
+                    <TextView
+                        android:textColor="?theme_title_text_color"
+                        android:id="@id/tv_setting_find_device1"
+                        android:text="@string/tv_setting_find_device"
+                        style="@style/tv_gene_two_style" />
+                    <com.ys.module.view.MarqueeTextView
+                        android:textSize="@dimen/text_size22"
+                        android:textColor="?theme_secondary_text_color"
+                        android:id="@id/tv_setting_find_device2"
+                        android:layout_marginTop="@dimen/DIMEN_10PX"
+                        android:text="@string/tv_setting_find_device_shake"
+                        style="@style/tv_gene_three_style" />
+                </LinearLayout>
+                <ImageView
+                    style="@style/item_next_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/rl_message_remind"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="45.0dip">
+                <ImageView
+                    android:id="@id/iv_message_remind"
+                    android:src="@mipmap/connect_success_newmsg_green"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_message_remind"
+                    android:layout_toEndOf="@id/iv_message_remind"
+                    style="@style/item_tv_left_style" />
+                <ImageView
+                    style="@style/item_next_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/rl_alarm_remind"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="45.0dip">
+                <ImageView
+                    android:id="@id/iv_alarm_remind"
+                    android:src="@mipmap/connect_success_alarm_green"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_alarm_remind"
+                    android:layout_toEndOf="@id/iv_alarm_remind"
+                    style="@style/item_tv_left_style" />
+                <ImageView
+                    style="@style/item_next_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/rl_drink_water"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="45.0dip">
+                <ImageView
+                    android:id="@id/iv_drink_water_remind"
+                    android:src="@mipmap/icon_device_drink_water"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_drink_water_remind"
+                    android:layout_toEndOf="@id/iv_drink_water_remind"
+                    style="@style/item_tv_left_style" />
+                <ImageView
+                    style="@style/item_next_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/rl_take_medicine"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="45.0dip">
+                <ImageView
+                    android:id="@id/iv_take_medicine_remind"
+                    android:src="@mipmap/icon_device_take_medicine"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_take_medicine_remind"
+                    android:layout_toEndOf="@id/iv_take_medicine_remind"
+                    style="@style/item_tv_left_style" />
+                <ImageView
+                    style="@style/item_next_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/my_payment_rl"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="45.0dip">
+                <ImageView
+                    android:id="@id/my_payment_img"
+                    android:src="@mipmap/ic_setting_payment"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/payment_code"
+                    android:layout_toEndOf="@id/my_payment_img"
+                    style="@style/item_tv_left_style" />
+                <ImageView
+                    style="@style/item_next_style" />
+                <View
+                    android:background="?theme_main_bottom_navigator_divider"
+                    android:layout_alignParentBottom="true"
+                    style="@style/ll_cut_style" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/my_social_rl"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="45.0dip">
+                <ImageView
+                    android:id="@id/iv_social"
+                    android:src="@mipmap/my_social_icon"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/social_code"
+                    android:layout_toEndOf="@id/iv_social"
+                    style="@style/item_tv_left_style" />
+                <ImageView
+                    style="@style/item_next_style" />
+                <View
+                    android:background="?theme_main_bottom_navigator_divider"
+                    android:layout_alignParentBottom="true"
+                    style="@style/ll_cut_style" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/my_phone_book_rl"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="45.0dip">
+                <ImageView
+                    android:id="@id/my_phone_book_img"
+                    android:src="@mipmap/icon_fragment_my_phone_book"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/text_phone_book"
+                    android:layout_toEndOf="@id/my_phone_book_img"
+                    style="@style/item_tv_left_style" />
+                <ImageView
+                    style="@style/item_next_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/rl_sedentary_remind"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="45.0dip">
+                <ImageView
+                    android:id="@id/iv_sedentary_remind"
+                    android:src="@mipmap/connect_success_longseat_green"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_sedentary_remind"
+                    android:layout_toEndOf="@id/iv_sedentary_remind"
+                    style="@style/item_tv_left_style" />
+                <ImageView
+                    style="@style/item_next_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/rl_remote_control"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="45.0dip">
+                <ImageView
+                    android:id="@id/iv_remote_control"
+                    android:src="@mipmap/connect_success_camera_green"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_remote_control"
+                    android:layout_toEndOf="@id/iv_remote_control"
+                    style="@style/item_tv_left_style" />
+                <ImageView
+                    style="@style/item_next_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/rl_sleep_monitoring_switch"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="45.0dip">
+                <ImageView
+                    android:id="@id/iv_sleep_monitoring_switch"
+                    android:src="@mipmap/connect_success_monitoring_switch_green"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/set_basic_sleep_monitoring"
+                    android:layout_toEndOf="@id/iv_sleep_monitoring_switch"
+                    style="@style/item_tv_left_style" />
+                <ImageView
+                    style="@style/item_next_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/rl_heart_rate_switch"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="45.0dip">
+                <ImageView
+                    android:id="@id/iv_heart_rate_switch"
+                    android:src="@mipmap/connect_success_heart_rate_switch_green"
+                    style="@style/item_iv_left_style" />
+                <com.ys.module.view.MarqueeTextView
+                    android:textColor="?theme_title_text_color"
+                    android:maxWidth="200.0dip"
+                    android:text="@string/set_basic_heart_rate"
+                    android:lines="1"
+                    android:layout_toEndOf="@id/iv_heart_rate_switch"
+                    style="@style/item_tv_left_style" />
+                <ImageView
+                    style="@style/item_next_style" />
+                <View
+                    android:background="?theme_main_bottom_navigator_divider"
+                    android:layout_alignParentBottom="true"
+                    style="@style/ll_cut_style" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/device_setting_temperature_test_rl"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="45.0dip">
+                <ImageView
+                    android:id="@id/device_setting_temperature_img"
+                    android:src="@mipmap/icon_temp_auto_test"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/temperature_auto_test"
+                    android:layout_toEndOf="@id/device_setting_temperature_img"
+                    style="@style/item_tv_left_style" />
+                <ImageView
+                    style="@style/item_next_style" />
+                <View
+                    android:background="?theme_main_bottom_navigator_divider"
+                    android:layout_alignParentBottom="true"
+                    style="@style/ll_cut_style" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_disturb_mode"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="45.0dip">
+                <ImageView
+                    android:id="@id/iv_disturb_mode"
+                    android:src="@mipmap/connect_success_disturb_mode_green"
+                    style="@style/item_iv_left_style" />
+                <com.ys.module.view.MarqueeTextView
+                    android:textColor="?theme_title_text_color"
+                    android:maxWidth="200.0dip"
+                    android:text="@string/disturb_mode_text"
+                    android:lines="1"
+                    android:layout_toEndOf="@id/iv_disturb_mode"
+                    style="@style/item_tv_left_style" />
+                <ImageView
+                    style="@style/item_next_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/rl_setting_hour_unit"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="45.0dip">
+                <ImageView
+                    android:id="@id/iv_setting_hour_unit"
+                    android:src="@mipmap/connect_success_hour_switch_green"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/setting_time_24"
+                    android:layout_toEndOf="@id/iv_setting_hour_unit"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_setting_hour_unit"
+                    style="@style/item_cb_right_style" />
+                <View
+                    android:background="?theme_main_bottom_navigator_divider"
+                    android:layout_alignParentBottom="true"
+                    style="@style/ll_cut_style" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_setting_temperature_unit"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="50.0dip">
+                <ImageView
+                    android:id="@id/iv_setting_temperature_unit"
+                    android:src="@mipmap/connect_success_language_green"
+                    style="@style/item_iv_left_style" />
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/DIMEN_30PX"
+                    android:layout_toEndOf="@id/iv_setting_temperature_unit">
+                    <TextView
+                        android:textColor="?theme_title_text_color"
+                        android:text="@string/device_setting_temperature_unit"
+                        style="@style/tv_gene_two_style" />
+                    <TextView
+                        android:textSize="@dimen/text_size22"
+                        android:textColor="?theme_secondary_text_color"
+                        android:id="@id/tv_setting_temperature_unit"
+                        android:layout_marginTop="@dimen/DIMEN_10PX"
+                        android:text="@string/text_celsius"
+                        style="@style/tv_gene_three_style" />
+                </LinearLayout>
+                <ImageView
+                    style="@style/item_next_style" />
+                <View
+                    android:background="?theme_main_bottom_navigator_divider"
+                    android:layout_alignParentBottom="true"
+                    style="@style/ll_cut_style" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_setting_unit"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="50.0dip">
+                <ImageView
+                    android:id="@id/iv_setting_unit"
+                    android:src="@mipmap/connect_success_wearing_way_green"
+                    style="@style/item_iv_left_style" />
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/DIMEN_30PX"
+                    android:layout_toEndOf="@id/iv_setting_unit">
+                    <TextView
+                        android:textColor="?theme_title_text_color"
+                        android:text="@string/setting_unit"
+                        style="@style/tv_gene_two_style" />
+                    <TextView
+                        android:textSize="@dimen/text_size22"
+                        android:id="@id/tv_setting_unit"
+                        android:layout_marginTop="@dimen/DIMEN_10PX"
+                        android:text="@string/setting_unit_metric"
+                        style="@style/tv_gene_three_style" />
+                </LinearLayout>
+                <ImageView
+                    style="@style/item_next_style" />
+                <View
+                    android:background="?theme_main_bottom_navigator_divider"
+                    android:layout_alignParentBottom="true"
+                    style="@style/ll_cut_style" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_vibration_switch"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="45.0dip">
+                <ImageView
+                    android:id="@id/iv_vibration_switch"
+                    android:src="@mipmap/connect_success_vibration_switch_green"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/set_basic_vibration"
+                    android:layout_toEndOf="@id/iv_vibration_switch"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_vibration"
+                    style="@style/item_cb_right_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/device_setting_power_saving_rl"
+                android:paddingTop="5.0dip"
+                android:paddingBottom="5.0dip"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+                <ImageView
+                    android:id="@id/device_setting_power_saving_tv"
+                    android:src="@mipmap/icon_power_saving"
+                    style="@style/item_iv_left_style" />
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/DIMEN_30PX"
+                    android:layout_toEndOf="@id/device_setting_power_saving_tv">
+                    <TextView
+                        android:textColor="?theme_title_text_color"
+                        android:text="@string/text_power_saving"
+                        style="@style/tv_gene_two_style" />
+                    <com.ys.module.view.MarqueeTextView
+                        android:textSize="@dimen/text_size22"
+                        android:textColor="?theme_secondary_text_color"
+                        android:layout_marginTop="@dimen/DIMEN_10PX"
+                        android:maxWidth="200.0dip"
+                        android:text="@string/power_saving_hint"
+                        android:lines="1"
+                        style="@style/tv_gene_three_style" />
+                </LinearLayout>
+                <CheckBox
+                    android:id="@id/device_setting_power_saving_cb"
+                    android:checked="false"
+                    style="@style/item_cb_right_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/rl_setting_language"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="50.0dip">
+                <ImageView
+                    android:id="@id/iv_setting_language"
+                    android:src="@mipmap/connect_success_language_green"
+                    style="@style/item_iv_left_style" />
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/DIMEN_30PX"
+                    android:layout_toEndOf="@id/iv_setting_language">
+                    <TextView
+                        android:textColor="?theme_title_text_color"
+                        android:id="@id/tv_setting_language1"
+                        android:text="@string/set_format_language"
+                        style="@style/tv_gene_two_style" />
+                    <TextView
+                        android:textSize="@dimen/text_size22"
+                        android:textColor="?theme_secondary_text_color"
+                        android:id="@id/tv_setting_language2"
+                        android:layout_marginTop="@dimen/DIMEN_10PX"
+                        android:text="@string/set_format_language_zh"
+                        style="@style/tv_gene_three_style" />
+                </LinearLayout>
+                <ImageView
+                    style="@style/item_next_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/rl_setting_wearing_way"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="50.0dip">
+                <ImageView
+                    android:id="@id/iv_setting_wearing_way"
+                    android:src="@mipmap/connect_success_wearing_way_green"
+                    style="@style/item_iv_left_style" />
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/DIMEN_30PX"
+                    android:layout_toEndOf="@id/iv_setting_wearing_way">
+                    <TextView
+                        android:textColor="?theme_title_text_color"
+                        android:id="@id/tv_setting_wearing_way1"
+                        android:text="@string/set_basic_wearing_way"
+                        style="@style/tv_gene_two_style" />
+                    <TextView
+                        android:textSize="@dimen/text_size22"
+                        android:textColor="?theme_secondary_text_color"
+                        android:id="@id/tv_setting_wearing_way2"
+                        android:layout_marginTop="@dimen/DIMEN_10PX"
+                        android:text="@string/set_basic_left_hand"
+                        style="@style/tv_gene_three_style" />
+                </LinearLayout>
+                <ImageView
+                    style="@style/item_next_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/rl_setting_system_time"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="50.0dip">
+                <ImageView
+                    android:id="@id/iv_setting_system_time"
+                    android:src="@mipmap/connect_success_sys_time_green"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/set_more_system_time"
+                    android:layout_toEndOf="@id/iv_setting_system_time"
+                    style="@style/item_tv_left_style" />
+                <ImageView
+                    style="@style/item_next_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/rl_setting_restore_factory"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="50.0dip">
+                <ImageView
+                    android:id="@id/iv_setting_restore_factory"
+                    android:src="@mipmap/connect_success_cleardata_green"
+                    style="@style/item_iv_left_style" />
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/DIMEN_30PX"
+                    android:layout_toEndOf="@id/iv_setting_restore_factory">
+                    <TextView
+                        android:textColor="?theme_title_text_color"
+                        android:id="@id/tv_setting_restore_factory1"
+                        android:text="@string/tv_setting_restore_factory"
+                        style="@style/tv_gene_two_style" />
+                    <com.ys.module.view.MarqueeTextView
+                        android:textSize="@dimen/text_size22"
+                        android:textColor="?theme_secondary_text_color"
+                        android:id="@id/tv_setting_restore_factory_shutdown2"
+                        android:layout_marginTop="@dimen/DIMEN_10PX"
+                        android:maxWidth="200.0dip"
+                        android:text="@string/tv_setting_restore_factory_shutdown"
+                        android:lines="1"
+                        style="@style/tv_gene_three_style" />
+                </LinearLayout>
+                <ImageView
+                    style="@style/item_next_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                android:visibility="gone"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/rl_setting_equipment_update"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="50.0dip">
+                <ImageView
+                    android:id="@id/iv_setting_equipment_update"
+                    android:src="@mipmap/connect_success_firm_green"
+                    style="@style/item_iv_left_style" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_setting_equipment_update"
+                    android:layout_toEndOf="@id/iv_setting_equipment_update"
+                    style="@style/item_tv_left_style" />
+                <ImageView
+                    style="@style/item_next_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/rl_hand_bright_switch"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="50.0dip">
+                <ImageView
+                    android:id="@id/iv_hand_bright_switch"
+                    android:src="@mipmap/connect_success_countdown_green"
+                    style="@style/item_iv_left_style" />
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/DIMEN_30PX"
+                    android:layout_toEndOf="@id/iv_hand_bright_switch">
+                    <TextView
+                        android:textColor="?theme_title_text_color"
+                        android:text="@string/set_basic_hand_bright"
+                        style="@style/tv_gene_two_style" />
+                    <com.ys.module.view.MarqueeTextView
+                        android:textSize="@dimen/text_size22"
+                        android:textColor="?theme_secondary_text_color"
+                        android:layout_marginTop="@dimen/DIMEN_10PX"
+                        android:maxWidth="200.0dip"
+                        android:text="@string/text_hand_bright_hint"
+                        android:lines="1"
+                        style="@style/tv_gene_three_style" />
+                </LinearLayout>
+                <ImageView
+                    style="@style/item_next_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/fragment_my_ota_rl"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="50.0dip">
+                <ImageView
+                    android:id="@id/iv_about_setting_ota"
+                    android:src="@mipmap/ic_setting_ota"
+                    style="@style/item_iv_left_style" />
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="@dimen/DIMEN_30PX"
+                    android:layout_toEndOf="@id/iv_about_setting_ota">
+                    <TextView
+                        android:textColor="?theme_title_text_color"
+                        android:text="@string/ota_upgrade"
+                        style="@style/tv_gene_two_style" />
+                    <com.ys.module.view.MarqueeTextView
+                        android:textSize="@dimen/text_size22"
+                        android:textColor="?theme_secondary_text_color"
+                        android:visibility="gone"
+                        android:layout_marginTop="@dimen/DIMEN_10PX"
+                        android:maxWidth="200.0dip"
+                        android:text="@string/tv_setting_restore_factory_shutdown"
+                        android:lines="1"
+                        style="@style/tv_gene_three_style" />
+                </LinearLayout>
+                <ImageView
+                    style="@style/item_next_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                android:visibility="gone"
+                style="@style/ll_cut_style" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:gravity="center"
+                android:id="@id/tv_unbandle_device"
+                android:background="?theme_data_statistics_bg"
+                android:layout_marginTop="@dimen/DIMEN_20PX"
+                android:layout_marginBottom="@dimen/DIMEN_20PX"
+                android:text="@string/tv_unbund_equipment"
+                android:elevation="5.0dip"
+                style="@style/btn_radius_style" />
+            <View
+                android:layout_width="1.0dip"
+                android:layout_height="20.0dip" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

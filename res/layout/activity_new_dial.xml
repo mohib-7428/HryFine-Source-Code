@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@color/page_bg_color"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        android:id="@id/new_dial_title"
+        layout="@layout/layout_title" />
+    <ScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:paddingBottom="30.0dip"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <RelativeLayout
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="70.0dip"
+                android:layout_marginEnd="70.0dip">
+                <ImageView
+                    android:id="@id/new_dial_id_img"
+                    android:layout_width="fill_parent"
+                    android:layout_height="420.0dip"
+                    android:src="@mipmap/watch_id_no_border"
+                    android:adjustViewBounds="true" />
+                <com.lianhezhuli.hyfit.view.CoverView
+                    android:id="@id/new_dial_preview_rl"
+                    android:layout_width="170.0dip"
+                    android:layout_height="170.0dip"
+                    android:layout_centerInParent="true">
+                    <com.qmuiteam.qmui.widget.QMUIRadiusImageView2
+                        android:id="@id/new_dial_preview_img"
+                        android:layout_width="fill_parent"
+                        android:layout_height="fill_parent"
+                        android:src="@mipmap/default_dial_loading"
+                        android:scaleType="fitXY" />
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:id="@id/new_dial_time_area_ll"
+                        android:visibility="gone"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content">
+                        <ImageView
+                            android:id="@id/new_dial_time_above_img"
+                            android:layout_width="fill_parent"
+                            android:layout_height="0.0dip"
+                            android:src="@mipmap/watch_face_date"
+                            android:layout_weight="1.0" />
+                        <ImageView
+                            android:id="@id/new_dial_time_img"
+                            android:layout_width="fill_parent"
+                            android:layout_height="0.0dip"
+                            android:layout_marginTop="3.0dip"
+                            android:layout_marginBottom="3.0dip"
+                            android:src="@mipmap/watch_face_time"
+                            android:layout_weight="2.0" />
+                        <ImageView
+                            android:id="@id/new_dial_time_below_img"
+                            android:layout_width="fill_parent"
+                            android:layout_height="0.0dip"
+                            android:src="@mipmap/watch_face_step"
+                            android:layout_weight="1.0" />
+                    </LinearLayout>
+                </com.lianhezhuli.hyfit.view.CoverView>
+            </RelativeLayout>
+            <ImageView
+                android:layout_gravity="center_horizontal"
+                android:layout_width="180.0dip"
+                android:layout_height="wrap_content"
+                android:src="@mipmap/img_id_shadow"
+                android:adjustViewBounds="true" />
+            <RelativeLayout
+                android:id="@id/new_dial_my_rl"
+                android:background="@drawable/bg_new_dial_my"
+                android:layout_width="fill_parent"
+                android:layout_height="120.0dip"
+                android:layout_marginTop="10.0dip"
+                android:layout_marginStart="15.0dip"
+                android:layout_marginEnd="15.0dip">
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="18.0dip"
+                    android:layout_marginEnd="20.0dip"
+                    android:layout_toStartOf="@id/new_dial_my_img"
+                    android:layout_alignParentStart="true">
+                    <com.ys.module.view.MarqueeTextView
+                        android:textSize="24.0sp"
+                        android:textColor="@android:color/white"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/dial_mall_my_dial"
+                        android:lines="1" />
+                    <LinearLayout
+                        android:orientation="horizontal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16.0dip">
+                        <TextView
+                            android:textColor="@android:color/white"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/text_view_now" />
+                        <ImageView
+                            android:layout_gravity="center_vertical"
+                            android:layout_width="wrap_content"
+                            android:layout_height="12.0dip"
+                            android:src="@mipmap/ico_white_next"
+                            android:layout_marginStart="20.0dip" />
+                    </LinearLayout>
+                </LinearLayout>
+                <ImageView
+                    android:id="@id/new_dial_my_img"
+                    android:layout_width="75.0dip"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/img_new_dial_my"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="40.0dip"
+                    android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/new_dial_mall_rl"
+                android:background="@drawable/bg_new_dial_mall"
+                android:layout_width="fill_parent"
+                android:layout_height="120.0dip"
+                android:layout_marginTop="18.0dip"
+                android:layout_marginStart="15.0dip"
+                android:layout_marginEnd="15.0dip">
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="18.0dip"
+                    android:layout_marginEnd="20.0dip"
+                    android:layout_toStartOf="@id/new_dial_mall_img"
+                    android:layout_alignParentStart="true">
+                    <com.ys.module.view.MarqueeTextView
+                        android:textSize="24.0sp"
+                        android:textColor="@android:color/white"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/text_dial_mall"
+                        android:lines="1" />
+                    <LinearLayout
+                        android:orientation="horizontal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16.0dip">
+                        <TextView
+                            android:textColor="@android:color/white"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/text_view_now" />
+                        <ImageView
+                            android:layout_gravity="center_vertical"
+                            android:layout_width="wrap_content"
+                            android:layout_height="12.0dip"
+                            android:src="@mipmap/ico_white_next"
+                            android:layout_marginStart="20.0dip" />
+                    </LinearLayout>
+                </LinearLayout>
+                <ImageView
+                    android:id="@id/new_dial_mall_img"
+                    android:layout_width="75.0dip"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/img_new_dial_mall"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="40.0dip"
+                    android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/new_dial_gallery_rl"
+                android:background="@drawable/bg_new_dial_gallery"
+                android:layout_width="fill_parent"
+                android:layout_height="120.0dip"
+                android:layout_marginTop="18.0dip"
+                android:layout_marginStart="15.0dip"
+                android:layout_marginEnd="15.0dip">
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="18.0dip"
+                    android:layout_marginEnd="20.0dip"
+                    android:layout_toStartOf="@id/new_dial_gallery_img"
+                    android:layout_alignParentStart="true">
+                    <com.ys.module.view.MarqueeTextView
+                        android:textSize="24.0sp"
+                        android:textColor="@android:color/white"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/text_diy_dial"
+                        android:lines="1" />
+                    <LinearLayout
+                        android:orientation="horizontal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16.0dip">
+                        <TextView
+                            android:textColor="@android:color/white"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/text_view_now" />
+                        <ImageView
+                            android:layout_gravity="center_vertical"
+                            android:layout_width="wrap_content"
+                            android:layout_height="12.0dip"
+                            android:src="@mipmap/ico_white_next"
+                            android:layout_marginStart="20.0dip" />
+                    </LinearLayout>
+                </LinearLayout>
+                <ImageView
+                    android:id="@id/new_dial_gallery_img"
+                    android:layout_width="75.0dip"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/img_new_dial_gallery"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="40.0dip"
+                    android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

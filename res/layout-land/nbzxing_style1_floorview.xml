@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:orientation="vertical"
+    android:id="@id/base_floor"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ailiwean.core.view.style1.LocationView
+        android:id="@id/locView"
+        android:visibility="gone"
+        android:layout_width="45.0dip"
+        android:layout_height="45.0dip"
+        android:alpha="0.7" />
+    <com.ailiwean.core.view.style1.ScanBarView
+        android:id="@id/scanBarView"
+        android:layout_width="fill_parent"
+        android:layout_height="400.0dip"
+        android:layout_marginTop="70.0dip" />
+    <View
+        android:layout_gravity="center"
+        android:id="@id/scanRectView"
+        android:layout_width="200.0dip"
+        android:layout_height="200.0dip" />
+    <com.ailiwean.core.view.style1.MaskView
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        app:camera_clearById="@id/scanRectView"
+        app:camera_maskBgColor="#5f000000" />
+    <com.ailiwean.core.view.style1.ScanLightView
+        android:layout_gravity="bottom|center"
+        android:id="@id/lightView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20.0dip" />
+</FrameLayout>

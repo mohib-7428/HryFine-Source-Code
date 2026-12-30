@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        layout="@layout/layout_title" />
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <RelativeLayout
+                android:id="@id/rl_time_sunday"
+                android:background="?theme_bg_tab"
+                style="@style/item_rl_twenty_top_style">
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_time_sunday"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_seven"
+                    style="@style/item_cb_right_style" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_time_monday"
+                android:background="?theme_bg_tab"
+                style="@style/item_rl_twenty_top_style">
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_time_monday"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_one"
+                    style="@style/item_cb_right_style" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_time_tuesday"
+                android:background="?theme_bg_tab"
+                style="@style/item_rl_twenty_top_style">
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_time_tuesday"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_two"
+                    style="@style/item_cb_right_style" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_time_wednesday"
+                android:background="?theme_bg_tab"
+                style="@style/item_rl_twenty_top_style">
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_time_wednesday"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_three"
+                    style="@style/item_cb_right_style" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_time_thursday"
+                android:background="?theme_bg_tab"
+                style="@style/item_rl_twenty_top_style">
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_time_thursday"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_four"
+                    style="@style/item_cb_right_style" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_time_friday"
+                android:background="?theme_bg_tab"
+                style="@style/item_rl_twenty_top_style">
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_time_friday"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_five"
+                    style="@style/item_cb_right_style" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_time_saturday"
+                android:background="?theme_bg_tab"
+                style="@style/item_rl_twenty_top_style">
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_time_saturday"
+                    style="@style/item_tv_left_style" />
+                <CheckBox
+                    android:id="@id/cb_six"
+                    style="@style/item_cb_right_style" />
+            </RelativeLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

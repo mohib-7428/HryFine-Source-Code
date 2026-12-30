@@ -1,0 +1,28 @@
+.class public Lcom/tencent/cos/xml/model/ci/media/SubmitSnapshotJobResponse;
+.super Ljava/lang/Object;
+.source "SubmitSnapshotJobResponse.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/tencent/cos/xml/model/ci/media/SubmitSnapshotJobResponse$SubmitSnapshotJobResponseOperation;,
+        Lcom/tencent/cos/xml/model/ci/media/SubmitSnapshotJobResponse$SubmitSnapshotJobResponseInput;,
+        Lcom/tencent/cos/xml/model/ci/media/SubmitSnapshotJobResponse$SubmitSnapshotJobResponseJobsDetail;
+    }
+.end annotation
+
+
+# instance fields
+.field public jobsDetail:Lcom/tencent/cos/xml/model/ci/media/SubmitSnapshotJobResponse$SubmitSnapshotJobResponseJobsDetail;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 29
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <include
+                layout="@layout/layout_title" />
+            <ImageView
+                android:layout_gravity="center_horizontal"
+                android:layout_width="@dimen/DIMEN_220PX"
+                android:layout_height="@dimen/DIMEN_220PX"
+                android:layout_marginTop="@dimen/DIMEN_40PX"
+                android:src="@mipmap/ico_logo" />
+            <TextView
+                android:textSize="20.0sp"
+                android:textColor="?theme_title_text_color"
+                android:layout_gravity="center_horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/DIMEN_15PX"
+                android:text="@string/app_name" />
+            <TextView
+                android:textColor="?theme_secondary_text_color"
+                android:layout_gravity="center_horizontal"
+                android:id="@id/setting_version_name_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/text_app_version" />
+            <LinearLayout
+                android:layout_marginTop="@dimen/DIMEN_20PX"
+                style="@style/ll_white_style">
+                <RelativeLayout
+                    android:id="@id/rl_vesion"
+                    android:background="?theme_main_bottom_navigator_bg"
+                    style="@style/item_rl_style">
+                    <TextView
+                        android:textColor="?theme_title_text_color"
+                        android:text="@string/setting_check_updates"
+                        style="@style/item_tv_left_no_iv_style" />
+                    <ImageView
+                        android:id="@id/iv_vesion_next"
+                        style="@style/item_next_style" />
+                </RelativeLayout>
+                <View
+                    android:background="?theme_main_bottom_navigator_divider"
+                    style="@style/dividing_line" />
+                <RelativeLayout
+                    android:id="@id/setting_privacy_rl"
+                    android:background="?theme_main_bottom_navigator_bg"
+                    style="@style/item_rl_style">
+                    <TextView
+                        android:textColor="?theme_title_text_color"
+                        android:text="@string/text_user_privacy"
+                        style="@style/item_tv_left_no_iv_style" />
+                    <ImageView
+                        style="@style/item_next_style" />
+                </RelativeLayout>
+                <View
+                    android:background="?theme_main_bottom_navigator_divider"
+                    style="@style/dividing_line" />
+                <RelativeLayout
+                    android:id="@id/setting_feedback_rl"
+                    android:background="?theme_main_bottom_navigator_bg"
+                    style="@style/item_rl_style">
+                    <TextView
+                        android:textColor="?theme_title_text_color"
+                        android:text="@string/feedback_text"
+                        style="@style/item_tv_left_no_iv_style" />
+                    <ImageView
+                        style="@style/item_next_style" />
+                </RelativeLayout>
+                <View
+                    android:background="?theme_main_bottom_navigator_divider"
+                    style="@style/dividing_line" />
+                <RelativeLayout
+                    android:id="@id/setting_cancel_account_rl"
+                    android:background="?theme_main_bottom_navigator_bg"
+                    style="@style/item_rl_style">
+                    <TextView
+                        android:textColor="?theme_title_text_color"
+                        android:text="@string/delete_account"
+                        style="@style/item_tv_left_no_iv_style" />
+                    <ImageView
+                        style="@style/item_next_style" />
+                </RelativeLayout>
+                <View
+                    android:background="?theme_main_bottom_navigator_divider"
+                    style="@style/dividing_line" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

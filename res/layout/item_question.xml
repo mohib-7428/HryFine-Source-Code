@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@color/white_bg_color"
+    android:padding="@dimen/DIMEN_15PX"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/DIMEN_20PX"
+    android:layout_marginTop="@dimen/DIMEN_20PX"
+    android:layout_marginRight="@dimen/DIMEN_20PX"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:id="@id/tv_title"
+        android:text="title"
+        style="@style/tv_gene_two_style" />
+    <TextView
+        android:textSize="@dimen/text_size26"
+        android:id="@id/tv_content"
+        android:layout_marginTop="@dimen/DIMEN_10PX"
+        android:text="title"
+        style="@style/tv_gene_two_style" />
+</LinearLayout>

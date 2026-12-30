@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <View
+            android:background="@drawable/shape_white_corner_15"
+            android:layout_width="fill_parent"
+            android:layout_height="330.0dip"
+            android:layout_marginTop="135.0dip"
+            android:layout_marginStart="30.0dip"
+            android:layout_marginEnd="30.0dip" />
+        <ImageView
+            android:id="@id/dialog_dial_exchange_success_img"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/img_dial_exchange_success"
+            android:adjustViewBounds="true"
+            android:layout_centerHorizontal="true" />
+        <LinearLayout
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20.0dip"
+            android:layout_below="@id/dialog_dial_exchange_success_img"
+            android:layout_centerHorizontal="true">
+            <TextView
+                android:textSize="30.0sp"
+                android:textStyle="bold"
+                android:textColor="@color/color_yellow_2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxWidth="230.0dip"
+                android:text="@string/text_exchange_success" />
+            <TextView
+                android:textSize="20.0sp"
+                android:textColor="@color/color_text_main"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15.0dip"
+                android:text="@string/text_exchange_success_prompt1"
+                android:layout_marginStart="50.0dip"
+                android:layout_marginEnd="50.0dip" />
+            <TextView
+                android:textSize="20.0sp"
+                android:textColor="@color/color_text_main"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/text_exchange_success_prompt2" />
+            <TextView
+                android:textSize="16.0sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:gravity="center"
+                android:id="@id/dialog_dial_exchange_success_btn_tv"
+                android:background="@drawable/btn_border_round_green"
+                android:layout_width="wrap_content"
+                android:layout_height="50.0dip"
+                android:layout_marginTop="20.0dip"
+                android:maxWidth="200.0dip"
+                android:minWidth="150.0dip"
+                android:text="@string/text_use_now"
+                android:paddingStart="15.0dip"
+                android:paddingEnd="15.0dip" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

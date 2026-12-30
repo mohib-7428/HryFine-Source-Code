@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@drawable/shape_white_top_corner"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:textSize="16.0sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:layout_gravity="center_horizontal"
+                android:id="@id/bottom_pop_title_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15.0dip" />
+            <TextView
+                android:textSize="16.0sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:id="@id/bottom_pop_msg_tv"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15.0dip"
+                android:layout_marginStart="20.0dip"
+                android:layout_marginEnd="20.0dip" />
+            <TextView
+                android:textSize="16.0sp"
+                android:textColor="@android:color/black"
+                android:id="@id/bottom_pop_des_tv"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5.0dip"
+                android:layout_marginStart="20.0dip"
+                android:layout_marginEnd="20.0dip" />
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="20.0dip">
+                <Button
+                    android:textColor="@android:color/black"
+                    android:id="@id/bottom_pop_cancel_btn"
+                    android:background="@drawable/shape_gray6_corner45"
+                    android:layout_width="0.0dip"
+                    android:layout_height="45.0dip"
+                    android:text="@string/text_cancel"
+                    android:layout_weight="1.0"
+                    style="?android:buttonBarButtonStyle" />
+                <Button
+                    android:textColor="@android:color/white"
+                    android:id="@id/bottom_pop_confirm_btn"
+                    android:background="@drawable/shape_black_corner45"
+                    android:layout_width="0.0dip"
+                    android:layout_height="45.0dip"
+                    android:text="@string/text_confirm"
+                    android:layout_weight="1.0"
+                    android:layout_marginStart="15.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

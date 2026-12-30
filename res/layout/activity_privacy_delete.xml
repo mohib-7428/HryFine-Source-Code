@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        android:id="@id/account_title"
+        layout="@layout/layout_title" />
+    <include
+        android:id="@id/layout_content"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_below="@id/account_title"
+        layout="@layout/inflate_privacy_delete_content" />
+    <include
+        android:id="@id/layout_finish"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_below="@id/account_title"
+        layout="@layout/inflate_privacy_delete_finish" />
+</RelativeLayout>

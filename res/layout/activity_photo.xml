@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:background="@color/page_bg_color"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.lianhezhuli.hyfit.camera.CameraView
+        android:id="@id/camera_view"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <ImageView
+        android:id="@id/flash_img"
+        android:layout_marginLeft="@dimen/DIMEN_30PX"
+        android:src="@mipmap/flash1"
+        style="@style/photo_img" />
+    <ImageView
+        android:id="@id/switch_img"
+        android:layout_marginRight="@dimen/DIMEN_30PX"
+        android:src="@mipmap/switch_shot"
+        android:layout_alignParentRight="true"
+        style="@style/photo_img" />
+    <ImageView
+        android:id="@id/take_phone_img"
+        android:layout_width="@dimen/DIMEN_120PX"
+        android:layout_height="@dimen/DIMEN_120PX"
+        android:src="@mipmap/take_photo"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        style="@style/photo_img" />
+</RelativeLayout>

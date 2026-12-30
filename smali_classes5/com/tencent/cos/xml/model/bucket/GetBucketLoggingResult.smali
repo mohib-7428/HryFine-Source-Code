@@ -1,0 +1,71 @@
+.class public Lcom/tencent/cos/xml/model/bucket/GetBucketLoggingResult;
+.super Lcom/tencent/cos/xml/model/CosXmlResult;
+.source "GetBucketLoggingResult.java"
+
+
+# instance fields
+.field public bucketLoggingStatus:Lcom/tencent/cos/xml/model/tag/BucketLoggingStatus;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 39
+    invoke-direct {p0}, Lcom/tencent/cos/xml/model/CosXmlResult;-><init>()V
+
+    .line 43
+    new-instance v0, Lcom/tencent/cos/xml/model/tag/BucketLoggingStatus;
+
+    invoke-direct {v0}, Lcom/tencent/cos/xml/model/tag/BucketLoggingStatus;-><init>()V
+
+    iput-object v0, p0, Lcom/tencent/cos/xml/model/bucket/GetBucketLoggingResult;->bucketLoggingStatus:Lcom/tencent/cos/xml/model/tag/BucketLoggingStatus;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public printResult()Ljava/lang/String;
+    .locals 1
+
+    .line 52
+    iget-object v0, p0, Lcom/tencent/cos/xml/model/bucket/GetBucketLoggingResult;->bucketLoggingStatus:Lcom/tencent/cos/xml/model/tag/BucketLoggingStatus;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Lcom/tencent/cos/xml/model/tag/BucketLoggingStatus;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-super {p0}, Lcom/tencent/cos/xml/model/CosXmlResult;->printResult()Ljava/lang/String;
+
+    move-result-object v0
+
+    :goto_0
+    return-object v0
+.end method
+
+.method protected xmlParser(Lcom/tencent/qcloud/core/http/HttpResponse;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lorg/xmlpull/v1/XmlPullParserException;,
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 47
+    invoke-virtual {p1}, Lcom/tencent/qcloud/core/http/HttpResponse;->byteStream()Ljava/io/InputStream;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/tencent/cos/xml/model/bucket/GetBucketLoggingResult;->bucketLoggingStatus:Lcom/tencent/cos/xml/model/tag/BucketLoggingStatus;
+
+    invoke-static {p1, v0}, Lcom/tencent/cos/xml/transfer/XmlParser;->parseBucketLoggingStatus(Ljava/io/InputStream;Lcom/tencent/cos/xml/model/tag/BucketLoggingStatus;)V
+
+    return-void
+.end method

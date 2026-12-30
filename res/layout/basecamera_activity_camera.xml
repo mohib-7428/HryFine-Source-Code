@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.lianhezhuli.hyfit.function.camera.lib.JCameraView
+        android:id="@id/jcameraview"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        app:duration_max="10000"
+        app:iconLeft="@mipmap/basecamera_icon_gallery"
+        app:iconMargin="0.0dip"
+        app:iconRight="@mipmap/basecamera_icon_flip"
+        app:iconSize="30.0dip" />
+    <ImageView
+        android:id="@id/camera_back_img"
+        android:layout_width="30.0dip"
+        android:layout_height="30.0dip"
+        android:layout_marginTop="20.0dip"
+        android:src="@mipmap/basecamera_icon_back"
+        android:layout_marginStart="20.0dip" />
+</RelativeLayout>

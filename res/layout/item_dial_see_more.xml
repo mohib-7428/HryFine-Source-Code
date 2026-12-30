@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.lianhezhuli.hyfit.view.CoverView
+        android:id="@id/item_my_dial_more_cover"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true">
+        <ImageView
+            android:id="@id/item_my_dial_list_img"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/default_dial_loading"
+            android:adjustViewBounds="true" />
+        <LinearLayout
+            android:gravity="center_horizontal"
+            android:id="@id/delete_ll"
+            android:background="@drawable/dial_more_delete_bg"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@id/item_my_dial_list_img"
+            android:layout_alignStart="@id/item_my_dial_list_img"
+            android:layout_alignEnd="@id/item_my_dial_list_img">
+            <ImageView
+                android:gravity="center"
+                android:layout_width="wrap_content"
+                android:layout_height="34.0dip"
+                android:src="@mipmap/dial_more_delete" />
+        </LinearLayout>
+    </com.lianhezhuli.hyfit.view.CoverView>
+    <TextView
+        android:id="@id/item_face_list_name_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10.0dip"
+        android:layout_below="@id/item_my_dial_more_cover"
+        android:layout_centerHorizontal="true" />
+</RelativeLayout>

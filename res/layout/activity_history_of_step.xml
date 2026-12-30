@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        android:id="@id/step_title_layout"
+        layout="@layout/layout_title" />
+    <ScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/step_title_layout">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/DIMEN_6PX">
+                    <ImageView
+                        android:id="@id/left_data_iv"
+                        android:padding="@dimen/DIMEN_20PX"
+                        android:layout_width="@dimen/DIMEN_80PX"
+                        android:layout_height="@dimen/DIMEN_80PX"
+                        android:src="@mipmap/fgm_setting_arrow"
+                        android:tint="?theme_title_text_color"
+                        android:rotation="180.0"
+                        android:layout_marginEnd="@dimen/DIMEN_6PX" />
+                    <TextView
+                        android:textSize="@dimen/text_size30"
+                        android:textColor="?theme_title_text_color"
+                        android:id="@id/show_date_time_tv"
+                        android:layout_margin="@dimen/DIMEN_20PX"
+                        android:text="2018-10-10"
+                        style="@style/wrap" />
+                    <ImageView
+                        android:id="@id/right_data_iv"
+                        android:padding="@dimen/DIMEN_20PX"
+                        android:layout_width="@dimen/DIMEN_80PX"
+                        android:layout_height="@dimen/DIMEN_80PX"
+                        android:src="@mipmap/fgm_setting_arrow"
+                        android:tint="?theme_title_text_color"
+                        android:layout_marginStart="@dimen/DIMEN_6PX" />
+                </LinearLayout>
+                <RelativeLayout
+                    android:layout_gravity="center_horizontal"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5.0dip">
+                    <TextView
+                        android:textSize="32.0sp"
+                        android:textColor="?theme_title_text_color"
+                        android:id="@id/history_step_total_step_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:layout_centerInParent="true" />
+                    <TextView
+                        android:textColor="?theme_secondary_text_color"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/unit_step"
+                        android:layout_alignBaseline="@id/history_step_total_step_tv"
+                        android:layout_marginStart="10.0dip"
+                        android:layout_toEndOf="@id/history_step_total_step_tv" />
+                </RelativeLayout>
+                <com.github.mikephil.charting.charts.BarChart
+                    android:id="@id/history_step_day_bar_chart"
+                    android:layout_width="fill_parent"
+                    android:layout_height="200.0dip"
+                    android:layout_marginTop="5.0dip"
+                    android:layout_marginStart="20.0dip"
+                    android:layout_marginEnd="20.0dip" />
+            </LinearLayout>
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="fill_parent"
+                android:layout_height="80.0dip"
+                android:layout_marginTop="30.0dip">
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:id="@id/data_type_distance"
+                    android:background="?theme_sport_record_item_bg"
+                    android:layout_width="0.0dip"
+                    android:layout_height="80.0dip"
+                    android:layout_weight="1.0"
+                    android:layout_marginStart="@dimen/margin_border"
+                    android:layout_marginEnd="10.0dip">
+                    <LinearLayout
+                        style="@style/wrap_h">
+                        <TextView
+                            android:textSize="26.0sp"
+                            android:textColor="?theme_title_text_color"
+                            android:id="@id/day_distance_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="0" />
+                        <TextView
+                            android:id="@id/day_distance_unit_tv"
+                            android:visibility="gone"
+                            android:text="@string/unit_distance"
+                            style="@style/wrap" />
+                    </LinearLayout>
+                    <TextView
+                        android:textColor="?theme_secondary_text_color"
+                        android:id="@id/history_distance_name_tv"
+                        android:layout_marginTop="10.0dip"
+                        android:text="@string/day_distance"
+                        style="@style/wrap" />
+                </LinearLayout>
+                <View
+                    android:background="#ffe8e8e8"
+                    android:visibility="gone"
+                    android:layout_width="@dimen/DIMEN_2PX"
+                    android:layout_height="fill_parent"
+                    android:layout_marginTop="@dimen/DIMEN_6PX"
+                    android:layout_marginBottom="@dimen/DIMEN_6PX" />
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:id="@id/data_type_kcal"
+                    android:background="?theme_sport_record_item_bg"
+                    android:layout_width="0.0dip"
+                    android:layout_height="80.0dip"
+                    android:layout_weight="1.0"
+                    android:layout_marginEnd="@dimen/margin_border">
+                    <LinearLayout
+                        style="@style/wrap_h">
+                        <TextView
+                            android:textSize="26.0sp"
+                            android:textColor="?theme_title_text_color"
+                            android:id="@id/day_calorie_tv"
+                            android:text="0"
+                            style="@style/wrap" />
+                        <TextView
+                            android:id="@id/day_calorie_unit_tv"
+                            android:visibility="gone"
+                            android:text="@string/step_calorie_unit_kcal"
+                            style="@style/wrap" />
+                    </LinearLayout>
+                    <TextView
+                        android:textColor="?theme_secondary_text_color"
+                        android:id="@id/history_calorie_name_tv"
+                        android:text="@string/day_kcal"
+                        style="@style/wrap" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:orientation="vertical"
+                android:background="?theme_sport_record_item_bg"
+                android:layout_marginTop="15.0dip"
+                android:layout_marginStart="@dimen/margin_border"
+                android:layout_marginEnd="@dimen/margin_border"
+                style="@style/match">
+                <TextView
+                    android:textSize="16.0sp"
+                    android:textColor="?theme_main_text_color"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15.0dip"
+                    android:text="@string/text_hourly_dynamic"
+                    android:layout_marginStart="15.0dip" />
+                <com.ys.module.view.ListViewForScrollView
+                    android:id="@id/history_step_list_view"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5.0dip" />
+            </LinearLayout>
+            <View
+                android:layout_width="1.0dip"
+                android:layout_height="20.0dip" />
+        </LinearLayout>
+    </ScrollView>
+    <com.lianhezhuli.hyfit.view.calendar.MyCalendarView
+        android:id="@id/step_calendar_view"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_below="@id/step_title_layout" />
+</RelativeLayout>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        layout="@layout/layout_title" />
+    <RelativeLayout
+        android:id="@id/rl_alarmset_start_time"
+        android:visibility="gone"
+        style="@style/item_rl_twenty_top_style">
+        <TextView
+            android:text="@string/tv_power_start_time"
+            style="@style/item_tv_left_no_iv_style" />
+        <TextView
+            android:id="@id/tv_alarmset_start_time"
+            android:text="1994-07-21"
+            style="@style/item_tv_right_no_iv_style" />
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@id/rl_alarmset_warn_time"
+        android:background="?theme_bg_page"
+        style="@style/item_rl_twenty_top_style">
+        <TextView
+            android:textColor="?theme_title_text_color"
+            android:text="@string/tv_power_warn_time"
+            style="@style/item_tv_left_no_iv_style" />
+        <TextView
+            android:textColor="?theme_secondary_text_color"
+            android:id="@id/tv_alarmset_warn_time"
+            android:text="10:00 上午"
+            style="@style/item_tv_right_no_iv_style" />
+    </RelativeLayout>
+    <View
+        android:background="?theme_main_bottom_navigator_divider"
+        style="@style/ll_cut_style" />
+    <RelativeLayout
+        android:id="@id/rl_alarmset_repeat_time"
+        android:background="?theme_bg_page"
+        style="@style/item_rl_style">
+        <TextView
+            android:textColor="?theme_title_text_color"
+            android:text="@string/tv_repeat_cyc"
+            style="@style/item_tv_left_no_iv_style" />
+        <com.ys.module.view.MarqueeTextView
+            android:textColor="?theme_secondary_text_color"
+            android:id="@id/tv_report_value"
+            android:maxWidth="@dimen/DIMEN_450PX"
+            android:text=""
+            style="@style/item_tv_right_no_iv_style" />
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@id/rl_alarmnot_repeat"
+        android:visibility="gone"
+        style="@style/item_rl_twenty_top_style">
+        <TextView
+            android:text="@string/tv_time_not_repeat"
+            android:layout_centerVertical="true"
+            style="@style/item_tv_left_no_iv_style" />
+        <CheckBox
+            style="@style/item_cb_right_style" />
+    </RelativeLayout>
+</LinearLayout>

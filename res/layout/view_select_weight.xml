@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="?theme_main_bottom_navigator_bg"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.lianhezhuli.hyfit.view.CycleWheel
+        android:id="@id/select_weight_wheel"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:lineColor="?theme_title_text_color"
+        app:textColor="?theme_title_text_color" />
+</LinearLayout>

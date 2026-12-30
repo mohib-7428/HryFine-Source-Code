@@ -1,0 +1,44 @@
+.class public Lcom/tencent/cos/xml/model/ci/ai/PostVoiceSynthesis;
+.super Ljava/lang/Object;
+.source "PostVoiceSynthesis.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/tencent/cos/xml/model/ci/ai/PostVoiceSynthesis$PostVoiceSynthesisTtsTpl;,
+        Lcom/tencent/cos/xml/model/ci/ai/PostVoiceSynthesis$PostVoiceSynthesisTtsConfig;,
+        Lcom/tencent/cos/xml/model/ci/ai/PostVoiceSynthesis$PostVoiceSynthesisOutput;,
+        Lcom/tencent/cos/xml/model/ci/ai/PostVoiceSynthesis$PostVoiceSynthesisOperation;
+    }
+.end annotation
+
+
+# instance fields
+.field public callBack:Ljava/lang/String;
+
+.field public callBackFormat:Ljava/lang/String;
+
+.field public callBackMqConfig:Lcom/tencent/cos/xml/model/ci/common/CallBackMqConfig;
+
+.field public callBackType:Ljava/lang/String;
+
+.field public operation:Lcom/tencent/cos/xml/model/ci/ai/PostVoiceSynthesis$PostVoiceSynthesisOperation;
+
+.field public tag:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 29
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 34
+    const-string v0, "Tts"
+
+    iput-object v0, p0, Lcom/tencent/cos/xml/model/ci/ai/PostVoiceSynthesis;->tag:Ljava/lang/String;
+
+    return-void
+.end method

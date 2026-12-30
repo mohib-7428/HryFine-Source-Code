@@ -1,0 +1,1428 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest
+    android:compileSdkVersion="36"
+    android:compileSdkVersionCodename="16"
+    package="com.lianhezhuli.hyfit"
+    platformBuildVersionCode="36"
+    platformBuildVersionName="16"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries>
+        <package
+            android:name="com.tencent.mm" />
+        <package
+            android:name="com.tencent.mobileqq" />
+        <package
+            android:name="com.android.mms.service" />
+        <package
+            android:name="com.google.android.apps.messaging" />
+        <package
+            android:name="com.android.mms" />
+        <package
+            android:name="com.samsung.android.messaging" />
+        <package
+            android:name="com.tencent.mm" />
+        <package
+            android:name="com.facebook.katana" />
+        <package
+            android:name="com.facebook.orca" />
+        <package
+            android:name="com.twitter.android" />
+        <package
+            android:name="com.skype.raider" />
+        <package
+            android:name="com.skype.rover" />
+        <package
+            android:name="jp.naver.line.android" />
+        <package
+            android:name="com.whatsapp" />
+        <package
+            android:name="com.kakao.talk" />
+        <package
+            android:name="com.instagram.android" />
+        <intent>
+            <action
+                android:name="android.intent.action.VIEW" />
+            <category
+                android:name="android.intent.category.BROWSABLE" />
+            <data
+                android:scheme="https" />
+        </intent>
+        <intent>
+            <action
+                android:name="androidx.browser.customtabs.CustomTabsService" />
+        </intent>
+        <intent>
+            <action
+                android:name="android.intent.action.VIEW" />
+            <category
+                android:name="android.intent.category.BROWSABLE" />
+            <data
+                android:scheme="http" />
+        </intent>
+        <intent>
+            <action
+                android:name="android.intent.action.VIEW" />
+            <data
+                android:scheme="market" />
+        </intent>
+        <intent>
+            <action
+                android:name="android.intent.action.MAIN" />
+        </intent>
+        <package
+            android:name="com.topjohnwu.magisk" />
+        <package
+            android:name="eu.chainfire.supersu" />
+        <package
+            android:name="com.noshufou.android.su" />
+        <package
+            android:name="com.koushikdutta.superuser" />
+        <package
+            android:name="com.thirdparty.superuser" />
+        <intent>
+            <action
+                android:name="android.support.customtabs.action.CustomTabsService" />
+        </intent>
+        <intent>
+            <action
+                android:name="android.intent.action.INSERT" />
+            <data
+                android:mimeType="vnd.android.cursor.dir/event" />
+        </intent>
+        <intent>
+            <action
+                android:name="android.intent.action.VIEW" />
+            <data
+                android:scheme="sms" />
+        </intent>
+        <intent>
+            <action
+                android:name="android.intent.action.DIAL" />
+            <data
+                android:path="tel:" />
+        </intent>
+        <package
+            android:name="com.android.vending" />
+        <package
+            android:name="com.google.android.apps.maps" />
+    </queries>
+    <uses-feature
+        android:name="android.hardware.bluetooth_le"
+        android:required="true" />
+    <queries
+        package="com.lianhezhuli.hyfit">
+        <intent>
+            <action
+                android:name="android.media.action.IMAGE_CAPTURE" />
+        </intent>
+        <intent>
+            <action
+                android:name="android.media.action.ACTION_VIDEO_CAPTURE" />
+        </intent>
+    </queries>
+    <!-- Allows the app to show notifications -->
+    <uses-permission
+        android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Allows the app to view the configuration of the Bluetooth on the phone, and to make and accept connections with paired devices. -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH"
+        android:maxSdkVersion="30" />
+    <!-- Allows the app to configure the local Bluetooth phone, and to discover and pair with remote devices. -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_ADMIN"
+        android:maxSdkVersion="30" />
+    <!-- Allows the app to discover and pair nearby Bluetooth devices -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_SCAN"
+        android:usesPermissionFlags="neverForLocation" />
+    <!-- Allows the app to connect to paired Bluetooth devices -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_CONNECT" />
+    <!-- Allows the app to view information about network connections such as which networks exist and are connected. -->
+    <uses-permission
+        android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Allows the app to view information about Wi-Fi networking, such as whether Wi-Fi is enabled and name of connected Wi-Fi devices. -->
+    <uses-permission
+        android:name="android.permission.ACCESS_WIFI_STATE" />
+    <!-- Allows the app to create network sockets and use custom network protocols. The browser and other applications provide means to send data to the internet, so this permission is not required to send data to the internet. -->
+    <uses-permission
+        android:name="android.permission.INTERNET" />
+    <!-- Allows the app to access the phone features of the device. This permission allows the app to determine the phone number and device IDs, whether a call is active, and the remote number connected by a call. -->
+    <uses-permission
+        android:name="android.permission.READ_PHONE_STATE" />
+    <!-- Allows the app to write the contents of your shared storage. -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+    <!-- Allows the app to read the contents of your shared storage. -->
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <!-- This app can take pictures and record videos using the camera while the app is in use. -->
+    <uses-permission
+        android:name="android.permission.CAMERA" />
+    <!-- Allows the app to make use of foreground services. -->
+    <uses-permission
+        android:name="android.permission.FOREGROUND_SERVICE" />
+    <!-- This app can get your approximate location from location services while the app is in use. Location services for your device must be turned on for the app to get location. -->
+    <uses-permission
+        android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <!-- Allows the app to access extra location provider commands. This may allow the app to interfere with the operation of the GPS or other location sources. -->
+    <uses-permission
+        android:name="android.permission.ACCESS_LOCATION_EXTRA_COMMANDS" />
+    <!-- This app can get your precise location from location services while the app is in use. Location services for your device must be turned on for the app to get location. This may increase battery usage. -->
+    <uses-permission
+        android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <!-- Allows the app to make use of foreground services with the type "location" -->
+    <uses-permission
+        android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+    <!-- Allows the app to prevent the phone from going to sleep. -->
+    <uses-permission
+        android:name="android.permission.WAKE_LOCK" />
+    <!-- Allows the app to read data about your contacts stored on your phone. Apps will also have access to the accounts on your phone that have created contacts. This may include accounts created by apps you have installed. This permission allows apps to save your contact data, and malicious apps may share contact data without your knowledge. -->
+    <uses-permission
+        android:name="android.permission.READ_CONTACTS" />
+    <!-- Allows the app to modify the data about your contacts stored on your phone. This permission allows apps to delete contact data. -->
+    <uses-permission
+        android:name="android.permission.WRITE_CONTACTS" />
+    <!-- Allows the app to control the vibrator. -->
+    <uses-permission
+        android:name="android.permission.VIBRATE" />
+    <!-- This app can read your call history. -->
+    <uses-permission
+        android:name="android.permission.READ_CALL_LOG" />
+    <!-- This app can read all SMS (text) messages stored on your phone. -->
+    <uses-permission
+        android:name="android.permission.READ_SMS" />
+    <!-- Allows the app to receive and process SMS messages. This means the app could monitor or delete messages sent to your device without showing them to you. -->
+    <uses-permission
+        android:name="android.permission.RECEIVE_SMS" />
+    <!-- Allows the app to prevent the phone from going to sleep. -->
+    <uses-permission
+        android:name="android.permission.WAKE_LOCK" />
+    <!-- Allows the app to have itself started as soon as the system has finished booting. This can make it take longer to start the phone and allow the app to slow down the overall phone by always running. -->
+    <uses-permission
+        android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- Allows the app to modify global audio settings such as volume and which speaker is used for output. -->
+    <uses-permission
+        android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <!-- Allows a publisher app to access a valid advertising ID directly or indirectly. -->
+    <uses-permission
+        android:name="com.google.android.gms.permission.AD_ID" />
+    <!-- Allows the app to make use of foreground services with the type "connectedDevice" -->
+    <uses-permission
+        android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+    <!-- Allows the app to connect to and disconnect from Wi-Fi access points and to make changes to device configuration for Wi-Fi networks. -->
+    <uses-permission
+        android:name="android.permission.CHANGE_WIFI_STATE" />
+    <!-- This app can recognize your physical activity. -->
+    <uses-permission
+        android:name="android.permission.ACTIVITY_RECOGNITION" />
+    <!-- Allows an application to access AdId API. -->
+    <uses-permission
+        android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+    <!-- Allows an application to access AdServices Attribution APIs. -->
+    <uses-permission
+        android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+    <!-- Allows an application to access AdServices Topics API. -->
+    <uses-permission
+        android:name="android.permission.ACCESS_ADSERVICES_TOPICS" />
+    <uses-feature
+        android:glEsVersion="0x20000"
+        android:required="true" />
+    <!-- Can check if you have a license for this app from Google Play. -->
+    <uses-permission
+        android:name="com.android.vending.CHECK_LICENSE" />
+    <!-- Allows the app to retrieve its install referrer information. -->
+    <uses-permission
+        android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+    <uses-permission
+        android:name="com.amazon.privacypass.ATTEST" />
+    <permission
+        android:name="com.lianhezhuli.hyfit.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:protectionLevel="signature" />
+    <uses-permission
+        android:name="com.lianhezhuli.hyfit.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+    <!-- Allows the app to advertise to nearby Bluetooth devices -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_ADVERTISE" />
+    <uses-permission
+        android:name="android.permission.FLASHLIGHT" />
+    <uses-permission
+        android:name="android.permission.HARDWARE_TEST" />
+    <uses-feature
+        android:name="android.hardware.camera" />
+    <uses-feature
+        android:name="android.hardware.camera.autofocus"
+        android:required="false" />
+    <application
+        android:theme="@style/EdgeToEdgeTheme"
+        android:label="@string/app_name"
+        android:icon="@mipmap/ico_logo"
+        android:name="com.lianhezhuli.hyfit.MyApp"
+        android:allowBackup="true"
+        android:hardwareAccelerated="true"
+        android:supportsRtl="true"
+        android:extractNativeLibs="false"
+        android:resizeableActivity="false"
+        android:networkSecurityConfig="@xml/network_config"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:requestLegacyExternalStorage="true">
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-4962406518864959~8357614667" />
+        <meta-data
+            android:name="com.google.android.gms.ads.INTEGRATION_MANAGER"
+            android:value="webview" />
+        <meta-data
+            android:name="com.google.android.gms.ads.flag.NATIVE_AD_DEBUGGER_ENABLED"
+            android:value="false" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.dial.activity.MyDialActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.dial.activity.NewDialActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:theme="@style/SplashTheme"
+            android:name="com.lianhezhuli.hyfit.SplashActivity"
+            android:exported="true"
+            android:screenOrientation="unspecified">
+            <intent-filter>
+                <action
+                    android:name="android.intent.action.MAIN" />
+                <category
+                    android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.lianhezhuli.hyfit.feedback.FeedBackDetailActivity"
+            android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.feedback.FeedBackHistoryActivity"
+            android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.feedback.FeedBackReplyActivity"
+            android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.feedback.FeedBackSubmitActivity"
+            android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.feedback.FBSubmitSuccessActivity"
+            android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.WelcomeActivity"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.base.activity.WebViewActivity"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.login.activity.RegisterActivity"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.login.activity.ForgetPwdActivity"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.login.activity.ChangePwdActivity"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.activity.MainActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize"
+            android:hardwareAccelerated="true" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.setting.activity.SettingActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.userinfo.activity.UserInfoActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.device.MessageRemindSetingActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.device.SedentaryRemindSettingActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.device.HeartRateTestActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.device.AlarmClockRemindActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.device.AlarmclocktimeSetingActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.device.BasicRepetitionPeriodActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.camera.OldTakePhotoActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.login.activity.LoginActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.device.PowerLowerActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.fragment.newHistory.HistoryOfStepActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.fragment.newHistory.HistoryOfSleepActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.fragment.newHistory.HistoryOfHrActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.fragment.newHistory.HistoryOfBpActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.activity.HrMeasureActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.activity.BpMeasureActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.device.DeviceSettingActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.device.DrinkWaterSettingActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.device.BleScanActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize"
+            android:hardwareAccelerated="true" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.setting.activity.PrivacyPolicyActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.contact.ContactActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.contact.SelectContactActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.sport.SportRecordActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.sport.ModeRecordActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.sport.SportStatisticsActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.activity.EditCardActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.activity.TempMeasureActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.fragment.newHistory.HistoryOfTempActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.sport.SportSettingActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.device.TemperatureTestActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.activity.GlobalDialogActivity"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.dial.activity.WatchFaceActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.dial.activity.WatchFaceEditActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.dial.activity.WatchFaceTimeEditActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.activity.BoMeasureActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.dial.activity.DialDetailActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.dial.activity.OnlineDialActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.dial.activity.OwnerDialDetailActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.userinfo.activity.AccountActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.userinfo.activity.LoginSafeActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.dial.activity.OnlinePaperActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.setting.activity.FeedbackActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.login.activity.AccountInfoActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.userinfo.activity.AccountBindActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.device.CallReminderActivity"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.dial.activity.MyDialHorizontalActivity"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.dial.activity.HorizontalDialDetailActivity"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.device.SportModeActivity"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.setting.activity.PermissionActivity"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.setting.activity.PermissionDetailActivity"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.setting.activity.CancelAccountActivity"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.dial.activity.MoreDialActivity" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.dial.activity.MyDialPreviewActivity" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.points.activity.PointsDetailActivity"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.points.activity.PointsMissionActivity"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.points.activity.StrategyActivity"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.points.activity.MyPointsActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.userinfo.activity.ThirdPartyBindActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.activity.SetUnitActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.fragment.newHistory.DeviceSportRecordActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.fragment.newHistory.SportDetailsActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.camera.activity.BaseCameraGalleryActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.camera.activity.BaseCameraTakePhotoActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.device.DeviceOtaActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.login.activity.NewLoginActivity" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.login.activity.RegisterCodeActivity" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.activity.CalenderChoiceActivity" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.fragment.newHistory.GluRecordActivity" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.fragment.newHistory.GluInputActivity" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.fragment.newHistory.HistoryGluActivity" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.device.ScanCodeActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.qrcode.activity.DeviceQrCodeActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.qrcode.activity.CodeGenerateActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.activity.GameActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.camera.activity.PhotoPreviewActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.home.SplashAdActivity" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.userinfo.privacy.PrivacyManagerActivity" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.userinfo.privacy.PrivacyExportDataActivity" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.function.userinfo.privacy.PrivacyDeleteDataActivity" />
+        <activity
+            android:name="com.lianhezhuli.hyfit.base.activity.AppInstructionsActivity" />
+        <receiver
+            android:name="com.lianhezhuli.hyfit.receiver.NotificationDeleteReceiver"
+            android:enabled="true"
+            android:exported="false" />
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:exported="false"
+            android:authorities="com.lianhezhuli.hyfit.fileprovider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        <service
+            android:name="com.lianhezhuli.hyfit.service.UpdateService"
+            android:enabled="true"
+            android:exported="false" />
+        <service
+            android:name="com.lianhezhuli.hyfit.aider.NPNotificationService"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
+            android:enabled="true"
+            android:exported="true"
+            android:foregroundServiceType="connectedDevice">
+            <intent-filter>
+                <action
+                    android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.lianhezhuli.hyfit.service.MessageService"
+            android:enabled="true"
+            android:exported="true" />
+        <service
+            android:name="com.lianhezhuli.hyfit.service.ProtectService"
+            android:enabled="true"
+            android:exported="true"
+            android:process=":RemoteProcess" />
+        <receiver
+            android:name="com.lianhezhuli.hyfit.receiver.BootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action
+                    android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+        <activity
+            android:name="com.lhzl.sportmodule.SportActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.lhzl.sportmodule.HistoryActivity"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:name="com.lhzl.sportmodule.SportSummaryActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize" />
+        <service
+            android:name="com.lhzl.sportmodule.service.SportDataService"
+            android:enabled="true"
+            android:exported="true"
+            android:foregroundServiceType="location" />
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyBckbG6Lmnc88g3MsGub4Nu7udMHdfwM5U" />
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+        <activity
+            android:theme="@style/Theme.ComFiveCorp.AdActivity"
+            android:name="com.five_corp.ad.AdActivity"
+            android:exported="false"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+            android:hardwareAccelerated="true" />
+        <activity
+            android:theme="@style/Theme.ComFiveCorp.Translucent"
+            android:name="com.five_corp.ad.AdReportDialogActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+            android:hardwareAccelerated="true" />
+        <provider
+            android:name="com.luck.picture.lib.basic.PictureFileProvider"
+            android:exported="false"
+            android:authorities="com.lianhezhuli.hyfit.luckProvider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/ps_file_paths" />
+        </provider>
+        <service
+            android:name="com.luck.picture.lib.service.ForegroundService"
+            android:enabled="true"
+            android:foregroundServiceType="location" />
+        <activity
+            android:theme="@style/Base.Theme.NoActionBar"
+            android:name="com.luck.picture.lib.basic.PictureSelectorSupporterActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity
+            android:theme="@style/Picture.Theme.Translucent"
+            android:name="com.luck.picture.lib.basic.PictureSelectorTransparentActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+            android:name="com.yalantis.ucrop.UCropActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+            android:name="com.yalantis.ucrop.UCropMultipleActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="keyboardHidden|orientation|screenSize" />
+        <meta-data
+            android:name="com.bytedance.sdk.pangle.version"
+            android:value="8.3.0.4" />
+        <activity
+            android:name="com.bytedance.sdk.openadsdk.activity.single.TTCeilingLandingPageActivity"
+            android:multiprocess="true"
+            android:launchMode="standard"
+            android:configChanges="keyboardHidden|orientation|screenSize">
+            <property
+                android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+                android:value="true" />
+        </activity>
+        <activity
+            android:theme="@style/tt_landing_page"
+            android:name="com.bytedance.sdk.openadsdk.activity.single.IABLandingPageActivity"
+            android:multiprocess="true"
+            android:launchMode="standard"
+            android:configChanges="keyboardHidden|orientation|screenSize">
+            <property
+                android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+                android:value="true" />
+        </activity>
+        <activity
+            android:theme="@style/tt_landing_page"
+            android:name="com.bytedance.sdk.openadsdk.activity.single.TTLandingPageActivity"
+            android:multiprocess="true"
+            android:launchMode="standard"
+            android:configChanges="keyboardHidden|orientation|screenSize">
+            <property
+                android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+                android:value="true" />
+        </activity>
+        <activity
+            android:theme="@style/tt_landing_page"
+            android:name="com.bytedance.sdk.openadsdk.activity.single.TTPlayableLandingPageActivity"
+            android:multiprocess="true"
+            android:launchMode="standard"
+            android:configChanges="keyboardHidden|orientation|screenSize">
+            <property
+                android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+                android:value="true" />
+        </activity>
+        <activity
+            android:theme="@style/tt_landing_page"
+            android:name="com.bytedance.sdk.openadsdk.activity.single.TTVideoLandingPageLink2Activity"
+            android:multiprocess="true"
+            android:launchMode="standard"
+            android:configChanges="keyboardHidden|orientation|screenSize">
+            <property
+                android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+                android:value="true" />
+        </activity>
+        <activity
+            android:theme="@style/tt_landing_page"
+            android:name="com.bytedance.sdk.openadsdk.activity.single.TTHistoryLandingPageActivity"
+            android:multiprocess="true"
+            android:launchMode="standard"
+            android:configChanges="keyboardHidden|orientation|screenSize">
+            <property
+                android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+                android:value="true" />
+        </activity>
+        <activity
+            android:theme="@style/tt_landing_page"
+            android:name="com.bytedance.sdk.openadsdk.activity.single.TTHistoryActivity"
+            android:multiprocess="true"
+            android:launchMode="standard"
+            android:configChanges="keyboardHidden|orientation|screenSize">
+            <property
+                android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+                android:value="true" />
+        </activity>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.bytedance.sdk.openadsdk.activity.single.TTDelegateActivity"
+            android:multiprocess="true"
+            android:launchMode="standard">
+            <property
+                android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+                android:value="true" />
+        </activity>
+        <activity
+            android:theme="@style/tt_privacy_landing_page"
+            android:name="com.bytedance.sdk.openadsdk.activity.single.TTWebsiteActivity"
+            android:multiprocess="true"
+            android:launchMode="standard">
+            <property
+                android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+                android:value="true" />
+        </activity>
+        <activity
+            android:theme="@style/tt_app_open_ad_no_animation"
+            android:name="com.bytedance.sdk.openadsdk.activity.single.TTAppOpenAdActivity"
+            android:multiprocess="true"
+            android:launchMode="standard"
+            android:configChanges="keyboardHidden|orientation|screenSize">
+            <property
+                android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+                android:value="true" />
+        </activity>
+        <activity
+            android:theme="@style/tt_app_open_ad_no_animation_trans"
+            android:name="com.bytedance.sdk.openadsdk.activity.single.TTAppOpenAdTransActivity"
+            android:multiprocess="true"
+            android:launchMode="standard"
+            android:configChanges="keyboardHidden|orientation|screenSize">
+            <property
+                android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+                android:value="true" />
+        </activity>
+        <activity
+            android:theme="@style/tt_full_screen_new"
+            android:name="com.bytedance.sdk.openadsdk.activity.single.TTRewardVideoActivity"
+            android:multiprocess="true"
+            android:launchMode="standard"
+            android:configChanges="keyboardHidden|orientation|screenSize">
+            <property
+                android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+                android:value="true" />
+        </activity>
+        <activity
+            android:theme="@style/tt_full_screen_new"
+            android:name="com.bytedance.sdk.openadsdk.activity.TTRewardWebActivity"
+            android:launchMode="standard"
+            android:configChanges="keyboardHidden|orientation|screenSize">
+            <property
+                android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+                android:value="true" />
+        </activity>
+        <activity
+            android:theme="@style/tt_full_screen_new"
+            android:name="com.bytedance.sdk.openadsdk.activity.TTFullWebActivity"
+            android:launchMode="standard"
+            android:configChanges="keyboardHidden|orientation|screenSize">
+            <property
+                android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+                android:value="true" />
+        </activity>
+        <activity
+            android:theme="@style/tt_full_screen_new"
+            android:name="com.bytedance.sdk.openadsdk.activity.single.TTRewardExpressVideoActivity"
+            android:multiprocess="true"
+            android:launchMode="standard"
+            android:configChanges="keyboardHidden|orientation|screenSize">
+            <property
+                android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+                android:value="true" />
+        </activity>
+        <activity
+            android:theme="@style/tt_full_screen_new"
+            android:name="com.bytedance.sdk.openadsdk.activity.single.TTFullScreenVideoActivity"
+            android:multiprocess="true"
+            android:launchMode="standard"
+            android:configChanges="keyboardHidden|orientation|screenSize">
+            <property
+                android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+                android:value="true" />
+        </activity>
+        <activity
+            android:theme="@style/tt_full_screen_new"
+            android:name="com.bytedance.sdk.openadsdk.activity.single.TTFullScreenExpressVideoActivity"
+            android:multiprocess="true"
+            android:launchMode="standard"
+            android:configChanges="keyboardHidden|orientation|screenSize">
+            <property
+                android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+                android:value="true" />
+        </activity>
+        <activity
+            android:theme="@style/tt_full_screen_new"
+            android:name="com.bytedance.sdk.openadsdk.activity.single.TTAdActivity"
+            android:multiprocess="true"
+            android:launchMode="standard"
+            android:configChanges="keyboardHidden|orientation|screenSize">
+            <property
+                android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+                android:value="true" />
+        </activity>
+        <activity
+            android:theme="@android:style/Theme.NoTitleBar"
+            android:name="com.inmobi.ads.rendering.InMobiAdActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+            android:hardwareAccelerated="true" />
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.inmobi.ads.rendering.InMobiInAppBrowserActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+            android:hardwareAccelerated="true" />
+        <activity
+            android:theme="@style/Base.Theme.NoActionBar"
+            android:name="com.luck.lib.camerax.PictureCameraActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity
+            android:theme="@style/com_facebook_activity_theme"
+            android:name="com.facebook.FacebookActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" />
+        <activity
+            android:name="com.facebook.CustomTabMainActivity" />
+        <activity
+            android:name="com.facebook.CustomTabActivity"
+            android:exported="true">
+            <intent-filter>
+                <action
+                    android:name="android.intent.action.VIEW" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+                <category
+                    android:name="android.intent.category.BROWSABLE" />
+                <data
+                    android:scheme="fbconnect"
+                    android:host="cct.com.lianhezhuli.hyfit" />
+            </intent-filter>
+        </activity>
+        <service
+            android:name="androidx.camera.core.impl.MetadataHolderService"
+            android:enabled="false"
+            android:exported="false">
+            <meta-data
+                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+        </service>
+        <activity
+            android:theme="@android:style/Theme.NoTitleBar"
+            android:name="com.ironsource.sdk.controller.ControllerActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize"
+            android:hardwareAccelerated="true" />
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.ironsource.sdk.controller.InterstitialActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize"
+            android:hardwareAccelerated="true" />
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.ironsource.sdk.controller.OpenUrlActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize"
+            android:hardwareAccelerated="true" />
+        <activity
+            android:theme="@android:style/Theme.Translucent"
+            android:name="com.google.android.gms.ads.AdActivity"
+            android:exported="false"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+            android:enableOnBackInvokedCallback="false" />
+        <provider
+            android:name="com.google.android.gms.ads.MobileAdsInitProvider"
+            android:exported="false"
+            android:authorities="com.lianhezhuli.hyfit.mobileadsinitprovider"
+            android:initOrder="100" />
+        <service
+            android:name="com.google.android.gms.ads.AdService"
+            android:enabled="true"
+            android:exported="false" />
+        <activity
+            android:name="com.google.android.gms.ads.OutOfContextTestingActivity"
+            android:exported="false"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.google.android.gms.ads.NotificationHandlerActivity"
+            android:exported="false"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask" />
+        <meta-data
+            android:name="com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING"
+            android:value="true" />
+        <meta-data
+            android:name="com.google.android.gms.ads.flag.OPTIMIZE_INITIALIZATION"
+            android:value="true" />
+        <activity
+            android:theme="@style/Theme.HsdpServiceTransparent"
+            android:name="com.google.android.play.core.hsdp.service.HsdpShimActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" />
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+            android:exported="false"
+            android:excludeFromRecents="true" />
+        <service
+            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+            android:exported="true"
+            android:visibleToInstantApps="true" />
+        <uses-library
+            android:name="org.apache.http.legacy"
+            android:required="false" />
+        <service
+            android:name="com.google.firebase.components.ComponentDiscoveryService"
+            android:exported="false"
+            android:directBootAware="true">
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+        </service>
+        <provider
+            android:name="com.applovin.sdk.AppLovinInitProvider"
+            android:exported="false"
+            android:authorities="com.lianhezhuli.hyfit.applovininitprovider"
+            android:initOrder="101" />
+        <activity
+            android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+            android:name="com.applovin.adview.AppLovinFullscreenActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:screenOrientation="behind"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+            android:hardwareAccelerated="true" />
+        <activity
+            android:theme="@android:style/Theme.NoTitleBar"
+            android:name="com.applovin.adview.AppLovinFullscreenImmersiveActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+            android:hardwareAccelerated="true" />
+        <activity
+            android:name="com.applovin.sdk.AppLovinWebViewActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+        <activity
+            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+            android:name="com.applovin.mediation.MaxDebuggerActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+        <activity
+            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+            android:name="com.applovin.mediation.MaxDebuggerDetailActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+        <activity
+            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+            android:name="com.applovin.mediation.MaxDebuggerMultiAdActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+        <activity
+            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+            android:name="com.applovin.mediation.MaxDebuggerAdUnitsListActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+        <activity
+            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+            android:name="com.applovin.mediation.MaxDebuggerAdUnitWaterfallsListActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+        <activity
+            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+            android:name="com.applovin.mediation.MaxDebuggerAdUnitDetailActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+        <activity
+            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+            android:name="com.applovin.mediation.MaxDebuggerCmpNetworksListActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+        <activity
+            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+            android:name="com.applovin.mediation.MaxDebuggerTcfConsentStatusesListActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+        <activity
+            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+            android:name="com.applovin.mediation.MaxDebuggerTcfInfoListActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+        <activity
+            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+            android:name="com.applovin.mediation.MaxDebuggerTcfStringActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+        <activity
+            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+            android:name="com.applovin.mediation.MaxDebuggerTestLiveNetworkActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+        <activity
+            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+            android:name="com.applovin.mediation.MaxDebuggerTestModeNetworkActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+        <activity
+            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+            android:name="com.applovin.mediation.MaxDebuggerUnifiedFlowActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+        <activity
+            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+            android:name="com.applovin.mediation.MaxDebuggerWaterfallSegmentsActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+        <activity
+            android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"
+            android:name="com.applovin.mediation.MaxDebuggerAxonEventsListActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+        <activity
+            android:theme="@style/com.applovin.creative.CreativeDebuggerActivity.Theme"
+            android:name="com.applovin.creative.MaxCreativeDebuggerActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+        <activity
+            android:theme="@style/com.applovin.creative.CreativeDebuggerActivity.Theme"
+            android:name="com.applovin.creative.MaxCreativeDebuggerDisplayedAdActivity"
+            android:configChanges="fontScale|keyboard|keyboardHidden|locale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode" />
+        <service
+            android:name="com.applovin.impl.adview.activity.FullscreenAdService"
+            android:exported="false"
+            android:stopWithTask="false" />
+        <service
+            android:name="com.applovin.impl.adview.activity.AppRestartDuringAdDetectionService"
+            android:exported="false" />
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+            android:exported="false" />
+        <provider
+            android:name="com.google.firebase.provider.FirebaseInitProvider"
+            android:exported="false"
+            android:authorities="com.lianhezhuli.hyfit.firebaseinitprovider"
+            android:initOrder="100"
+            android:directBootAware="true" />
+        <receiver
+            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+            android:enabled="true"
+            android:exported="false" />
+        <service
+            android:name="com.google.android.gms.measurement.AppMeasurementService"
+            android:enabled="true"
+            android:exported="false" />
+        <service
+            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:enabled="true"
+            android:exported="false" />
+        <provider
+            android:name="com.facebook.internal.FacebookInitProvider"
+            android:exported="false"
+            android:authorities="com.lianhezhuli.hyfit.FacebookInitProvider" />
+        <receiver
+            android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action
+                    android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED" />
+            </intent-filter>
+        </receiver>
+        <uses-library
+            android:name="android.ext.adservices"
+            android:required="false" />
+        <activity
+            android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+            android:name="com.vungle.ads.internal.ui.VungleActivity"
+            android:launchMode="singleTop"
+            android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+            android:hardwareAccelerated="true" />
+        <provider
+            android:name="com.vungle.ads.VungleProvider"
+            android:exported="false"
+            android:authorities="com.lianhezhuli.hyfit.vungle-provider"
+            android:initOrder="102" />
+        <uses-library
+            android:name="com.amazon.privacypass"
+            android:required="false" />
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:exported="false"
+            android:authorities="com.lianhezhuli.hyfit.androidx-startup">
+            <meta-data
+                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="androidx.work.WorkManagerInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                android:value="androidx.startup" />
+        </provider>
+        <service
+            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+            android:enabled="@bool/enable_system_alarm_service_default"
+            android:exported="false"
+            android:directBootAware="false" />
+        <service
+            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:enabled="@bool/enable_system_job_service_default"
+            android:exported="true"
+            android:directBootAware="false" />
+        <service
+            android:name="androidx.work.impl.foreground.SystemForegroundService"
+            android:enabled="@bool/enable_system_foreground_service_default"
+            android:exported="false"
+            android:directBootAware="false" />
+        <receiver
+            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+            android:enabled="true"
+            android:exported="false"
+            android:directBootAware="false" />
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action
+                    android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+                <action
+                    android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action
+                    android:name="android.intent.action.BATTERY_OKAY" />
+                <action
+                    android:name="android.intent.action.BATTERY_LOW" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action
+                    android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+                <action
+                    android:name="android.intent.action.DEVICE_STORAGE_OK" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action
+                    android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action
+                    android:name="android.intent.action.BOOT_COMPLETED" />
+                <action
+                    android:name="android.intent.action.TIME_SET" />
+                <action
+                    android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+            android:enabled="@bool/enable_system_alarm_service_default"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action
+                    android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+            android:permission="android.permission.DUMP"
+            android:enabled="true"
+            android:exported="true"
+            android:directBootAware="false">
+            <intent-filter>
+                <action
+                    android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+            </intent-filter>
+        </receiver>
+        <uses-library
+            android:name="androidx.window.extensions"
+            android:required="false" />
+        <uses-library
+            android:name="androidx.window.sidecar"
+            android:required="false" />
+        <receiver
+            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+            android:permission="android.permission.DUMP"
+            android:enabled="true"
+            android:exported="true"
+            android:directBootAware="false">
+            <intent-filter>
+                <action
+                    android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+            </intent-filter>
+            <intent-filter>
+                <action
+                    android:name="androidx.profileinstaller.action.SKIP_FILE" />
+            </intent-filter>
+            <intent-filter>
+                <action
+                    android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+            </intent-filter>
+            <intent-filter>
+                <action
+                    android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+            </intent-filter>
+        </receiver>
+        <provider
+            android:name="com.squareup.picasso.PicassoProvider"
+            android:exported="false"
+            android:authorities="com.lianhezhuli.hyfit.com.squareup.picasso" />
+        <service
+            android:name="androidx.room.MultiInstanceInvalidationService"
+            android:exported="false"
+            android:directBootAware="true" />
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.unity3d.ironsourceads.internal.services.InlineStoreActivity"
+            android:configChanges="orientation|screenSize"
+            android:hardwareAccelerated="true" />
+        <activity
+            android:theme="@android:style/Theme.NoTitleBar"
+            android:name="com.ironsource.mediationsdk.testSuite.TestSuiteActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize"
+            android:hardwareAccelerated="true">
+            <meta-data
+                android:name="android.webkit.WebView.EnableSafeBrowsing"
+                android:value="true" />
+        </activity>
+        <provider
+            android:name="com.ironsource.lifecycle.IronsourceLifecycleProvider"
+            android:exported="false"
+            android:authorities="com.lianhezhuli.hyfit.IronsourceLifecycleProvider" />
+        <provider
+            android:name="com.ironsource.lifecycle.LevelPlayActivityLifecycleProvider"
+            android:exported="false"
+            android:authorities="com.lianhezhuli.hyfit.LevelPlayActivityLifecycleProvider" />
+    </application>
+</manifest>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.lianhezhuli.hyfit.view.NonSwipeableViewPager
+        android:id="@id/main_container_vp"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_above="@id/main_bottom_navigator_rg" />
+    <RadioGroup
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@id/main_bottom_navigator_rg"
+        android:tag="skin:background:color_main_bottom_navigator_bg"
+        android:background="?theme_main_bottom_navigator_bg"
+        android:layout_width="fill_parent"
+        android:layout_height="60.0dip"
+        android:layout_alignParentBottom="true">
+        <RadioButton
+            android:textColor="?theme_main_bottom_navigator_text_color"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:id="@id/main_tab_health_rbtn"
+            android:tag="skin:drawableTop:selector_main_navigator_health|skin:textColor:selector_main_navigator_text_color"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:button="@null"
+            android:text="@string/home_tab_health"
+            android:drawableTop="?theme_main_bottom_navigator_health"
+            android:layout_weight="1.0" />
+        <RadioButton
+            android:textColor="?theme_main_bottom_navigator_text_color"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:id="@id/main_tab_data_rbtn"
+            android:tag="skin:drawableTop:selector_main_navigator_data|skin:textColor:selector_main_navigator_text_color"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:button="@null"
+            android:text="@string/home_tab_data_text"
+            android:drawableTop="?theme_main_bottom_navigator_data"
+            android:layout_weight="1.0" />
+        <pl.droidsonroids.gif.GifImageView
+            android:layout_gravity="center_vertical"
+            android:id="@id/main_tab_game_iv"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/home_tab_game"
+            android:layout_weight="1.0" />
+        <RadioButton
+            android:textColor="?theme_main_bottom_navigator_text_color"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:id="@id/main_tab_sport_rbtn"
+            android:tag="skin:drawableTop:selector_main_navigator_sport|skin:textColor:selector_main_navigator_text_color"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:button="@null"
+            android:text="@string/home_tab_two_text"
+            android:drawableTop="?theme_main_bottom_navigator_sport"
+            android:layout_weight="1.0" />
+        <RadioButton
+            android:textColor="?theme_main_bottom_navigator_text_color"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:id="@id/main_tab_my_rbtn"
+            android:tag="skin:drawableTop:selector_main_navigator_my|skin:textColor:selector_main_navigator_text_color"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:button="@null"
+            android:text="@string/home_tab_four_text"
+            android:drawableTop="?theme_main_bottom_navigator_my"
+            android:layout_weight="1.0" />
+    </RadioGroup>
+    <View
+        android:tag="skin:background:color_main_bottom_navigator_divider"
+        android:background="?theme_main_bottom_navigator_divider"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0dip"
+        android:layout_above="@id/main_bottom_navigator_rg" />
+</RelativeLayout>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        layout="@layout/layout_title" />
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <RelativeLayout
+                android:id="@id/rl_sedentary_switch"
+                android:background="?theme_bg_tab"
+                style="@style/item_rl_twenty_top_style">
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_drink_water_switch"
+                    android:layout_centerVertical="true"
+                    style="@style/item_tv_left_no_iv_style" />
+                <CheckBox
+                    android:id="@id/cb_sedentary_switch"
+                    style="@style/item_cb_right_style" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_sedentary_time"
+                android:background="?theme_bg_tab"
+                style="@style/item_rl_twenty_top_style">
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_drink_water_time"
+                    style="@style/item_tv_left_no_iv_style" />
+                <TextView
+                    android:textColor="?theme_secondary_text_color"
+                    android:id="@id/item_tv_sedentary_time"
+                    android:text="0分钟"
+                    style="@style/item_tv_right_no_iv_style" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_sedentary_start_time"
+                android:background="?theme_bg_tab"
+                style="@style/item_rl_twenty_top_style">
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_sedentary_start_time"
+                    style="@style/item_tv_left_no_iv_style" />
+                <TextView
+                    android:textColor="?theme_secondary_text_color"
+                    android:id="@id/item_tv_sedentary_start_time"
+                    android:text="12:00"
+                    style="@style/item_tv_right_no_iv_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/rl_sedentary_end_time"
+                android:background="?theme_bg_tab"
+                style="@style/item_rl_style">
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:text="@string/tv_sedentary_end_time"
+                    style="@style/item_tv_left_no_iv_style" />
+                <TextView
+                    android:textColor="?theme_secondary_text_color"
+                    android:id="@id/item_tv_sedentary_end_time"
+                    android:text="12:00"
+                    style="@style/item_tv_right_no_iv_style" />
+            </RelativeLayout>
+            <View
+                android:background="?theme_main_bottom_navigator_divider"
+                style="@style/ll_cut_style" />
+            <RelativeLayout
+                android:id="@id/rl_sedentary_repeat_time"
+                android:background="?theme_bg_tab"
+                style="@style/item_rl_style">
+                <com.ys.module.view.MarqueeTextView
+                    android:textColor="?theme_title_text_color"
+                    android:maxWidth="200.0dip"
+                    android:text="@string/tv_repeat_cyc"
+                    android:lines="1"
+                    style="@style/item_tv_left_no_iv_style" />
+                <com.ys.module.view.MarqueeTextView
+                    android:textColor="?theme_secondary_text_color"
+                    android:id="@id/tv_report_value"
+                    android:layout_width="wrap_content"
+                    android:maxWidth="150.0dip"
+                    android:text=""
+                    android:lines="1"
+                    style="@style/item_tv_right_no_iv_style" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/rl_no_disturbing_switch"
+                android:background="?theme_bg_tab"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/DIMEN_120PX"
+                android:layout_marginTop="@dimen/DIMEN_20PX">
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true">
+                    <com.ys.module.view.MarqueeTextView
+                        android:textColor="?theme_title_text_color"
+                        android:maxWidth="@dimen/DIMEN_350PX"
+                        android:text="@string/set_no_disturbing"
+                        style="@style/item_tv_left_no_iv_style" />
+                    <com.ys.module.view.MarqueeTextView
+                        android:textSize="@dimen/text_size24"
+                        android:textColor="?theme_secondary_text_color"
+                        android:maxWidth="@dimen/DIMEN_350PX"
+                        android:text="@string/set_no_disturbing_hint"
+                        style="@style/item_tv_left_no_iv_style" />
+                </LinearLayout>
+                <CheckBox
+                    android:id="@id/cb_no_disturbing"
+                    style="@style/item_cb_right_style" />
+            </RelativeLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

@@ -1,0 +1,102 @@
+.class Lcom/tencent/cos/xml/model/ci/QRCodeUploadResult$QrPicObject$$XmlAdapter$2;
+.super Ljava/lang/Object;
+.source "QRCodeUploadResult$QrPicObject$$XmlAdapter.java"
+
+# interfaces
+.implements Lcom/tencent/qcloud/qcloudxml/core/ChildElementBinder;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tencent/cos/xml/model/ci/QRCodeUploadResult$QrPicObject$$XmlAdapter;-><init>()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lcom/tencent/qcloud/qcloudxml/core/ChildElementBinder<",
+        "Lcom/tencent/cos/xml/model/ci/QRCodeUploadResult$QrPicObject;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/tencent/cos/xml/model/ci/QRCodeUploadResult$QrPicObject$$XmlAdapter;
+
+
+# direct methods
+.method constructor <init>(Lcom/tencent/cos/xml/model/ci/QRCodeUploadResult$QrPicObject$$XmlAdapter;)V
+    .locals 0
+
+    .line 24
+    iput-object p1, p0, Lcom/tencent/cos/xml/model/ci/QRCodeUploadResult$QrPicObject$$XmlAdapter$2;->this$0:Lcom/tencent/cos/xml/model/ci/QRCodeUploadResult$QrPicObject$$XmlAdapter;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public fromXml(Lorg/xmlpull/v1/XmlPullParser;Lcom/tencent/cos/xml/model/ci/QRCodeUploadResult$QrPicObject;Ljava/lang/String;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;,
+            Lorg/xmlpull/v1/XmlPullParserException;
+        }
+    .end annotation
+
+    .line 28
+    iget-object p3, p2, Lcom/tencent/cos/xml/model/ci/QRCodeUploadResult$QrPicObject;->qrCodeInfo:Ljava/util/List;
+
+    if-nez p3, :cond_0
+
+    .line 29
+    new-instance p3, Ljava/util/ArrayList;
+
+    invoke-direct {p3}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object p3, p2, Lcom/tencent/cos/xml/model/ci/QRCodeUploadResult$QrPicObject;->qrCodeInfo:Ljava/util/List;
+
+    .line 31
+    :cond_0
+    iget-object p2, p2, Lcom/tencent/cos/xml/model/ci/QRCodeUploadResult$QrPicObject;->qrCodeInfo:Ljava/util/List;
+
+    const-class p3, Lcom/tencent/cos/xml/model/tag/pic/QRCodeInfo;
+
+    const-string v0, "QRcodeInfo"
+
+    invoke-static {p1, p3, v0}, Lcom/tencent/qcloud/qcloudxml/core/QCloudXml;->fromXml(Lorg/xmlpull/v1/XmlPullParser;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/tencent/cos/xml/model/tag/pic/QRCodeInfo;
+
+    invoke-interface {p2, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    return-void
+.end method
+
+.method public bridge synthetic fromXml(Lorg/xmlpull/v1/XmlPullParser;Ljava/lang/Object;Ljava/lang/String;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;,
+            Lorg/xmlpull/v1/XmlPullParserException;
+        }
+    .end annotation
+
+    .line 24
+    check-cast p2, Lcom/tencent/cos/xml/model/ci/QRCodeUploadResult$QrPicObject;
+
+    invoke-virtual {p0, p1, p2, p3}, Lcom/tencent/cos/xml/model/ci/QRCodeUploadResult$QrPicObject$$XmlAdapter$2;->fromXml(Lorg/xmlpull/v1/XmlPullParser;Lcom/tencent/cos/xml/model/ci/QRCodeUploadResult$QrPicObject;Ljava/lang/String;)V
+
+    return-void
+.end method

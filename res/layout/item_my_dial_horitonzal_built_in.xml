@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:paddingTop="5.0dip"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qmuiteam.qmui.widget.QMUIRadiusImageView2
+        android:id="@id/my_dial_horizontal_dial_img"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10.0dip"
+        android:src="@mipmap/default_dial_loading_7"
+        android:adjustViewBounds="true"
+        android:layout_marginStart="10.0dip"
+        app:qmui_corner_radius="5.0dip" />
+    <TextView
+        android:textColor="@android:color/white"
+        android:gravity="center"
+        android:id="@id/my_dial_horizontal_no_tv"
+        android:background="@drawable/shape_dial_horizontal_no_bg_normal"
+        android:layout_width="20.0dip"
+        android:layout_height="20.0dip"
+        android:text="1" />
+</RelativeLayout>

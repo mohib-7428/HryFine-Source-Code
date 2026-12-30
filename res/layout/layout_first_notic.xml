@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    android:padding="@dimen/DIMEN_30PX"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <TextView
+            android:textSize="@dimen/text_size40"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/first_in_note_title" />
+        <TextView
+            android:textSize="@dimen/text_size34"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/DIMEN_17PX"
+            android:text="@string/first_in_note_1" />
+        <TextView
+            android:textSize="@dimen/text_size34"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/DIMEN_34PX"
+            android:text="@string/first_in_note2" />
+        <TextView
+            android:textSize="@dimen/text_size34"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/first_in_note3" />
+        <TextView
+            android:textSize="@dimen/text_size38"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/DIMEN_34PX"
+            android:text="@string/first_in_note4" />
+        <TextView
+            android:textSize="@dimen/text_size34"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/DIMEN_17PX"
+            android:text="@string/first_in_note5" />
+    </LinearLayout>
+</ScrollView>

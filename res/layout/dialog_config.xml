@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:id="@id/lLayout_bg"
+    android:background="@drawable/config_content_bg"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:textSize="@dimen/text_size28"
+        android:textColor="@color/config_title_text_color"
+        android:gravity="center"
+        android:id="@id/txt_title"
+        android:background="@drawable/config_title_border"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/DIMEN_65PX"
+        android:text="@string/hint_text" />
+    <TextView
+        android:textColor="@color/config_content_text_color"
+        android:gravity="center"
+        android:id="@id/txt_content"
+        android:padding="@dimen/DIMEN_30PX"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:text="" />
+    <View
+        style="@style/ll_cut_style" />
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <Button
+            android:textSize="@dimen/text_size28"
+            android:textColor="@color/config_left_text_color"
+            android:gravity="center"
+            android:id="@id/btn_left"
+            android:background="@drawable/alertdialog_left_selector"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/DIMEN_100PX"
+            android:layout_marginLeft="@dimen/DIMEN_10PX"
+            android:text="@string/text_cancel"
+            android:layout_weight="1.0" />
+        <ImageView
+            android:id="@id/img_line"
+            android:background="@color/alertdialog_line"
+            android:layout_width="@dimen/DIMEN_1PX"
+            android:layout_height="@dimen/DIMEN_100PX" />
+        <Button
+            android:textSize="@dimen/text_size28"
+            android:textColor="@color/config_right_text_color"
+            android:gravity="center"
+            android:id="@id/btn_right"
+            android:background="@drawable/alertdialog_right_selector"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/DIMEN_100PX"
+            android:layout_marginRight="@dimen/DIMEN_10PX"
+            android:text="@string/text_confirm"
+            android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

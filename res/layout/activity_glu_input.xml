@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include
+        android:id="@id/glu_title_layout"
+        layout="@layout/layout_title" />
+    <ScrollView
+        android:scrollbars="none"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:background="?theme_home_user_card_bg"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="16.0dip">
+                <RelativeLayout
+                    android:orientation="horizontal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        android:textSize="32.0sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/color_cyan_7"
+                        android:layout_gravity="center"
+                        android:id="@id/glu_data_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16.0dip"
+                        android:text="5.0" />
+                    <TextView
+                        android:textSize="14.0sp"
+                        android:textColor="?theme_title_text_color"
+                        android:layout_gravity="center"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/glu_unit_mmol"
+                        android:layout_alignBaseline="@id/glu_data_tv"
+                        android:layout_marginStart="6.0dip"
+                        android:layout_toEndOf="@id/glu_data_tv" />
+                </RelativeLayout>
+                <com.lianhezhuli.hyfit.view.GluRulerWheel
+                    android:id="@id/select_glu_ruler_view"
+                    android:visibility="visible"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="17.0dip"
+                    app:MaxBarSize="3.0dip"
+                    app:MidBarSize="1.5dip"
+                    app:MinBarSize="1.0dip"
+                    app:lineColorMax="@color/gray"
+                    app:lineColorMid="@color/gray"
+                    app:lineColorMin="@color/gray"
+                    app:line_divider="4.0dip"
+                    app:max_value="330"
+                    app:min_value="10"
+                    app:mode="SCALE"
+                    app:scaleWidth="3.0dip"
+                    app:showGradient="true"
+                    app:showScaleValue="true"
+                    app:text_Size="@dimen/sp_13"
+                    app:text_color="@android:color/black" />
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12.0dip"
+                    android:src="@mipmap/icon_glu_indicator" />
+            </LinearLayout>
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4.0dip"
+                android:text="@string/sect_time_text"
+                android:layout_marginStart="16.0dip" />
+            <LinearLayout
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:background="?theme_home_user_card_bg"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16.0dip"
+                android:layout_marginEnd="16.0dip">
+                <RelativeLayout
+                    android:id="@id/record_date_ll"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="16.0dip">
+                    <TextView
+                        android:textColor="?theme_title_text_color"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/watch_face_time_other_date" />
+                    <ImageView
+                        android:id="@id/sect_date_iv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/right_arrow"
+                        android:layout_centerVertical="true"
+                        android:layout_alignParentEnd="true" />
+                    <TextView
+                        android:textColor="?theme_new_gray_color"
+                        android:id="@id/record_date_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4.0dip"
+                        android:layout_toStartOf="@id/sect_date_iv" />
+                </RelativeLayout>
+                <View
+                    android:background="@color/color_gray_12"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip" />
+                <RelativeLayout
+                    android:id="@id/measure_time_ll"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="16.0dip">
+                    <TextView
+                        android:textColor="?theme_title_text_color"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/measure_time_text" />
+                    <ImageView
+                        android:id="@id/measure_time_iv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@mipmap/right_arrow"
+                        android:layout_centerVertical="true"
+                        android:layout_alignParentEnd="true" />
+                    <TextView
+                        android:textColor="?theme_new_gray_color"
+                        android:id="@id/measure_time_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4.0dip"
+                        android:layout_toStartOf="@id/measure_time_iv" />
+                </RelativeLayout>
+            </LinearLayout>
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16.0dip"
+                android:layout_marginBottom="4.0dip"
+                android:text="@string/set_time_slot_text"
+                android:layout_marginStart="16.0dip" />
+            <LinearLayout
+                android:orientation="horizontal"
+                android:id="@id/after_meal_1_ll"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16.0dip"
+                android:paddingStart="8.0dip"
+                android:paddingEnd="8.0dip">
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:gravity="center"
+                    android:id="@id/fasting_tv"
+                    android:background="?theme_home_user_card_bg"
+                    android:layout_width="0.0dip"
+                    android:layout_height="55.0dip"
+                    android:text="@string/text_fasting"
+                    android:layout_weight="1.0"
+                    android:layout_marginStart="8.0dip"
+                    android:layout_marginEnd="8.0dip" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:gravity="center"
+                    android:id="@id/after_meal_1_tv"
+                    android:background="?theme_home_user_card_bg"
+                    android:layout_width="0.0dip"
+                    android:layout_height="55.0dip"
+                    android:text="@string/text_after_meal1"
+                    android:layout_weight="1.0"
+                    android:layout_marginStart="8.0dip"
+                    android:layout_marginEnd="8.0dip" />
+            </LinearLayout>
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="8.0dip"
+                android:paddingEnd="8.0dip">
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:gravity="center"
+                    android:id="@id/after_meal_2_tv"
+                    android:background="?theme_home_user_card_bg"
+                    android:layout_width="0.0dip"
+                    android:layout_height="55.0dip"
+                    android:text="@string/text_after_meal2"
+                    android:layout_weight="1.0"
+                    android:layout_marginStart="8.0dip"
+                    android:layout_marginEnd="8.0dip" />
+                <TextView
+                    android:textColor="?theme_title_text_color"
+                    android:gravity="center"
+                    android:id="@id/after_meal_3_tv"
+                    android:background="?theme_home_user_card_bg"
+                    android:layout_width="0.0dip"
+                    android:layout_height="55.0dip"
+                    android:text="@string/text_after_meal3"
+                    android:layout_weight="1.0"
+                    android:layout_marginStart="8.0dip"
+                    android:layout_marginEnd="8.0dip" />
+            </LinearLayout>
+            <Button
+                android:textSize="20.0sp"
+                android:textColor="@color/white"
+                android:id="@id/confirm_button"
+                android:background="@drawable/shape_cyan7_corner8"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="100.0dip"
+                android:text="@string/text_confirm"
+                android:layout_marginStart="16.0dip"
+                android:layout_marginEnd="16.0dip" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

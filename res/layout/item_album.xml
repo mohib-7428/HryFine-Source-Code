@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@id/album_root_rl"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@id/album_img"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:scaleType="centerCrop" />
+    <CheckBox
+        android:id="@id/album_select_cb"
+        android:background="@drawable/selector_album_cb"
+        android:visibility="gone"
+        android:layout_width="16.0dip"
+        android:layout_height="16.0dip"
+        android:layout_margin="6.0dip"
+        android:button="@null"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true" />
+</RelativeLayout>

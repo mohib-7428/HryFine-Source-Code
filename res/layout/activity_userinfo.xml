@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        android:id="@id/user_info_title"
+        layout="@layout/layout_title" />
+    <RelativeLayout
+        android:id="@id/user_info_nick_rl"
+        android:background="?theme_bg_page"
+        android:layout_marginTop="10.0dip"
+        style="@style/item_rl_style">
+        <TextView
+            android:textColor="?theme_title_text_color"
+            android:id="@id/text_nickname_tv"
+            android:text="@string/text_nickname"
+            android:layout_marginStart="30.0dip"
+            style="@style/item_tv_left_no_iv_style" />
+        <TextView
+            android:textColor="?theme_main_text_color"
+            android:gravity="end"
+            android:id="@id/user_info_nick_Tv"
+            android:layout_marginEnd="18.0dip"
+            android:layout_toStartOf="@id/user_info_img1"
+            android:layout_toEndOf="@id/text_nickname_tv"
+            style="@style/item_tv_right_style" />
+        <ImageView
+            android:id="@id/user_info_img1"
+            android:layout_marginEnd="40.0dip"
+            style="@style/item_next_style" />
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@id/user_info_sex_rl"
+        android:background="?theme_bg_page"
+        style="@style/item_rl_style">
+        <TextView
+            android:textColor="?theme_title_text_color"
+            android:text="@string/text_sex"
+            android:layout_marginStart="30.0dip"
+            style="@style/item_tv_left_no_iv_style" />
+        <TextView
+            android:textColor="?theme_main_text_color"
+            android:id="@id/user_info_sex_tv"
+            android:layout_marginEnd="18.0dip"
+            android:layout_toStartOf="@id/user_info_img2"
+            style="@style/item_tv_right_style" />
+        <ImageView
+            android:id="@id/user_info_img2"
+            android:layout_marginEnd="40.0dip"
+            style="@style/item_next_style" />
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@id/user_info_birthday_rl"
+        android:background="?theme_bg_page"
+        style="@style/item_rl_style">
+        <TextView
+            android:textColor="?theme_title_text_color"
+            android:text="@string/birthday_text"
+            android:layout_marginStart="30.0dip"
+            style="@style/item_tv_left_no_iv_style" />
+        <TextView
+            android:textColor="?theme_main_text_color"
+            android:id="@id/user_info_birthday_tv"
+            android:layout_marginEnd="18.0dip"
+            android:layout_toStartOf="@id/user_info_img3"
+            style="@style/item_tv_right_style" />
+        <ImageView
+            android:id="@id/user_info_img3"
+            android:layout_marginEnd="40.0dip"
+            style="@style/item_next_style" />
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@id/user_info_height_rl"
+        android:background="?theme_bg_page"
+        style="@style/item_rl_style">
+        <TextView
+            android:textColor="?theme_title_text_color"
+            android:text="@string/text_height"
+            android:layout_marginStart="30.0dip"
+            style="@style/item_tv_left_no_iv_style" />
+        <TextView
+            android:textColor="?theme_main_text_color"
+            android:id="@id/user_info_height_tv"
+            android:layout_marginEnd="18.0dip"
+            android:layout_toStartOf="@id/user_info_img4"
+            style="@style/item_tv_right_style" />
+        <ImageView
+            android:id="@id/user_info_img4"
+            android:layout_marginEnd="40.0dip"
+            style="@style/item_next_style" />
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@id/user_info_weight_rl"
+        android:background="?theme_bg_page"
+        style="@style/item_rl_style">
+        <TextView
+            android:textColor="?theme_title_text_color"
+            android:text="@string/text_weight"
+            android:layout_marginStart="30.0dip"
+            style="@style/item_tv_left_no_iv_style" />
+        <TextView
+            android:textColor="?theme_main_text_color"
+            android:id="@id/user_info_weight_tv"
+            android:layout_marginEnd="18.0dip"
+            android:layout_toStartOf="@id/user_info_img5"
+            style="@style/item_tv_right_style" />
+        <ImageView
+            android:id="@id/user_info_img5"
+            android:layout_marginEnd="40.0dip"
+            style="@style/item_next_style" />
+    </RelativeLayout>
+    <RelativeLayout
+        android:id="@id/user_info_unit_rl"
+        android:background="?theme_bg_page"
+        android:visibility="gone"
+        style="@style/item_rl_style">
+        <TextView
+            android:textColor="?theme_title_text_color"
+            android:text="@string/setting_unit"
+            android:layout_marginStart="30.0dip"
+            style="@style/item_tv_left_no_iv_style" />
+        <TextView
+            android:textColor="?theme_main_text_color"
+            android:id="@id/user_info_unit_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/setting_unit_metric"
+            android:layout_marginEnd="18.0dip"
+            android:layout_toStartOf="@id/user_info_img6"
+            style="@style/item_tv_right_style" />
+        <ImageView
+            android:id="@id/user_info_img6"
+            android:layout_marginEnd="40.0dip"
+            style="@style/item_next_style" />
+    </RelativeLayout>
+</LinearLayout>

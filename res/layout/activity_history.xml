@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <View
+        android:id="@id/history_status_view"
+        android:background="@color/colorTheme"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content" />
+    <ListView
+        android:id="@id/history_list"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_below="@id/history_status_view" />
+    <TextView
+        android:textColor="@android:color/white"
+        android:gravity="center"
+        android:id="@id/history_start_sport_tv"
+        android:background="@color/colorTheme"
+        android:padding="10.0dip"
+        android:layout_width="60.0dip"
+        android:layout_height="60.0dip"
+        android:layout_margin="25.0dip"
+        android:text="开始运动"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true" />
+</RelativeLayout>

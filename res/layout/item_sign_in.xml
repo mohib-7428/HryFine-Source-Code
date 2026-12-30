@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@id/item_sign_in_container_rl"
+    android:background="@drawable/shape_sign_in_normal"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="5.0dip"
+    android:minHeight="100.0dip"
+    android:layout_marginEnd="5.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:textSize="11.0sp"
+        android:textColor="@android:color/white"
+        android:id="@id/item_sign_in_index_tv"
+        android:background="@mipmap/points_sign_in_badge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1"
+        android:paddingStart="5.0dip" />
+    <TextView
+        android:textSize="24.0sp"
+        android:textColor="@color/color_points_sign_in"
+        android:gravity="center_horizontal"
+        android:id="@id/item_sign_in_cash_award_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15.0dip"
+        android:text="+1"
+        android:drawableTop="@mipmap/icon_points_sign_in_award"
+        android:drawablePadding="5.0dip"
+        android:layout_centerHorizontal="true" />
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:background="@drawable/shape_points_sign_in_bottom_bg"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/item_sign_in_cash_award_tv">
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/icon_points_sign_in_video"
+            android:layout_marginEnd="10.0dip" />
+        <TextView
+            android:textColor="@android:color/white"
+            android:id="@id/item_sign_in_video_award"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+1" />
+    </LinearLayout>
+</RelativeLayout>

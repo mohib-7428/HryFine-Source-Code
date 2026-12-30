@@ -1,0 +1,150 @@
+.class public Lcom/tencent/cos/xml/model/ci/ai/AILicenseRecRequest;
+.super Lcom/tencent/cos/xml/model/bucket/BucketRequest;
+.source "AILicenseRecRequest.java"
+
+
+# instance fields
+.field public cardType:Ljava/lang/String;
+
+.field public ciProcess:Ljava/lang/String;
+
+.field public detectUrl:Ljava/lang/String;
+
+.field protected final objectKey:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 0
+
+    .line 66
+    invoke-direct {p0, p1}, Lcom/tencent/cos/xml/model/bucket/BucketRequest;-><init>(Ljava/lang/String;)V
+
+    .line 50
+    const-string p1, "AILicenseRec"
+
+    iput-object p1, p0, Lcom/tencent/cos/xml/model/ci/ai/AILicenseRecRequest;->ciProcess:Ljava/lang/String;
+
+    .line 67
+    iput-object p2, p0, Lcom/tencent/cos/xml/model/ci/ai/AILicenseRecRequest;->objectKey:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getMethod()Ljava/lang/String;
+    .locals 1
+
+    .line 92
+    const-string v0, "GET"
+
+    return-object v0
+.end method
+
+.method public getPath(Lcom/tencent/cos/xml/CosXmlServiceConfig;)Ljava/lang/String;
+    .locals 1
+
+    .line 80
+    iget-object p1, p0, Lcom/tencent/cos/xml/model/ci/ai/AILicenseRecRequest;->detectUrl:Ljava/lang/String;
+
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result p1
+
+    const-string v0, "/"
+
+    if-eqz p1, :cond_1
+
+    iget-object p1, p0, Lcom/tencent/cos/xml/model/ci/ai/AILicenseRecRequest;->objectKey:Ljava/lang/String;
+
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    goto :goto_0
+
+    .line 83
+    :cond_0
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v0, p0, Lcom/tencent/cos/xml/model/ci/ai/AILicenseRecRequest;->objectKey:Ljava/lang/String;
+
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_1
+    :goto_0
+    return-object v0
+.end method
+
+.method public getQueryString()Ljava/util/Map;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+
+    .line 73
+    iget-object v0, p0, Lcom/tencent/cos/xml/model/ci/ai/AILicenseRecRequest;->queryParameters:Ljava/util/Map;
+
+    const-string v1, "ci-process"
+
+    iget-object v2, p0, Lcom/tencent/cos/xml/model/ci/ai/AILicenseRecRequest;->ciProcess:Ljava/lang/String;
+
+    invoke-interface {v0, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 74
+    iget-object v0, p0, Lcom/tencent/cos/xml/model/ci/ai/AILicenseRecRequest;->queryParameters:Ljava/util/Map;
+
+    const-string v1, "detect-url"
+
+    iget-object v2, p0, Lcom/tencent/cos/xml/model/ci/ai/AILicenseRecRequest;->detectUrl:Ljava/lang/String;
+
+    invoke-interface {v0, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 75
+    iget-object v0, p0, Lcom/tencent/cos/xml/model/ci/ai/AILicenseRecRequest;->queryParameters:Ljava/util/Map;
+
+    const-string v1, "CardType"
+
+    iget-object v2, p0, Lcom/tencent/cos/xml/model/ci/ai/AILicenseRecRequest;->cardType:Ljava/lang/String;
+
+    invoke-interface {v0, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 76
+    invoke-super {p0}, Lcom/tencent/cos/xml/model/bucket/BucketRequest;->getQueryString()Ljava/util/Map;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public getRequestBody()Lcom/tencent/qcloud/core/http/RequestBodySerializer;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/tencent/cos/xml/exception/CosXmlClientException;
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method

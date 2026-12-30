@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<litepal>
+
+    <dbname value="appDB" />
+
+    <version value="1" />
+
+    <list>
+        <!--<mapping class="com.yscoco.jwhfat.newdb.entity.DeviceEntity" />-->
+        <!--<mapping class="com.yscoco.jwhfat.newdb.entity.WeightHistoryEntity" />-->
+        <!--<mapping class="com.yscoco.jwhfat.newdb.entity.MyUserEntity" />-->
+        <!--<mapping class="com.yscoco.jwhfat.newdb.entity.AvgDataEntity" />-->
+    </list>
+
+</litepal>

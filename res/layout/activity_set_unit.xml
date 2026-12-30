@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <include
+                android:id="@id/user_info_title"
+                layout="@layout/layout_title" />
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16.0dip"
+                android:layout_marginBottom="4.0dip"
+                android:text="@string/setting_unit_system"
+                android:layout_marginStart="12.0dip" />
+            <RadioGroup
+                android:orientation="vertical"
+                android:id="@id/unit_system_rg"
+                android:background="?theme_home_data_bg"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="16.0dip"
+                android:paddingEnd="16.0dip"
+                android:layout_marginStart="12.0dip"
+                android:layout_marginEnd="12.0dip">
+                <RadioButton
+                    android:textColor="?theme_title_text_color"
+                    android:id="@id/unit_metric_rb"
+                    android:paddingTop="18.0dip"
+                    android:paddingBottom="18.0dip"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:button="@drawable/select_switch_unit"
+                    android:text="@string/setting_unit_metric"
+                    android:paddingStart="16.0dip" />
+                <View
+                    android:background="@color/line_color"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip" />
+                <RadioButton
+                    android:textColor="?theme_title_text_color"
+                    android:id="@id/unit_imperial_rb"
+                    android:paddingTop="18.0dip"
+                    android:paddingBottom="18.0dip"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:button="@drawable/select_switch_unit"
+                    android:text="@string/setting_unit_imperial_units"
+                    android:paddingStart="16.0dip" />
+            </RadioGroup>
+            <TextView
+                android:textColor="?theme_title_text_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16.0dip"
+                android:layout_marginBottom="4.0dip"
+                android:text="@string/setting_temperature_unit"
+                android:layout_marginStart="12.0dip" />
+            <RadioGroup
+                android:orientation="vertical"
+                android:id="@id/temperature_unit_rg"
+                android:background="?theme_home_data_bg"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="16.0dip"
+                android:paddingEnd="16.0dip"
+                android:layout_marginStart="12.0dip"
+                android:layout_marginEnd="12.0dip">
+                <RadioButton
+                    android:textColor="?theme_title_text_color"
+                    android:id="@id/unit_celsius_rb"
+                    android:paddingTop="18.0dip"
+                    android:paddingBottom="18.0dip"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:button="@drawable/select_switch_unit"
+                    android:text="@string/text_celsius"
+                    android:paddingStart="16.0dip" />
+                <View
+                    android:background="@color/line_color"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip" />
+                <RadioButton
+                    android:textColor="?theme_title_text_color"
+                    android:id="@id/unit_fahrenheit_rb"
+                    android:paddingTop="18.0dip"
+                    android:paddingBottom="18.0dip"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:button="@drawable/select_switch_unit"
+                    android:text="@string/text_fahrenheit"
+                    android:paddingStart="16.0dip" />
+            </RadioGroup>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

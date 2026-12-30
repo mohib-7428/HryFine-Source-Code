@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="?theme_bg_page"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.lianhezhuli.hyfit.base.title.TitleBar
+        android:id="@id/tb_title"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content" />
+    <SearchView
+        android:id="@id/select_contact_search_view"
+        android:background="?theme_contact_search_bg"
+        android:layout_width="fill_parent"
+        android:layout_height="36.0dip"
+        android:layout_margin="16.0dip"
+        android:inputType="textFilter"
+        android:iconifiedByDefault="false"
+        android:showDividers="none"
+        android:queryHint="@string/contact_search_hint"
+        android:searchIcon="?theme_contact_search_icon"
+        android:queryBackground="@null"
+        android:submitBackground="@null" />
+    <ListView
+        android:id="@id/select_contact_list"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>

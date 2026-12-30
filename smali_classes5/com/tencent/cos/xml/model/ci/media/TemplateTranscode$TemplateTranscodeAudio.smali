@@ -1,0 +1,43 @@
+.class public Lcom/tencent/cos/xml/model/ci/media/TemplateTranscode$TemplateTranscodeAudio;
+.super Ljava/lang/Object;
+.source "TemplateTranscode.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/tencent/cos/xml/model/ci/media/TemplateTranscode;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "TemplateTranscodeAudio"
+.end annotation
+
+
+# instance fields
+.field public bitrate:Ljava/lang/String;
+
+.field public channels:Ljava/lang/String;
+
+.field public codec:Ljava/lang/String;
+
+.field public keepTwoTracks:Ljava/lang/String;
+
+.field public remove:Ljava/lang/String;
+
+.field public sampleFormat:Ljava/lang/String;
+
+.field public samplerate:Ljava/lang/String;
+
+.field public switchTrack:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 175
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

@@ -1,0 +1,36 @@
+.class public final synthetic Lcom/lhzl/sportmodule/SportSummaryActivity$$ExternalSyntheticLambda0;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic f$0:Lcom/lhzl/sportmodule/SportSummaryActivity;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/lhzl/sportmodule/SportSummaryActivity;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/lhzl/sportmodule/SportSummaryActivity$$ExternalSyntheticLambda0;->f$0:Lcom/lhzl/sportmodule/SportSummaryActivity;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lcom/lhzl/sportmodule/SportSummaryActivity$$ExternalSyntheticLambda0;->f$0:Lcom/lhzl/sportmodule/SportSummaryActivity;
+
+    invoke-virtual {v0}, Lcom/lhzl/sportmodule/SportSummaryActivity;->lambda$onMapReady$1$com-lhzl-sportmodule-SportSummaryActivity()V
+
+    return-void
+.end method

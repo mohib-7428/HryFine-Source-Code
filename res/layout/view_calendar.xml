@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView
+        android:textSize="@dimen/text_size44"
+        android:textColor="@android:color/black"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:id="@id/calendar_date_tv"
+        android:background="@android:color/white"
+        android:layout_width="fill_parent"
+        android:layout_height="40.0dip" />
+    <com.haibin.calendarview.CalendarView
+        android:id="@id/calendar_view"
+        android:background="#ffffffff"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:calendar_height="46.0dip"
+        app:calendar_padding="10.0dip"
+        app:current_day_text_color="#ff111111"
+        app:current_month_lunar_text_color="#ffcfcfcf"
+        app:current_month_text_color="#ff333333"
+        app:min_year="2000"
+        app:month_view="com.lianhezhuli.hyfit.view.calendar.SimpleMonthView"
+        app:month_view_auto_select_day="first_day_of_month"
+        app:other_month_text_color="#ffe1e1e1"
+        app:scheme_text_color="#ff333333"
+        app:scheme_theme_color="#ff333333"
+        app:selected_text_color="#ffffffff"
+        app:selected_theme_color="#ffe69138"
+        app:week_background="#ffffffff"
+        app:week_text_color="#ff111111"
+        app:week_view="com.lianhezhuli.hyfit.view.calendar.SimpleWeekView"
+        app:year_view_day_text_color="#ff333333"
+        app:year_view_day_text_size="9.0sp"
+        app:year_view_month_text_color="#ffff0000"
+        app:year_view_month_text_size="20.0sp"
+        app:year_view_scheme_color="#fff17706" />
+    <View
+        android:id="@id/calendar_bottom_view"
+        android:background="#90000000"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+</LinearLayout>

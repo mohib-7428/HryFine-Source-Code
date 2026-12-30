@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout
+        android:id="@id/title_rl"
+        android:background="@color/white"
+        android:layout_width="fill_parent"
+        android:layout_height="44.0dip">
+        <ImageView
+            android:id="@id/back_img"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/icon_back_black"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="16.0dip" />
+        <TextView
+            android:textSize="18.0sp"
+            android:textColor="@color/black"
+            android:id="@id/title_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <RelativeLayout
+                android:id="@id/bind_text_rl"
+                android:layout_width="fill_parent"
+                android:layout_height="178.0dip"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+                <ImageView
+                    android:id="@id/bind_true_img"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24.0dip"
+                    android:layout_marginEnd="8.0dip"
+                    android:layout_toStartOf="@id/bind_text" />
+                <TextView
+                    android:id="@id/bind_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24.0dip"
+                    android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/third_party_account_bind_rl"
+                android:background="@drawable/shape_white_corner12"
+                android:layout_width="fill_parent"
+                android:layout_height="204.0dip"
+                android:layout_marginStart="16.0dip"
+                android:layout_marginEnd="16.0dip"
+                android:elevation="2.0dip"
+                app:layout_constraintBottom_toBottomOf="@id/bind_text_rl"
+                app:layout_constraintTop_toBottomOf="@id/bind_text_rl">
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:id="@id/user_info_icon_ll"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content">
+                    <me.panpf.sketch.SketchImageView
+                        android:id="@id/my_head_img"
+                        android:layout_width="58.0dip"
+                        android:layout_height="58.0dip"
+                        android:layout_margin="16.0dip"
+                        android:src="@mipmap/ico_head_def" />
+                    <TextView
+                        android:textSize="20.0sp"
+                        android:id="@id/my_nickname_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:id="@id/bind_line_ll"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/user_info_icon_ll"
+                    android:layout_centerVertical="true">
+                    <View
+                        android:background="@color/color_gray_12"
+                        android:layout_width="fill_parent"
+                        android:layout_height="1.0dip"
+                        android:layout_weight="1.0" />
+                    <ImageView
+                        android:id="@id/bound_status_img"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16.0dip" />
+                    <TextView
+                        android:id="@id/bound_status_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="5.0dip"
+                        android:layout_marginEnd="16.0dip" />
+                    <View
+                        android:background="@color/color_gray_13"
+                        android:layout_width="fill_parent"
+                        android:layout_height="1.0dip"
+                        android:layout_weight="1.0" />
+                </LinearLayout>
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:id="@id/third_party_bind_ll"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/bind_line_ll">
+                    <me.panpf.sketch.SketchImageView
+                        android:id="@id/third_party_head_img"
+                        android:layout_width="58.0dip"
+                        android:layout_height="58.0dip"
+                        android:layout_margin="16.0dip" />
+                    <TextView
+                        android:textSize="20.0sp"
+                        android:id="@id/third_party_account_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+            </RelativeLayout>
+            <Button
+                android:textSize="18.0sp"
+                android:textColor="@color/white"
+                android:id="@id/bind_btn"
+                android:background="@drawable/shape_green8_corner28"
+                android:layout_width="fill_parent"
+                android:layout_height="50.0dip"
+                android:layout_marginTop="30.0dip"
+                android:text="@string/account_bind_text"
+                android:layout_marginStart="40.0dip"
+                android:layout_marginEnd="40.0dip"
+                app:layout_constraintTop_toBottomOf="@id/third_party_account_bind_rl" />
+            <com.qmuiteam.qmui.widget.QMUIEmptyView
+                android:id="@id/account_bind_empty_view"
+                android:background="@color/qmui_config_color_white"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>
